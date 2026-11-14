@@ -74,7 +74,7 @@ export function SiteHeader() {
   return (
     <>
       <header className="sticky top-0 left-0 right-0 z-50 h-16 border-b border-line bg-background/92 shadow-card backdrop-blur-xl">
-        <div className="mx-auto flex h-full max-w-[90rem] items-center justify-between px-6 lg:px-12">
+        <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-6">
           <div className="flex items-center gap-3">
             <button
               type="button"
@@ -190,7 +190,7 @@ export function SiteHeader() {
         aria-label="Navigation menu"
         aria-hidden={!open}
       >
-        <nav className="flex min-h-0 flex-1 flex-col justify-start overflow-y-auto overscroll-contain px-6 py-6 lg:px-12 sm:py-8">
+        <nav className="flex min-h-0 flex-1 flex-col justify-start overflow-y-auto overscroll-contain px-6 py-6 sm:py-8">
           <ul className="flex flex-col gap-2 sm:gap-3">
             {nav.map((item, index) => {
               if (item.to === "/solutions") {
