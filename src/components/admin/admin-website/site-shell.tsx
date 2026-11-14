@@ -73,25 +73,29 @@ export function HeroShell({
         />
       )}
       <div className="banner-shade absolute inset-0" />
-      <div className="pointer-events-none absolute inset-6 border border-primary-foreground/15" />
 
-      <div className="relative mx-auto flex w-full max-w-7xl flex-1 flex-col px-10 pb-10 pt-12 sm:px-10 sm:pb-14 lg:px-12">
-        <div className="anim-rise flex items-center justify-between border-b border-primary-foreground/20 pb-5">
-          <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-primary-foreground/70">
-            Fyncho <span className="mx-2 text-brass">/</span> {eyebrow}
-          </p>
-          <p className="hidden font-mono text-[10px] uppercase tracking-[0.22em] text-primary-foreground/50 sm:block">
-            {topRight}
-          </p>
-        </div>
-
-        <div className="flex-1 py-10 lg:content-center lg:py-14">{children}</div>
-
-        {bottom && (
-          <div className="anim-rise-4 border-t border-primary-foreground/20 pt-5">
-            {bottom}
+      {/* Same container as the header (mx-auto max-w-7xl px-6): the frame lines
+          up with the header and page-section content by construction, and the
+          inner padding restores the previous banner content inset. */}
+      <div className="relative mx-auto flex w-full max-w-7xl flex-1 flex-col px-6 py-6">
+        <div className="flex flex-1 flex-col border border-primary-foreground/15 px-4 pb-4 pt-6 sm:px-4 sm:pb-8 lg:px-6">
+          <div className="anim-rise flex items-center justify-between border-b border-primary-foreground/20 pb-5">
+            <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-primary-foreground/70">
+              Fyncho <span className="mx-2 text-brass">/</span> {eyebrow}
+            </p>
+            <p className="hidden font-mono text-[10px] uppercase tracking-[0.22em] text-primary-foreground/50 sm:block">
+              {topRight}
+            </p>
           </div>
-        )}
+
+          <div className="flex-1 py-10 lg:content-center lg:py-14">{children}</div>
+
+          {bottom && (
+            <div className="anim-rise-4 border-t border-primary-foreground/20 pt-5">
+              {bottom}
+            </div>
+          )}
+        </div>
       </div>
     </section>
   );
