@@ -6,7 +6,11 @@ export function SiteShell({ children }: { children: ReactNode }) {
   return (
     <div className="avivane-site min-h-screen bg-background">
       <SiteHeader />
-      <main>{children}</main>
+      {/* `overflow-x-clip` keeps decorative bleeds (glows, badges offset past
+          their card) from widening the document, which otherwise leaves an
+          empty strip on the right of the page when the browser is zoomed out.
+          It is scoped to <main> so the sticky header is unaffected. */}
+      <main className="overflow-x-clip">{children}</main>
       <SiteFooter />
     </div>
   );
