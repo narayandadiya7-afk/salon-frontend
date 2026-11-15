@@ -73,7 +73,7 @@ export function SiteHeader() {
 
   return (
     <>
-      <header className="sticky top-0 left-0 right-0 z-50 h-16 border-b border-line bg-background/92 shadow-card backdrop-blur-xl min-[1200px]:bg-background min-[1200px]:backdrop-blur-none">
+      <header className="sticky top-0 left-0 right-0 z-50 h-16 border-b border-line bg-background shadow-card">
         <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-6">
           <div className="flex items-center gap-3">
             <button
@@ -88,7 +88,7 @@ export function SiteHeader() {
             </button>
             <Link href="/" className={"flex items-baseline gap-3" + (isActive(pathname, "/") ? " active" : "")}>
               <span className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">Fyncho</span>
-              <span className="hidden font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground sm:inline">
+              <span className="hidden font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground md:inline">
                 beauty &amp; wellness
               </span>
             </Link>
@@ -164,13 +164,13 @@ export function SiteHeader() {
           <div className="flex items-center gap-4">
             <Link
               href="/login"
-              className={"hidden text-sm text-muted-foreground transition-colors hover:text-foreground min-[1200px]:inline" + (isActive(pathname, "/login") ? " active" : "")}
+              className={"hidden text-sm text-muted-foreground transition-colors hover:text-foreground sm:inline" + (isActive(pathname, "/login") ? " active" : "")}
             >
               Log in
             </Link>
             <Link
               href="/register"
-              className={"hidden whitespace-nowrap rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-brass-soft hover:shadow-card min-[1200px]:inline-flex" + (isActive(pathname, "/register") ? " active" : "")}
+              className={"hidden whitespace-nowrap rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-brass-soft hover:shadow-card sm:inline-flex" + (isActive(pathname, "/register") ? " active" : "")}
             >
               Get Your Business Software
             </Link>
@@ -280,21 +280,24 @@ export function SiteHeader() {
           </ul>
         </nav>
 
-        <div className="flex shrink-0 flex-col gap-3 border-t border-line px-6 pt-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] lg:px-12 min-[1200px]:hidden">
-          <Link
-            href="/login"
-            onClick={() => setOpen(false)}
-            className="block rounded-full px-5 py-2.5 text-center text-sm font-semibold text-foreground ring-1 ring-line transition-colors hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brass"
-          >
-            Log in
-          </Link>
-          <Link
-            href="/register"
-            onClick={() => setOpen(false)}
-            className="block rounded-full bg-primary px-5 py-2.5 text-center text-sm font-semibold text-primary-foreground transition-all duration-300 hover:bg-brass-soft"
-          >
-            Get Your Business Software
-          </Link>
+        <div className="flex shrink-0 flex-col gap-3 border-t border-line px-6 pt-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] min-[1200px]:hidden">
+          {/* Below 640px the header CTAs are hidden, so they live here instead. */}
+          <div className="flex flex-col gap-3 sm:hidden">
+            <Link
+              href="/login"
+              onClick={() => setOpen(false)}
+              className="block rounded-full px-5 py-2.5 text-center text-sm font-semibold text-foreground ring-1 ring-line transition-colors hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brass"
+            >
+              Log in
+            </Link>
+            <Link
+              href="/register"
+              onClick={() => setOpen(false)}
+              className="block rounded-full bg-primary px-5 py-2.5 text-center text-sm font-semibold text-primary-foreground transition-all duration-300 hover:bg-brass-soft"
+            >
+              Get Your Business Software
+            </Link>
+          </div>
           <p className="mt-1 text-center font-mono text-[9px] uppercase tracking-[0.2em] text-muted-foreground/60">
             Fyncho &middot; beauty &amp; wellness
           </p>
