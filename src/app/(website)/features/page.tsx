@@ -54,16 +54,16 @@ const chapters = [
     eyebrow: "Present your business",
     title: "Give your business a professional place customers can return to.",
     description:
-      "Fyncho brings your business information, services, team, gallery and contact details together in one professional online presence. Customers have a clear place to understand what you offer and move into booking.",
+      "Fyncho brings your business information, services, team, gallery and contact details together in one professional online presence. Customers have a clear place to understand what you offer, see the quality of your work and move confidently into booking — all from one shareable link.",
     points: [
-      "Unique business address",
-      "Professional business presence",
-      "Service and team profiles",
-      "Gallery and contact details",
+      "Unique business address customers can find and share",
+      "Professional business presence that reflects your brand",
+      "Service menus and team profiles with clear details",
+      "Gallery, contact details and key information in one place",
     ],
     image: "/assets/admin-website/features-business-presence.png",
     imageLabel: "Designed to be shared",
-    imageCaption: "One link that feels ready for every customer who finds you.",
+    imageCaption: "One link that feels ready for every customer who finds you, wherever they discover your business.",
     prompt:
       "A premium editorial photograph of a modern beauty salon reception and brand identity wall: warm natural daylight, brass accents, a sleek wooden desk with a tablet showing a booking calendar, soft beige and cream palette, potted greenery, minimalist signage, shallow depth of field, luxury hospitality aesthetic, high-end commercial photography, 16:9 aspect ratio, no text overlays.",
   },
@@ -72,16 +72,16 @@ const chapters = [
     eyebrow: "Make booking easier",
     title: "Let customers book around your real services and team availability.",
     description:
-      "Fyncho connects services, durations, team availability and appointments so customers can find bookable times without relying on messages or manual coordination.",
+      "Fyncho connects services, durations, pricing, team availability and appointments so customers can find accurate, bookable times without relying on messages or manual coordination. Your calendar stays aligned with how your business actually runs.",
     points: [
-      "Online booking",
-      "Service durations and pricing",
-      "Team availability",
-      "Deposits and booking requirements",
+      "Online booking available around the clock",
+      "Clear service durations, pricing and descriptions",
+      "Real team availability reflected in booking times",
+      "Deposits and booking requirements configured for your services",
     ],
     image: "/assets/admin-website/features-booking.png",
     imageLabel: "Less back and forth",
-    imageCaption: "Customers see the right times and confirm on their own.",
+    imageCaption: "Customers see the right times, understand what to expect and confirm on their own.",
     prompt:
       "A close-up editorial lifestyle shot of a customer's hand holding a smartphone showing a clean booking interface with service list and time slots, in a sunlit salon waiting area, soft bokeh background of styling stations, warm brass and cream tones, commercial photography, 16:9 aspect ratio, no text overlays.",
   },
@@ -90,16 +90,16 @@ const chapters = [
     eyebrow: "Manage every customer",
     title: "Keep customer and appointment information together.",
     description:
-      "Customer profiles and appointment history give your business a clear view of its customer relationships. Your team can manage bookings and customer information without keeping separate records across different systems.",
+      "Customer profiles and appointment history give your business a clear view of every relationship. Your team can manage bookings, preferences and customer information in one place, without keeping separate records across different systems or channels.",
     points: [
-      "Customer profiles",
-      "Appointment history",
-      "Customer accounts",
-      "Membership and loyalty information",
+      "Customer profiles with contact details and preferences",
+      "Complete appointment history for every visit",
+      "Customer accounts for easier repeat booking",
+      "Membership and loyalty information kept in context",
     ],
     image: "/assets/admin-website/features-customers.png",
     imageLabel: "Context at a glance",
-    imageCaption: "Your team knows the story before the next visit begins.",
+    imageCaption: "Your team knows the story before the next visit begins, so every appointment feels personal.",
     prompt:
       "A warm portrait of a salon owner smiling while reviewing a customer profile on a laptop at a reception desk, soft window light, cream and brass interior, professional and inviting, commercial photography, 16:9 aspect ratio, no text overlays.",
   },
@@ -110,16 +110,16 @@ const deepDives = [
     eyebrow: "Team & services",
     title: "Keep services, pricing and team availability aligned.",
     description:
-      "Create services with clear descriptions, durations and pricing, then connect them to the team members who can deliver them. Availability reflects real working hours, so bookings stay accurate.",
+      "Create services with clear descriptions, durations and pricing, then connect them to the team members who can deliver them. Availability reflects real working hours and capacity, so customers see accurate options and bookings stay reliable.",
     points: [
-      "Service catalogue with pricing",
-      "Durations and descriptions",
-      "Team member profiles",
-      "Working hours and availability",
+      "Service catalogue with pricing, durations and descriptions",
+      "Team member profiles with roles and assigned services",
+      "Working hours and availability based on real schedules",
+      "Accurate booking options for every service and team member",
     ],
     image: "/assets/admin-website/features-team.png",
     imageLabel: "Built around your day",
-    imageCaption: "Real hours and real capacity, reflected wherever customers look.",
+    imageCaption: "Real hours and real capacity, reflected wherever customers look for availability.",
     prompt:
       "An overhead flat-lay of a salon team's weekly schedule on a tablet surrounded by scissors, brushes and a coffee cup on a marble surface, warm natural light, organized and professional, commercial lifestyle photography, 16:9 aspect ratio, no text overlays.",
     reverse: true,
@@ -128,16 +128,16 @@ const deepDives = [
     eyebrow: "Payments",
     title: "Accept deposits and payments as part of booking.",
     description:
-      "Configure deposits and payment requirements for your business so customers can pay online when they book. Payments stay connected to appointments and customers.",
+      "Configure deposits and payment requirements for your business so customers can pay online when they book. Payments stay connected to appointments and customer records, giving you a clear view of what has been paid and what is due.",
     points: [
-      "Online payments",
-      "Deposits on booking",
-      "Payment requirements per service",
-      "Connected to appointments",
+      "Online payments collected during the booking flow",
+      "Deposits to secure appointments when required",
+      "Payment requirements configured per service",
+      "Transactions linked to appointments and customer records",
     ],
     image: "/assets/admin-website/features-payments.png",
     imageLabel: "Confidence at checkout",
-    imageCaption: "A secure, familiar step your customers can trust.",
+    imageCaption: "A secure, familiar step your customers can trust at the moment they book.",
     prompt:
       "A clean editorial image of a payment terminal and a smartphone showing a deposit confirmation on a salon counter, with a small vase of flowers and brass details, warm daylight, commercial product photography, 16:9 aspect ratio, no text overlays.",
     reverse: false,
@@ -191,11 +191,11 @@ function FeatureImageCard({
             aria-hidden="true"
             className="mb-1 h-10 w-px shrink-0 bg-brass"
           />
-          <div className="min-w-0">
+          <div className="min-w-0 flex-1">
             <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
               {label ?? "Fyncho business software"}
             </p>
-            <p className="mt-1 w-full text-balance font-display text-xl leading-tight sm:text-2xl">
+            <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">
               {caption}
             </p>
           </div>
@@ -222,7 +222,7 @@ export default function FeaturesPage() {
           <SectionHeading
             eyebrow="One connected platform"
             title="Your business information and daily operations stay connected."
-            description="Services, team availability, customers, bookings and payments work together so you can manage the business from one place instead of relying on disconnected tools."
+            description="Services, team availability, customers, bookings and payments work together so you can manage the business from one place — with consistent information, fewer manual steps and no need to rely on disconnected tools."
           />
 
           <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -390,8 +390,9 @@ export default function FeaturesPage() {
             <p className="mt-4 max-w-[52ch] text-pretty text-muted-foreground">
               Services feed the booking calendar. Bookings build customer
               records. Payments attach to appointments. Your team sees the same
-              schedule everywhere — no disconnected tools, no duplicate entry,
-              and no manual coordination between systems.
+              schedule everywhere — with no disconnected tools, no duplicate
+              entry and no manual coordination between systems, so the whole
+              business stays aligned.
             </p>
           </div>
 
@@ -400,19 +401,19 @@ export default function FeaturesPage() {
               {[
                 {
                   t: "Services catalogue",
-                  d: "Prices, durations and descriptions flow directly into the booking calendar your customers see.",
+                  d: "Prices, durations and descriptions flow directly into the booking calendar your customers see, so every option is clear and up to date.",
                 },
                 {
                   t: "Online bookings",
-                  d: "Customers reserve real availability, and your calendar stays accurate automatically.",
+                  d: "Customers reserve real availability based on your services and team schedules, and your calendar stays accurate automatically.",
                 },
                 {
                   t: "Customer records",
-                  d: "Every appointment builds a profile with history, preferences and loyalty progress.",
+                  d: "Every appointment builds a profile with visit history, preferences, membership and loyalty progress your team can rely on.",
                 },
                 {
                   t: "Payments & deposits",
-                  d: "Deposits and online payments connect to each appointment and customer record.",
+                  d: "Deposits and online payments connect to each appointment and customer record, making it easy to track what has been paid.",
                 },
               ].map((step, index) => {
                 const Icon = [Globe2, CalendarCheck2, Users, CreditCard][index] ?? Sparkles;
@@ -462,20 +463,21 @@ export default function FeaturesPage() {
               </h2>
 
               <p className="mt-4 leading-relaxed text-pretty text-muted-foreground">
-                Today's appointments, tomorrow's revenue, your team's capacity
-                and customer activity all live on the same dashboard. No
-                switching between tools, no duplicate entry, and a clear view
-                of the day ahead before it begins.
+                {"Today's appointments, tomorrow's revenue, your team's capacity"}
+                and customer activity all live on the same dashboard. With no
+                switching between tools and no duplicate entry, you get a clear
+                view of the day ahead — and the insight to make better decisions
+                as it unfolds.
               </p>
 
               <ul className="mt-8 space-y-3">
                 {[
-                  "Live appointment feed with status, customer and team details",
-                  "Revenue tracking by day, week and service category",
-                  "Team capacity and utilization at a glance",
-                  "Customer history, preferences and upcoming visits",
-                  "No-show, cancellation and rebooking tracking",
-                  "Service performance and popular time slots",
+                  "Live appointment feed with status, customer and assigned team details",
+                  "Revenue tracking by day, week and service category to spot trends",
+                  "Team capacity and utilisation at a glance across your schedule",
+                  "Customer history, preferences and upcoming visits in one view",
+                  "No-show, cancellation and rebooking tracking to protect your time",
+                  "Service performance and popular time slots to guide planning",
                 ].map((item) => (
                   <li
                     key={item}
@@ -533,22 +535,23 @@ export default function FeaturesPage() {
             <p className="mt-5 leading-relaxed text-pretty text-muted-foreground">
               Customers can explore your services, see available times, choose a
               team member where applicable, complete the booking and manage their
-              appointments through your Fyncho business presence.
+              appointments through your Fyncho business presence — a smooth
+              experience from first visit to every return.
             </p>
 
             <dl className="mt-8 divide-y divide-line border-y border-line">
               {[
                 [
                   "Explore",
-                  "Clear services, prices, durations, team information and business details.",
+                  "Browse clear services, prices, durations, team profiles, gallery and business details before deciding to book.",
                 ],
                 [
                   "Book",
-                  "Available appointment times based on your services and team availability.",
+                  "Choose a service, select a preferred team member and pick from real available times, then confirm with any required payment.",
                 ],
                 [
                   "Return",
-                  "Customer accounts, appointment history and an easier path to book again.",
+                  "Use customer accounts and appointment history to manage upcoming visits and rebook favourite services with ease.",
                 ],
               ].map(([term, detail]) => (
                 <div key={term} className="grid grid-cols-3 gap-4 py-5">
@@ -577,11 +580,11 @@ export default function FeaturesPage() {
                   aria-hidden="true"
                   className="mb-1 h-10 w-px shrink-0 bg-brass"
                 />
-                <div className="min-w-0">
+                <div className="min-w-0 flex-1">
                   <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
                     Ready whenever they are
                   </p>
-                  <p className="mt-1 w-full text-balance font-display text-xl leading-tight sm:text-2xl">
+                  <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">
                     A complete experience, available around the clock.
                   </p>
                 </div>
@@ -594,7 +597,7 @@ export default function FeaturesPage() {
 
       <ClosingCta
         title="Bring your business together in one platform."
-        description="Manage your services, team, customers, bookings and payments from professional business software built for service businesses."
+        description="Manage your services, team, customers, bookings and payments from professional business software built for service businesses — with everything connected, easy to run and ready to grow with you."
         secondary={{ label: "View Pricing", to: "/pricing" }}
       />
     </SiteShell>

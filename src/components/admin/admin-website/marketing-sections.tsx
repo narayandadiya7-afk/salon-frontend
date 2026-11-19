@@ -63,7 +63,7 @@ export function MetricBand({
             {item.value}
           </dd>
           {item.detail && (
-            <p className="mt-3 max-w-[28ch] text-xs leading-relaxed text-muted-foreground sm:text-sm">{item.detail}</p>
+            <p className="mt-3 text-xs leading-relaxed text-muted-foreground sm:text-sm">{item.detail}</p>
           )}
         </div>
       ))}

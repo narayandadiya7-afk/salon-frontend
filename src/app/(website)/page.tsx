@@ -46,22 +46,26 @@ const metrics = [
   {
     value: "24/7",
     label: "Online booking",
-    detail: "Customers book at the moment that suits them.",
+    detail:
+      "Let customers browse services and book appointments whenever it suits them, day or night, without calls or back-and-forth messages.",
   },
   {
     value: "1",
     label: "Business address",
-    detail: "A professional home for your business online.",
+    detail:
+      "Give your business its own professional, shareable online address where customers can explore what you offer and book with confidence.",
   },
   {
     value: "1",
     label: "Connected platform",
-    detail: "Services, team, customers, and payments together.",
+    detail:
+      "Keep services, team availability, customers, bookings and payments working together in one place, so every detail stays in sync.",
   },
   {
     value: "✓",
     label: "Payments",
-    detail: "Deposits and online payments built into booking.",
+    detail:
+      "Accept deposits and online payments as part of booking, with payment requirements set for your services and every transaction linked to the right appointment.",
   },
 ];
 
@@ -69,45 +73,45 @@ const steps = [
   {
     n: "01",
     t: "Create your account",
-    d: "Register your business and get started in minutes.",
+    d: "Register your business in minutes with the essentials you need to get started — no long setup or technical steps before you can begin.",
   },
   {
     n: "02",
     t: "Choose your URL",
-    d: "Choose a unique business address for your Fyncho software.",
+    d: "Pick a unique, easy-to-remember address for your business software, so customers have a clear place to find you and book online.",
   },
   {
     n: "03",
     t: "Set up your business",
-    d: "Add your services, team, business information, and gallery.",
+    d: "Add your services, pricing, team, working hours, business details and gallery so your booking experience reflects how you actually operate.",
   },
   {
     n: "04",
     t: "Go live",
-    d: "Share your business address and start accepting bookings.",
+    d: "Share your business address and start accepting bookings right away, with services, availability and payments ready for your customers.",
   },
 ];
 
 const bookingFlow = [
   {
     t: "Discover your business",
-    d: "Customers arrive at your own address, ready to explore what you offer.",
+    d: "Customers arrive at your own branded address to explore your services, team, gallery and business details in one professional place.",
   },
   {
     t: "Choose a service",
-    d: "Clear descriptions, durations, and pricing help them choose with confidence.",
+    d: "Clear descriptions, durations and pricing help them understand what to expect and select the right service with confidence.",
   },
   {
     t: "Pick a professional and time",
-    d: "Availability reflects your real services, team, and working hours.",
+    d: "They choose a preferred team member and a time that suits them, with availability based on your real services and working hours.",
   },
   {
     t: "Confirm and pay",
-    d: "Customers log in, complete the booking, and pay a deposit or the full amount when needed.",
+    d: "Customers sign in, review their booking and confirm in a few steps — paying a deposit or the full amount online when required.",
   },
   {
     t: "Return and book again",
-    d: "Confirmations, reminders, and appointment history make the next visit easy.",
+    d: "Confirmations, reminders and appointment history make it easy for customers to manage upcoming visits and book again in moments.",
   },
 ];
 
@@ -490,9 +494,10 @@ export default function HomePage() {
               One platform for beauty, wellness, grooming, and beyond.
             </h2>
             <p className="mt-4 text-pretty text-muted-foreground">
-              Whether you run a hair salon, barbershop, spa, nail studio, or
-              work independently, Fyncho adapts to the way your service
-              business operates.
+              Whether you run a hair salon, barbershop, spa, nail studio, beauty
+              clinic or work independently, Fyncho adapts to the way your
+              service business operates — bringing bookings, services, team,
+              customers and payments together in one connected place.
             </p>
           </div>
 
@@ -540,8 +545,9 @@ export default function HomePage() {
 
             <p className="mt-4 max-w-[48ch] text-pretty text-muted-foreground">
               Give your business its own professional online presence with a
-              unique, memorable address that is ready to share with your
-              customers.
+              unique, memorable address that is ready to share anywhere — on
+              social media, your website or directly with customers — so they
+              can explore what you offer and book with confidence.
             </p>
 
             <div className="mt-8 rounded-xl border border-line bg-background p-2 shadow-card">
@@ -664,9 +670,10 @@ export default function HomePage() {
             </h2>
 
             <p className="mt-4 text-pretty text-muted-foreground">
-              Every business gets a professional business presence with the
-              essential tools to showcase services, manage customers, and
-              accept bookings from day one.
+              Every business gets a professional online presence with the
+              essential tools to showcase services, present your team, manage
+              customers and accept bookings from day one — all set up in
+              minutes and ready to share with your customers.
             </p>
 
             <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 text-sm">
@@ -705,8 +712,10 @@ export default function HomePage() {
             </h2>
 
             <p className="mt-4 max-w-[52ch] text-pretty text-muted-foreground">
-              From creating your account to taking your first booking, setup
-              is guided, quick, and entirely yours.
+              From creating your account to taking your first booking, setup is
+              guided, quick and entirely yours — with each step designed to get
+              your services, availability and business details ready without
+              technical hassle.
             </p>
           </div>
 
@@ -829,8 +838,9 @@ export default function HomePage() {
             </h2>
             <p className="mt-4 max-w-[52ch] text-pretty text-muted-foreground">
               From your business presence and online booking to team, customers,
-              payments, and reports — everything you need to run your business,
-              connected in one platform.
+              payments and reports — everything you need to run your business is
+              connected in one platform, so information stays consistent and your
+              day-to-day operations stay in sync.
             </p>
           </div>
 
@@ -847,14 +857,14 @@ export default function HomePage() {
           </Link>
         </div>
 
-        <div className="scroll-reveal mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="scroll-reveal mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {homePageFeatures.map((feature, index) => {
             const Icon = featureIcons[index] ?? Sparkles;
 
             return (
               <div
                 key={feature.t}
-                className="group relative min-h-72 overflow-hidden rounded-xl border border-line bg-surface p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-8"
+                className="group relative flex min-h-72 flex-col overflow-hidden rounded-xl border border-line bg-surface p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-8"
               >
                 <div className="flex items-start justify-between gap-4 border-b border-line pb-5">
                   <span className="flex size-12 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground">
@@ -866,11 +876,11 @@ export default function HomePage() {
                   </span>
                 </div>
 
-                <h3 className="mt-7 font-display text-2xl leading-tight">
+                <h3 className="mt-6 font-display text-xl leading-tight sm:text-2xl">
                   {feature.t}
                 </h3>
 
-                <p className="mt-3 max-w-[38ch] text-sm leading-relaxed text-muted-foreground">
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                   {feature.d}
                 </p>
 
@@ -898,8 +908,9 @@ export default function HomePage() {
 
               <p className="mt-4 max-w-[52ch] text-pretty text-primary-foreground/65">
                 Build a gallery that reflects the quality of your service and
-                the atmosphere of your space — then make it effortless for
-                customers to book what they see.
+                the atmosphere of your space — showcase real results, highlight
+                your team’s work and make it effortless for customers to book
+                what inspires them.
               </p>
             </div>
 
@@ -940,8 +951,9 @@ export default function HomePage() {
             Five steps from discovery to repeat booking.
           </h2>
           <p className="mt-4 max-w-[52ch] text-pretty text-muted-foreground">
-            A seamless path from first visit to loyal customer — discover,
-            book, confirm, and return with ease.
+            A seamless path from first visit to loyal customer — discover your
+            business, choose the right service, book a convenient time, confirm
+            with confidence and return with ease whenever they need you again.
           </p>
         </div>
 
@@ -990,7 +1002,9 @@ export default function HomePage() {
 
             <p className="mt-4 max-w-[46ch] text-pretty text-muted-foreground">
               Customers book directly from your own business address — choosing
-              a service, a professional, and a time that works for them.
+              a service, a professional and a time that works for them, with
+              real availability, clear pricing and secure payments built into
+              every step.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -1029,11 +1043,11 @@ export default function HomePage() {
               />
               <div className="flex min-h-24 items-end gap-4 border-t border-line bg-primary px-5 py-4 text-primary-foreground sm:px-7">
                 <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
-                <div className="min-w-0">
+                <div className="min-w-0 flex-1">
                   <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
                     Online booking
                   </p>
-                  <p className="mt-1 w-full text-balance font-display text-xl leading-tight sm:text-2xl">
+                  <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">
                     A complete booking experience, available around the clock.
                   </p>
                 </div>
