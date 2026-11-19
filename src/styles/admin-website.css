@@ -242,9 +242,10 @@ html .avivane-site {
 
 @utility rule-brass {
   display: block;
-  width: 3.5rem;
-  height: 1px;
-  background: linear-gradient(90deg, var(--brass), transparent);
+  width: 4rem;
+  height: 3px;
+  border-radius: 9999px;
+  background: var(--brass);
 }
 
 @utility banner-image {
