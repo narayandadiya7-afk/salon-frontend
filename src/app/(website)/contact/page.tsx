@@ -109,10 +109,34 @@ export default function ContactPage() {
     <SiteShell>
       <PageHero
         eyebrow="Contact"
-        title={<>Let's talk about your business.</>}
+        topRight="We are here to help"
+        kicker="Talk to the Fyncho team"
+        title={
+          <>
+            Let&apos;s talk about{" "}
+            <em className="italic text-brass">your business.</em>
+          </>
+        }
         intro="Have a question about Fyncho, getting started, bookings, or managing your business? Send us a message, call us, or reach out directly."
         image="/assets/admin-website/contact-banner.jpg"
         imageAlt="Professional service business preparing for a customer appointment"
+        secondaryCta={{ label: "See how it works", to: "/how-it-works" }}
+        panel={{
+          title: "Ways to reach us",
+          badge: "We reply",
+          items: [
+            { icon: Mail, label: "Email us" },
+            { icon: Phone, label: "Call us" },
+            { icon: MessageCircle, label: "Message us" },
+            { icon: Clock, label: "Quick reply" },
+          ],
+          link: { label: "Explore features", to: "/features" },
+        }}
+        meta={[
+          { label: "Questions", value: "About Fyncho or getting started" },
+          { label: "Response", value: "By email or phone" },
+          { label: "Next step", value: "Start with a free account" },
+        ]}
       />
 
       <section className="border-y border-line bg-surface py-20 sm:py-28">

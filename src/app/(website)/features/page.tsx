@@ -210,14 +210,43 @@ export default function FeaturesPage() {
     <SiteShell>
       <PageHero
         eyebrow="Platform features"
-        title={<>Everything your service business needs to run in one place.</>}
-        intro="Fyncho brings your business presence, services, team, customers, bookings, payments and day-to-day management together in one connected platform."
+        topRight="One connected platform"
+        kicker="Business management & booking software"
+        title={
+          <>
+            Everything your business needs,{" "}
+            <em className="italic text-brass">connected.</em>
+          </>
+        }
+        intro="Fyncho brings your business presence, services, team, customers, bookings, payments, memberships and loyalty together in one connected platform. Manage your calendar, customer history and revenue from one place."
         image="/assets/admin-website/feature-banner.jpg"
         imageAlt="Professional service business workspace"
+        secondaryCta={{ label: "Explore all features", to: "#platform-overview" }}
+        panel={{
+          title: "Inside the platform",
+          badge: "12 tools",
+          items: [
+            { icon: Globe2, label: "Business presence" },
+            { icon: CalendarCheck2, label: "Online booking" },
+            { icon: Users, label: "Customers" },
+            { icon: UserCog, label: "Team & services" },
+            { icon: CreditCard, label: "Payments" },
+            { icon: BarChart3, label: "Insights" },
+          ],
+          link: { label: "See how it works", to: "/how-it-works" },
+        }}
+        meta={[
+          { label: "Presence", value: "Your business, your address" },
+          { label: "Connected", value: "Bookings, customers & payments" },
+          { label: "Built for", value: "Service-based businesses" },
+        ]}
       />
 
       {/* ── CONNECTED PLATFORM & CARDS ───────────────────────────────── */}
-      <section className="py-12 sm:py-16 lg:py-20 xl:py-24">
+      <section
+        id="platform-overview"
+        className="scroll-mt-20 pb-12 pt-8 sm:pb-16 sm:pt-10 lg:pb-20 lg:pt-12 xl:pb-24 xl:pt-14"
+      >
         <div className="mx-auto max-w-7xl px-6">
           <SectionHeading
             eyebrow="One connected platform"

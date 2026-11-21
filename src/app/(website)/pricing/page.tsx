@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BarChart3, CalendarCheck2, CreditCard, Globe2, Sparkles, Users } from "lucide-react";
 import { SiteShell, PageHero } from "@/components/admin/admin-website/site-shell";
 import { ClosingCta, SectionHeading } from "@/components/admin/admin-website/marketing-sections";
 
@@ -262,10 +263,35 @@ export default function PricingPage() {
     <SiteShell>
       <PageHero
         eyebrow="Pricing"
-        title={<>Pay as your business grows.</>}
+        topRight="Simple, transparent pricing"
+        kicker="No monthly subscription"
+        title={
+          <>
+            Pay as your business <em className="italic text-brass">grows.</em>
+          </>
+        }
         intro={`No monthly subscription. No feature tiers. Fyncho charges ${PLATFORM_FEE_LABEL} on eligible booking and payment value processed through the platform. Online payments may also carry a separate payment gateway processing fee.`}
         image="/assets/admin-website/pricing-banner.png"
         imageAlt="Elegant modern service business interior"
+        secondaryCta={{ label: "See what's included", to: "/features" }}
+        panel={{
+          title: "Included from day one",
+          badge: "No tiers",
+          items: [
+            { icon: Sparkles, label: "Every feature" },
+            { icon: Globe2, label: "Business address" },
+            { icon: CalendarCheck2, label: "Online bookings" },
+            { icon: Users, label: "Customer records" },
+            { icon: CreditCard, label: "Payments & deposits" },
+            { icon: BarChart3, label: "Reports & insights" },
+          ],
+          link: { label: "Explore all features", to: "/features" },
+        }}
+        meta={[
+          { label: "Model", value: "One clear platform fee" },
+          { label: "Commitment", value: "No monthly subscription" },
+          { label: "Included", value: "Every feature, no tiers" },
+        ]}
       />
 
       <section className="mx-auto max-w-7xl px-6 pb-20">
@@ -514,7 +540,7 @@ export default function PricingPage() {
 
                 <div className="border-t border-line bg-surface px-7 py-6">
                   <p className="text-sm leading-relaxed text-pretty text-muted-foreground">
-                    Fyncho's platform fee remains {PLATFORM_FEE_LABEL}. Any payment
+                    Fyncho&apos;s platform fee remains {PLATFORM_FEE_LABEL}. Any payment
                     gateway processing fee is separate and depends on the gateway and
                     payment method used.
                   </p>

@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { BarChart3, Bell, CalendarCheck2, CreditCard, Globe2, Users } from "lucide-react";
 import { SiteShell, PageHero } from "@/components/admin/admin-website/site-shell";
 import { ClosingCta, SectionHeading } from "@/components/admin/admin-website/marketing-sections";
 
@@ -52,10 +53,31 @@ export function SolutionPageTemplate({
     <SiteShell>
       <PageHero
         eyebrow={eyebrow}
+        topRight="Built for your trade"
+        kicker="Business software for your business"
         title={heroTitle}
         intro={heroIntro}
         image={heroImage}
         imageAlt={heroImageAlt}
+        secondaryCta={{ label: "See all features", to: "/features" }}
+        panel={{
+          title: "Included for your business",
+          badge: "One platform",
+          items: [
+            { icon: Globe2, label: "Business presence" },
+            { icon: CalendarCheck2, label: "Online bookings" },
+            { icon: Users, label: "Customer records" },
+            { icon: CreditCard, label: "Payments & deposits" },
+            { icon: Bell, label: "Reminders" },
+            { icon: BarChart3, label: "Reports & insights" },
+          ],
+          link: { label: "Explore all features", to: "/features" },
+        }}
+        meta={[
+          { label: "Presence", value: "Your business. Your address." },
+          { label: "Booking", value: "Available around the clock" },
+          { label: "Growth", value: "One connected platform" },
+        ]}
       />
 
       {/* CHALLENGES */}

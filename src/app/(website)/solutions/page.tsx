@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Flower2, Heart, Scissors, Sparkles, UserCog, Users } from "lucide-react";
 import {
   SiteShell,
   PageHero,
@@ -109,10 +110,36 @@ export default function SolutionsPage() {
     <SiteShell>
       <PageHero
         eyebrow="Solutions"
-        title={<>Built for the way your business actually runs.</>}
+        topRight="Built for your trade"
+        kicker="One platform, many businesses"
+        title={
+          <>
+            Built for the way your business{" "}
+            <em className="italic text-brass">actually runs.</em>
+          </>
+        }
         intro="The platform is the same. The fit is not. Fyncho adapts to the needs of service-based businesses — from an independent professional to a growing team or multi-location business."
         image="/assets/admin-website/solution-banner.png"
         imageAlt="Beauty professional styling a customer in a premium studio"
+        secondaryCta={{ label: "Explore features", to: "/features" }}
+        panel={{
+          title: "Made to fit",
+          badge: "14 solutions",
+          items: [
+            { icon: Scissors, label: "Salons & studios" },
+            { icon: Sparkles, label: "Beauty salons" },
+            { icon: Flower2, label: "Spas & wellness" },
+            { icon: Heart, label: "Skin & body" },
+            { icon: UserCog, label: "Freelancers" },
+            { icon: Users, label: "Growing teams" },
+          ],
+          link: { label: "See all features", to: "/features" },
+        }}
+        meta={[
+          { label: "Same platform", value: "Different businesses" },
+          { label: "Fit", value: "Services, team & schedule" },
+          { label: "Growth", value: "Ready when you are" },
+        ]}
       />
 
       {solutionGroups.map((group, gi) => (

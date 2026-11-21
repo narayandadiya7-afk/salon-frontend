@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CalendarCheck2, Globe2, Sparkles, UserCog } from "lucide-react";
 import { SiteShell, PageHero } from "@/components/admin/admin-website/site-shell";
 import { ClosingCta, SectionHeading } from "@/components/admin/admin-website/marketing-sections";
 
@@ -42,10 +43,34 @@ export default function HowItWorksPage() {
     <SiteShell>
       <PageHero
         eyebrow="How it works"
-        title={<>Four simple steps to your own business platform.</>}
+        topRight="Get started with Fyncho"
+        kicker="Four simple steps"
+        title={
+          <>
+            Four simple steps to{" "}
+            <em className="italic text-brass">your own platform.</em>
+          </>
+        }
         intro="Fyncho brings your business presence, services, team, customers, bookings and payments together in one place, so you can get started without managing separate systems."
         image="/assets/admin-website/how-it-works-banner.png"
         imageAlt="Professional service business workspace"
+        secondaryCta={{ label: "Explore features", to: "/features" }}
+        panel={{
+          title: "Your setup path",
+          badge: "4 steps",
+          items: [
+            { icon: UserCog, label: "Create your account" },
+            { icon: Globe2, label: "Choose your address" },
+            { icon: Sparkles, label: "Add services & team" },
+            { icon: CalendarCheck2, label: "Start taking bookings" },
+          ],
+          link: { label: "See all features", to: "/features" },
+        }}
+        meta={[
+          { label: "Time", value: "Ready in minutes" },
+          { label: "Setup", value: "No separate systems" },
+          { label: "Result", value: "A business address of your own" },
+        ]}
       />
 
       <section className="mx-auto max-w-7xl px-6 pb-16">
