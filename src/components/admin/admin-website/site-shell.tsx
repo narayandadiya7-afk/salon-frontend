@@ -137,6 +137,8 @@ export function PageHero({
     { label: "Experience", value: "Beautiful from first click." },
     { label: "Growth", value: "One connected platform." },
   ],
+  metaClassName = "grid grid-cols-1 sm:grid-cols-3",
+  metaStripClassName = "grid gap-4 sm:grid-cols-[1fr_auto] sm:items-end sm:gap-8",
 }: {
   eyebrow: string;
   topRight?: string;
@@ -149,6 +151,8 @@ export function PageHero({
   secondaryCta?: HeroCta;
   panel?: HeroPanel;
   meta?: Array<{ label: string; value: string }>;
+  metaClassName?: string;
+  metaStripClassName?: string;
 }) {
   return (
     <HeroShell
@@ -157,8 +161,8 @@ export function PageHero({
       image={image}
       imageAlt={imageAlt}
       bottom={
-        <div className="grid gap-4 sm:grid-cols-[1fr_auto] sm:items-end sm:gap-8">
-          <dl className="grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-6">
+        <div className={metaStripClassName}>
+          <dl className={`gap-3 sm:gap-6 ${metaClassName}`}>
             {meta.map((item) => (
               <div key={item.label}>
                 <dt className="font-mono text-[9px] uppercase tracking-[0.2em] text-primary-foreground/45">

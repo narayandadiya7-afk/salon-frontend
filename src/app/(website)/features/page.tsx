@@ -240,6 +240,8 @@ export default function FeaturesPage() {
           { label: "Connected", value: "Bookings, customers & payments" },
           { label: "Built for", value: "Service-based businesses" },
         ]}
+        metaClassName="contents"
+        metaStripClassName="grid grid-cols-2 items-end gap-3 sm:grid-cols-[1fr_1fr_1fr_auto] sm:gap-8"
       />
 
       {/* ── CONNECTED PLATFORM & CARDS ───────────────────────────────── */}
