@@ -51,7 +51,7 @@ export function HeroShell({
   return (
     <section
       className={
-        "page-banner relative isolate flex min-h-[50vh] lg:min-h-[720px] lg:max-h-[820px] flex-col overflow-hidden bg-primary " +
+        "page-banner relative isolate flex min-h-[50vh] lg:min-h-[720px] flex-col overflow-hidden bg-primary " +
         (flushBottom ? "" : "mb-8 sm:mb-12")
       }
     >
@@ -158,7 +158,7 @@ export function PageHero({
       imageAlt={imageAlt}
       bottom={
         <div className="grid gap-4 sm:grid-cols-[1fr_auto] sm:items-end sm:gap-8">
-          <dl className="hidden grid-cols-3 gap-6 sm:grid">
+          <dl className="grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-6">
             {meta.map((item) => (
               <div key={item.label}>
                 <dt className="font-mono text-[9px] uppercase tracking-[0.2em] text-primary-foreground/45">
@@ -183,7 +183,7 @@ export function PageHero({
       }
     >
       <div className="grid items-end gap-10 lg:grid-cols-12 lg:gap-12">
-        <div className={panel ? "lg:col-span-8" : "lg:col-span-12"}>
+        <div className={panel ? "min-w-0 lg:col-span-8" : "min-w-0 lg:col-span-12"}>
           <p className="anim-rise eyebrow text-brass">{kicker}</p>
 
           <h1 className="anim-rise-2 mt-5 max-w-5xl font-display text-5xl leading-[0.92] text-pretty text-primary-foreground sm:text-7xl lg:text-8xl">

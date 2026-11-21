@@ -168,7 +168,7 @@ function FeatureImageCard({
           <span className="size-2 rounded-full bg-muted-foreground/25" />
           <span className="size-2 rounded-full bg-muted-foreground/25" />
           <span className="size-2 rounded-full bg-muted-foreground/25" />
-          <span className="ml-3 flex-1 truncate rounded-full border border-line bg-muted px-3 py-1 font-mono text-[10px] text-muted-foreground">
+          <span className="ml-3 min-w-0 flex-1 truncate rounded-full border border-line bg-muted px-3 py-1 font-mono text-[10px] text-muted-foreground">
             {url}
           </span>
           <span className="ml-2 hidden rounded-full border border-line bg-surface px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass sm:block">
@@ -249,18 +249,19 @@ export default function FeaturesPage() {
       >
         <div className="mx-auto max-w-7xl px-6">
           <SectionHeading
+            natural
             eyebrow="One connected platform"
             title="Your business information and daily operations stay connected."
             description="Services, team availability, customers, bookings and payments work together so you can manage the business from one place — with consistent information, fewer manual steps and no need to rely on disconnected tools."
           />
 
-          <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
             {features.map((f, i) => {
               const Icon = featureIcons[i] ?? Sparkles;
               return (
                 <div
                   key={f.t}
-                  className="group relative flex min-h-72 flex-col overflow-hidden rounded-xl border border-line bg-surface p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-8"
+                  className="group relative flex min-h-0 flex-col overflow-hidden rounded-xl border border-line bg-surface p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:min-h-72 sm:p-8"
                 >
                   <div className="flex items-start justify-between gap-4 border-b border-line pb-5">
                     <span className="flex size-12 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground">
@@ -299,20 +300,20 @@ export default function FeaturesPage() {
           }
         >
           <div className="mx-auto max-w-7xl px-6">
-            <div className="grid items-center gap-6 sm:gap-8 lg:gap-12 lg:grid-cols-12 lg:gap-16">
+            <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
               <div
                 className={
-                  "scroll-reveal lg:col-span-5 " + (index % 2 === 1 ? "lg:order-2" : "")
+                  "scroll-reveal min-[1025px]:col-span-5 " + (index % 2 === 1 ? "min-[1025px]:order-2" : "")
                 }
               >
                 <span className="rule-brass mb-5" />
                 <p className="eyebrow">{chapter.eyebrow}</p>
 
-                <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+                <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
                   {chapter.title}
                 </h2>
 
-                <p className="mt-4 leading-relaxed text-pretty text-muted-foreground">
+                <p className="mt-4 leading-relaxed text-muted-foreground">
                   {chapter.description}
                 </p>
 
@@ -333,7 +334,7 @@ export default function FeaturesPage() {
 
               <div
                 className={
-                  "scroll-reveal lg:col-span-7 " + (index % 2 === 1 ? "lg:order-1" : "")
+                  "scroll-reveal min-[1025px]:col-span-7 " + (index % 2 === 1 ? "min-[1025px]:order-1" : "")
                 }
               >
                 <FeatureImageCard
@@ -360,18 +361,18 @@ export default function FeaturesPage() {
           }
         >
           <div className="mx-auto max-w-7xl px-6">
-            <div className="grid items-center gap-6 sm:gap-8 lg:gap-12 lg:grid-cols-12 lg:gap-16">
+            <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
               <div
-                className={"scroll-reveal lg:col-span-5 " + (dive.reverse ? "lg:order-2" : "")}
+                className={"scroll-reveal min-[1025px]:col-span-5 " + (dive.reverse ? "min-[1025px]:order-2" : "")}
               >
                 <span className="rule-brass mb-5" />
                 <p className="eyebrow">{dive.eyebrow}</p>
 
-                <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+                <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
                   {dive.title}
                 </h2>
 
-                <p className="mt-4 leading-relaxed text-pretty text-muted-foreground">
+                <p className="mt-4 leading-relaxed text-muted-foreground">
                   {dive.description}
                 </p>
 
@@ -391,7 +392,7 @@ export default function FeaturesPage() {
               </div>
 
               <div
-                className={"scroll-reveal lg:col-span-7 " + (dive.reverse ? "lg:order-1" : "")}
+                className={"scroll-reveal min-[1025px]:col-span-7 " + (dive.reverse ? "min-[1025px]:order-1" : "")}
               >
                 <FeatureImageCard
                   src={dive.image}
@@ -409,14 +410,14 @@ export default function FeaturesPage() {
       {/* ── PLATFORM ECOSYSTEM ───────────────────────────────────────── */}
       <section className="border-y border-line py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="scroll-reveal max-w-2xl">
+          <div className="scroll-reveal min-[1025px]:max-w-2xl">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">One connected platform</p>
 
-            <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
               Every feature works with the next.
             </h2>
-            <p className="mt-4 max-w-[52ch] text-pretty text-muted-foreground">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
               Services feed the booking calendar. Bookings build customer
               records. Payments attach to appointments. Your team sees the same
               schedule everywhere — with no disconnected tools, no duplicate
@@ -425,73 +426,71 @@ export default function FeaturesPage() {
             </p>
           </div>
 
-          <div className="scroll-reveal mt-12 grid gap-6 sm:gap-8 lg:gap-12 lg:grid-cols-12 lg:gap-16 lg:items-center">
-            <ol className="order-3 grid gap-5 sm:grid-cols-2 lg:order-none lg:col-span-12 lg:grid-cols-4">
-              {[
-                {
-                  t: "Services catalogue",
-                  d: "Prices, durations and descriptions flow directly into the booking calendar your customers see, so every option is clear and up to date.",
-                },
-                {
-                  t: "Online bookings",
-                  d: "Customers reserve real availability based on your services and team schedules, and your calendar stays accurate automatically.",
-                },
-                {
-                  t: "Customer records",
-                  d: "Every appointment builds a profile with visit history, preferences, membership and loyalty progress your team can rely on.",
-                },
-                {
-                  t: "Payments & deposits",
-                  d: "Deposits and online payments connect to each appointment and customer record, making it easy to track what has been paid.",
-                },
-              ].map((step, index) => {
-                const Icon = [Globe2, CalendarCheck2, Users, CreditCard][index] ?? Sparkles;
-                return (
-                  <li
-                    key={step.t}
-                    className="group relative min-h-72 overflow-hidden rounded-xl border border-line bg-surface p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-8"
-                  >
-                    <div className="flex items-start justify-between gap-4 border-b border-line pb-5">
-                      <span className="flex size-12 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground">
-                        <Icon size={19} strokeWidth={1.75} aria-hidden="true" />
-                      </span>
-                      <span className="font-mono text-xs tracking-[0.18em] text-muted-foreground/70">
-                        {String(index + 1).padStart(2, "0")}
-                      </span>
-                    </div>
+          <ol className="scroll-reveal mt-10 grid gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
+            {[
+              {
+                t: "Services catalogue",
+                d: "Prices, durations and descriptions flow directly into the booking calendar your customers see, so every option is clear and up to date.",
+              },
+              {
+                t: "Online bookings",
+                d: "Customers reserve real availability based on your services and team schedules, and your calendar stays accurate automatically.",
+              },
+              {
+                t: "Customer records",
+                d: "Every appointment builds a profile with visit history, preferences, membership and loyalty progress your team can rely on.",
+              },
+              {
+                t: "Payments & deposits",
+                d: "Deposits and online payments connect to each appointment and customer record, making it easy to track what has been paid.",
+              },
+            ].map((step, index) => {
+              const Icon = [Globe2, CalendarCheck2, Users, CreditCard][index] ?? Sparkles;
+              return (
+                <li
+                  key={step.t}
+                  className="group relative min-h-0 overflow-hidden rounded-xl border border-line bg-surface p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:min-h-72 sm:p-8"
+                >
+                  <div className="flex items-start justify-between gap-4 border-b border-line pb-5">
+                    <span className="flex size-12 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground">
+                      <Icon size={19} strokeWidth={1.75} aria-hidden="true" />
+                    </span>
+                    <span className="font-mono text-xs tracking-[0.18em] text-muted-foreground/70">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                  </div>
 
-                    <h3 className="mt-6 font-display text-xl leading-tight sm:text-2xl">
-                      {step.t}
-                    </h3>
-                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                      {step.d}
-                    </p>
+                  <h3 className="mt-6 font-display text-xl leading-tight sm:text-2xl">
+                    {step.t}
+                  </h3>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                    {step.d}
+                  </p>
 
-                    <span
-                      aria-hidden="true"
-                      className="pointer-events-none absolute inset-0 rounded-xl border-b-4 border-brass [clip-path:inset(0_100%_0_0)] transition-[clip-path] duration-400 group-hover:[clip-path:inset(0)]"
-                    />
-                  </li>
-                );
-              })}
-            </ol>
-          </div>
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 rounded-xl border-b-4 border-brass [clip-path:inset(0_100%_0_0)] transition-[clip-path] duration-400 group-hover:[clip-path:inset(0)]"
+                  />
+                </li>
+              );
+            })}
+          </ol>
         </div>
       </section>
 
       {/* ── DASHBOARD DEEP DIVE ────────────────────────────────────────── */}
       <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="grid items-center gap-6 sm:gap-8 lg:gap-12 lg:grid-cols-12 lg:gap-16">
-            <div className="scroll-reveal lg:col-span-5 lg:order-2">
+          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
+            <div className="scroll-reveal min-[1025px]:col-span-5 min-[1025px]:order-2">
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Business command center</p>
 
-              <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
                 Run the whole business from one screen.
               </h2>
 
-              <p className="mt-4 leading-relaxed text-pretty text-muted-foreground">
+              <p className="mt-4 leading-relaxed text-muted-foreground">
                 {"Today's appointments, tomorrow's revenue, your team's capacity"}
                 and customer activity all live on the same dashboard. With no
                 switching between tools and no duplicate entry, you get a clear
@@ -521,7 +520,7 @@ export default function FeaturesPage() {
               </ul>
             </div>
 
-            <div className="scroll-reveal lg:col-span-7 lg:order-1">
+            <div className="scroll-reveal min-[1025px]:col-span-7 min-[1025px]:order-1">
               <div className="mx-auto w-full overflow-hidden rounded-xl border border-line bg-background shadow-lift">
                 <div className="flex items-center gap-1.5 border-b border-line px-4 py-3">
                   <span className="size-2 rounded-full bg-muted-foreground/25" />
@@ -552,16 +551,16 @@ export default function FeaturesPage() {
       {/* ── MOBILE BOOKING ───────────────────────────────────────────── */}
       <section className="border-y border-line py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-        <div className="grid items-center gap-6 sm:gap-8 lg:gap-12 lg:grid-cols-12 lg:gap-16">
-          <div className="scroll-reveal order-1 lg:order-1 lg:col-span-5">
+        <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
+          <div className="scroll-reveal order-1 min-[1025px]:order-1 min-[1025px]:col-span-5">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">The customer side</p>
 
-            <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
               Make it simple for customers to discover, book and return.
             </h2>
 
-            <p className="mt-5 leading-relaxed text-pretty text-muted-foreground">
+            <p className="mt-5 leading-relaxed text-muted-foreground">
               Customers can explore your services, see available times, choose a
               team member where applicable, complete the booking and manage their
               appointments through your Fyncho business presence — a smooth
@@ -583,9 +582,9 @@ export default function FeaturesPage() {
                   "Use customer accounts and appointment history to manage upcoming visits and rebook favourite services with ease.",
                 ],
               ].map(([term, detail]) => (
-                <div key={term} className="grid grid-cols-3 gap-4 py-5">
+                <div key={term} className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-3 sm:gap-4">
                   <dt className="font-display text-xl">{term}</dt>
-                  <dd className="col-span-2 text-sm leading-relaxed text-muted-foreground">
+                  <dd className="text-sm leading-relaxed text-muted-foreground sm:col-span-2">
                     {detail}
                   </dd>
                 </div>
@@ -593,7 +592,7 @@ export default function FeaturesPage() {
             </dl>
           </div>
 
-          <div className="scroll-reveal order-2 lg:order-2 lg:col-span-7">
+          <div className="scroll-reveal order-2 min-[1025px]:order-2 min-[1025px]:col-span-7">
             <div className="overflow-hidden rounded-xl border border-line bg-surface shadow-lift">
               <Image
                 src="/assets/admin-website/mobile-booking.png"

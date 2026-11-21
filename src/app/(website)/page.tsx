@@ -487,13 +487,13 @@ export default function HomePage() {
       {/* ── SOLUTIONS ─────────────────────────────────────────────────── */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="scroll-reveal flex flex-wrap items-end justify-between gap-6">
-          <div className="max-w-2xl">
+          <div className="min-[1025px]:max-w-2xl">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Built for your business</p>
-            <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
               One platform for beauty, wellness, grooming, and beyond.
             </h2>
-            <p className="mt-4 text-pretty text-muted-foreground">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
               Whether you run a hair salon, barbershop, spa, nail studio, beauty
               clinic or work independently, Fyncho adapts to the way your
               service business operates — bringing bookings, services, team,
@@ -534,16 +534,16 @@ export default function HomePage() {
 
       {/* ── BUSINESS ADDRESS ──────────────────────────────────────────── */}
       <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-6 sm:gap-8 lg:gap-12 px-6 lg:grid-cols-12 lg:gap-8 sm:gap-12 lg:gap-16">
-          <div className="scroll-reveal lg:col-span-5">
+        <div className="mx-auto grid max-w-7xl items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 px-6 min-[1025px]:grid-cols-12 min-[1025px]:gap-8 min-[640px]:gap-12 min-[1025px]:gap-16">
+          <div className="scroll-reveal min-[1025px]:col-span-5">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Your business address</p>
 
-            <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
               Every business gets its own address.
             </h2>
 
-            <p className="mt-4 max-w-[48ch] text-pretty text-muted-foreground">
+            <p className="mt-4 min-[1025px]:max-w-[48ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
               Give your business its own professional online presence with a
               unique, memorable address that is ready to share anywhere — on
               social media, your website or directly with customers — so they
@@ -578,7 +578,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="scroll-reveal relative lg:col-span-7">
+          <div className="scroll-reveal relative min-[1025px]:col-span-7">
             <div
               aria-hidden="true"
               className="glow-pulse absolute -inset-4 rounded-[2rem] bg-brass/10 blur-2xl"
@@ -635,8 +635,8 @@ export default function HomePage() {
       {/* Image: /assets/admin-website/salon-hero.jpg (existing asset).
           A bespoke replacement prompt is in docs/homepage-image-prompts.md. */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="grid items-center gap-6 sm:gap-8 lg:gap-12 lg:grid-cols-12 lg:gap-8 sm:gap-12 lg:gap-16">
-          <div className="scroll-reveal order-2 lg:order-none lg:col-span-7">
+        <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-8 min-[640px]:gap-12 min-[1025px]:gap-16">
+          <div className="scroll-reveal order-2 min-[1025px]:order-none min-[1025px]:col-span-7">
             <figure className="mx-auto w-full overflow-hidden rounded-xl bg-primary shadow-card">
               <Image
                 src="/assets/admin-website/salon-hero.png"
@@ -661,15 +661,15 @@ export default function HomePage() {
             </figure>
           </div>
 
-          <div className="scroll-reveal order-1 lg:order-none lg:col-span-5">
+          <div className="scroll-reveal order-1 min-[1025px]:order-none min-[1025px]:col-span-5">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Your own business software</p>
 
-            <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
               Get your own business software in minutes.
             </h2>
 
-            <p className="mt-4 text-pretty text-muted-foreground">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
               Every business gets a professional online presence with the
               essential tools to showcase services, present your team, manage
               customers and accept bookings from day one — all set up in
@@ -701,17 +701,17 @@ export default function HomePage() {
       </section>
 
       {/* ── HOW IT WORKS ──────────────────────────────────────────────── */}
-      <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
+      <section className="border-t border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="scroll-reveal max-w-2xl">
+          <div className="scroll-reveal min-[1025px]:max-w-2xl">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">How it works</p>
 
-            <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
               Live in four considered steps.
             </h2>
 
-            <p className="mt-4 max-w-[52ch] text-pretty text-muted-foreground">
+            <p className="mt-4 min-[1025px]:max-w-[52ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
               From creating your account to taking your first booking, setup is
               guided, quick and entirely yours — with each step designed to get
               your services, availability and business details ready without
@@ -719,194 +719,203 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="scroll-reveal mt-12 grid gap-6 sm:gap-8 lg:gap-12 lg:grid-cols-12 lg:gap-8 sm:gap-12 lg:gap-16 lg:items-center">
-            <figure className="mx-auto w-full overflow-hidden rounded-xl border border-line bg-background shadow-lift order-2 lg:order-2 lg:col-span-7">
-              <Image
-                src="/assets/admin-website/launch-plan-banner.png"
-                alt="Business owner setting up a professional online presence"
-                width={2048}
-                height={1152}
-                sizes="(min-width: 1024px) 66vw, 92vw"
-                className="aspect-[16/9] w-full object-cover"
-              unoptimized
-              />
-              <figcaption className="flex min-h-24 items-end gap-4 border-t border-line bg-primary px-5 py-4 text-primary-foreground sm:px-7">
-                <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
-                <div className="min-w-0 flex-1">
-                  <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
-                    Guided setup
-                  </p>
-                  <p className="mt-1 w-full font-display text-xl leading-tight sm:text-2xl">
-                    From sign-up to accepting your first booking.
-                  </p>
-                </div>
-              </figcaption>
-            </figure>
+          <ol className="scroll-reveal mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {steps.map((step, index) => {
+              const Icon = stepIcons[index] ?? Sparkles;
 
-            <div className="flex min-h-full flex-col justify-between rounded-xl border border-line bg-background p-6 shadow-card sm:p-8 order-1 lg:order-1 lg:col-span-5">
-              <div>
-                <span className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass">Your launch plan</span>
-                <p className="mt-4 font-display text-2xl leading-tight sm:text-3xl">
-                  One guided setup. No technical work.
-                </p>
-                <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-                  Create your account, shape your business software, add services, and open your booking calendar — all in one guided flow.
-                </p>
-
-                <div className="mt-6 rounded-xl border border-line bg-surface/60 p-4">
-                  <div className="flex items-center justify-between gap-3">
-                    <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-muted-foreground">
-                      What you&apos;ll have at the end
-                    </p>
-                    <span className="rounded-full bg-brass/15 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
-                      ~10 min
+              return (
+                <li
+                  key={step.n}
+                  className="group relative min-h-72 overflow-hidden rounded-xl border border-line bg-background p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-8"
+                >
+                  <div className="flex items-start justify-between gap-4 border-b border-line pb-5">
+                    <span className="flex size-12 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground">
+                      <Icon size={19} strokeWidth={1.75} aria-hidden="true" />
+                    </span>
+                    <span className="font-mono text-xs tracking-[0.18em] text-muted-foreground/70">
+                      {String(index + 1).padStart(2, "0")}
                     </span>
                   </div>
+                  <h3 className="mt-7 font-display text-2xl leading-tight">{step.t}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                    {step.d}
+                  </p>
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 rounded-xl border-b-4 border-brass [clip-path:inset(0_100%_0_0)] transition-[clip-path] duration-400 group-hover:[clip-path:inset(0)]"
+                  />
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      </section>
 
-                  <ul className="mt-4 grid gap-2.5">
-                    {[
-                      "Your own professional business address",
-                      "Services, pricing, and team configured",
-                      "A live booking calendar customers can use",
-                      "Payments and deposits ready to accept",
-                      "A polished presence that reflects your brand",
-                    ].map((item) => (
-                      <li
-                        key={item}
-                        className="flex items-start gap-2.5 text-sm text-foreground"
-                      >
-                        <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
-                          <Check size={12} strokeWidth={3} aria-hidden="true" />
-                        </span>
-                        <span className="leading-snug">{item}</span>
-                      </li>
-                    ))}
-                  </ul>
+      {/* ── YOUR LAUNCH PLAN ──────────────────────────────────────────── */}
+      <section className="border-b border-line bg-background py-12 sm:py-16 lg:py-20 xl:py-24">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
+            <div className="scroll-reveal min-[1025px]:col-span-5">
+              <span className="rule-brass mb-5" />
+              <p className="eyebrow">Your launch plan</p>
+
+              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+                One guided setup. No technical work.
+              </h2>
+
+              <p className="mt-4 leading-relaxed text-muted-foreground">
+                Create your account, shape your business software, add services, and open your booking calendar — all in one guided flow.
+              </p>
+
+              <div className="mt-8">
+                <div className="flex items-center justify-between gap-3">
+                  <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-muted-foreground">
+                    What you&apos;ll have at the end
+                  </p>
+                  <span className="rounded-full bg-brass/15 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
+                    ~10 min
+                  </span>
                 </div>
 
+                <ul className="mt-4 space-y-3">
+                  {[
+                    "Your own professional business address",
+                    "Services, pricing, and team configured",
+                    "A live booking calendar customers can use",
+                    "Payments and deposits ready to accept",
+                    "A polished presence that reflects your brand",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
+                    >
+                      <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                        <Check size={12} strokeWidth={3} aria-hidden="true" />
+                      </span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
 
               <Link
                 href="/register"
-                className="btn-shine mt-8 inline-flex w-full items-center justify-center rounded-full bg-primary px-5 py-3 text-center text-sm font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-brass-soft hover:shadow-card"
+                className="btn-shine mt-8 inline-flex items-center justify-center rounded-full bg-primary px-5 py-3 text-center text-sm font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-brass-soft hover:shadow-card"
               >
                 Get Your Business Software
               </Link>
             </div>
 
-            <ol className="order-3 grid gap-5 sm:grid-cols-2 lg:order-none lg:col-span-12 lg:grid-cols-4">
-              {steps.map((step, index) => {
-                const Icon = stepIcons[index] ?? Sparkles;
-
-                return (
-                  <li
-                    key={step.n}
-                    className="group relative min-h-72 overflow-hidden rounded-xl border border-line bg-background p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-8"
-                  >
-                    <div className="flex items-start justify-between gap-4 border-b border-line pb-5">
-                      <span className="flex size-12 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground">
-                        <Icon size={19} strokeWidth={1.75} aria-hidden="true" />
-                      </span>
-                      <span className="font-mono text-xs tracking-[0.18em] text-muted-foreground/70">
-                        {String(index + 1).padStart(2, "0")}
-                      </span>
-                    </div>
-                    <h3 className="mt-7 font-display text-2xl leading-tight">{step.t}</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                      {step.d}
+            <div className="scroll-reveal min-[1025px]:col-span-7">
+              <figure className="overflow-hidden rounded-xl border border-line bg-background shadow-lift">
+                <Image
+                  src="/assets/admin-website/launch-plan-banner.png"
+                  alt="Business owner setting up a professional online presence"
+                  width={1600}
+                  height={900}
+                  sizes="(min-width: 1024px) 58vw, 92vw"
+                  className="aspect-[16/9] w-full object-cover"
+                  unoptimized
+                />
+                <figcaption className="flex min-h-24 items-end gap-4 border-t border-line bg-primary px-5 py-4 text-primary-foreground sm:px-7">
+                  <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
+                  <div className="min-w-0 flex-1">
+                    <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+                      Guided setup
                     </p>
-                    <span
-                      aria-hidden="true"
-                      className="pointer-events-none absolute inset-0 rounded-xl border-b-4 border-brass [clip-path:inset(0_100%_0_0)] transition-[clip-path] duration-400 group-hover:[clip-path:inset(0)]"
-                    />
-                  </li>
-                );
-              })}
-            </ol>
+                    <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">
+                      From sign-up to accepting your first booking.
+                    </p>
+                  </div>
+                </figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </section>
 
       {/* ── FEATURES ──────────────────────────────────────────────────── */}
-      <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="scroll-reveal flex flex-wrap items-end justify-between gap-6">
-          <div className="max-w-xl">
-            <span className="rule-brass mb-5" />
-            <p className="eyebrow">One platform</p>
-            <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
-              Everything your business needs, in one place.
-            </h2>
-            <p className="mt-4 max-w-[52ch] text-pretty text-muted-foreground">
-              From your business presence and online booking to team, customers,
-              payments and reports — everything you need to run your business is
-              connected in one platform, so information stays consistent and your
-              day-to-day operations stay in sync.
-            </p>
+      <div className="bg-surface">
+        <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
+          <div className="scroll-reveal flex flex-wrap items-end justify-between gap-6">
+            <div className="min-[1025px]:max-w-xl">
+              <span className="rule-brass mb-5" />
+              <p className="eyebrow">One platform</p>
+              <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+                Everything your business needs, in one place.
+              </h2>
+              <p className="mt-4 min-[1025px]:max-w-[52ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
+                From your business presence and online booking to team, customers,
+                payments and reports — everything you need to run your business is
+                connected in one platform, so information stays consistent and your
+                day-to-day operations stay in sync.
+              </p>
+            </div>
+  
+            <Link
+              href="/features"
+              className="group inline-flex items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
+            >
+              Explore all features
+              <ArrowRight
+                size={14}
+                className="transition-transform duration-300 group-hover:translate-x-1"
+                aria-hidden="true"
+              />
+            </Link>
           </div>
-
-          <Link
-            href="/features"
-            className="group inline-flex items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
-          >
-            Explore all features
-            <ArrowRight
-              size={14}
-              className="transition-transform duration-300 group-hover:translate-x-1"
-              aria-hidden="true"
-            />
-          </Link>
-        </div>
-
-        <div className="scroll-reveal mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {homePageFeatures.map((feature, index) => {
-            const Icon = featureIcons[index] ?? Sparkles;
-
-            return (
-              <div
-                key={feature.t}
-                className="group relative flex min-h-72 flex-col overflow-hidden rounded-xl border border-line bg-surface p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-8"
-              >
-                <div className="flex items-start justify-between gap-4 border-b border-line pb-5">
-                  <span className="flex size-12 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground">
-                    <Icon size={19} strokeWidth={1.75} aria-hidden="true" />
-                  </span>
-
-                  <span className="font-mono text-xs tracking-[0.18em] text-muted-foreground/70">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
+  
+          <div className="scroll-reveal mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {homePageFeatures.map((feature, index) => {
+              const Icon = featureIcons[index] ?? Sparkles;
+  
+              return (
+                <div
+                  key={feature.t}
+                  className="group relative flex min-h-72 flex-col overflow-hidden rounded-xl border border-line bg-background p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-8"
+                >
+                  <div className="flex items-start justify-between gap-4 border-b border-line pb-5">
+                    <span className="flex size-12 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground">
+                      <Icon size={19} strokeWidth={1.75} aria-hidden="true" />
+                    </span>
+  
+                    <span className="font-mono text-xs tracking-[0.18em] text-muted-foreground/70">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                  </div>
+  
+                  <h3 className="mt-6 font-display text-xl leading-tight sm:text-2xl">
+                    {feature.t}
+                  </h3>
+  
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                    {feature.d}
+                  </p>
+  
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 rounded-xl border-b-4 border-brass [clip-path:inset(0_100%_0_0)] transition-[clip-path] duration-400 group-hover:[clip-path:inset(0)]"
+                  />
                 </div>
-
-                <h3 className="mt-6 font-display text-xl leading-tight sm:text-2xl">
-                  {feature.t}
-                </h3>
-
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  {feature.d}
-                </p>
-
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 rounded-xl border-b-4 border-brass [clip-path:inset(0_100%_0_0)] transition-[clip-path] duration-400 group-hover:[clip-path:inset(0)]"
-                />
-              </div>
-            );
-          })}
-        </div>
-      </section>
+              );
+            })}
+          </div>
+        </section>
+      </div>
 
       {/* ── GALLERY ───────────────────────────────────────────────────── */}
       <section className="bg-primary py-20 text-primary-foreground sm:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="scroll-reveal flex flex-wrap items-end justify-between gap-6">
-            <div className="max-w-2xl">
+            <div className="min-[1025px]:max-w-2xl">
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Your gallery</p>
 
-              <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+              <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
                 Let the work speak before the first appointment.
               </h2>
 
-              <p className="mt-4 max-w-[52ch] text-pretty text-primary-foreground/65">
+              <p className="mt-4 min-[1025px]:max-w-[52ch] text-wrap text-primary-foreground/65 min-[1025px]:text-pretty">
                 Build a gallery that reflects the quality of your service and
                 the atmosphere of your space — showcase real results, highlight
                 your team’s work and make it effortless for customers to book
@@ -941,16 +950,16 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── ONLINE BOOKING ────────────────────────────────────────────── */}
+      {/* ── CUSTOMER JOURNEY ──────────────────────────────────────────── */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="scroll-reveal max-w-2xl">
+        <div className="scroll-reveal min-[1025px]:max-w-2xl">
           <span className="rule-brass mb-5" />
           <p className="eyebrow">The customer journey</p>
 
-          <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+          <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
             Five steps from discovery to repeat booking.
           </h2>
-          <p className="mt-4 max-w-[52ch] text-pretty text-muted-foreground">
+          <p className="mt-4 min-[1025px]:max-w-[52ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
             A seamless path from first visit to loyal customer — discover your
             business, choose the right service, book a convenient time, confirm
             with confidence and return with ease whenever they need you again.
@@ -991,65 +1000,71 @@ export default function HomePage() {
           })}
         </ol>
 
-        <div className="mt-16 grid items-center gap-6 sm:gap-8 lg:gap-12 border-t border-line pt-10 lg:grid-cols-12 lg:gap-8 sm:gap-12 lg:gap-16">
-          <div className="scroll-reveal order-1 lg:order-2 lg:col-span-5">
-            <span className="rule-brass mb-5" />
-            <p className="eyebrow">Online booking</p>
+      </section>
 
-            <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
-              Turn your business software into your 24/7 booking channel.
-            </h2>
-
-            <p className="mt-4 max-w-[46ch] text-pretty text-muted-foreground">
-              Customers book directly from your own business address — choosing
-              a service, a professional and a time that works for them, with
-              real availability, clear pricing and secure payments built into
-              every step.
-            </p>
-
-            <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link
-                href="/register"
-                className="btn-shine inline-flex w-full items-center justify-center rounded-full bg-primary px-5 py-3 text-center text-sm font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-brass-soft hover:shadow-card sm:w-auto sm:px-6"
-              >
-                Get Your Business Software
-              </Link>
-
-              <Link
-                href="/how-it-works"
-                className="flex w-full items-center justify-center rounded-full px-5 py-3 text-sm font-semibold text-foreground ring-1 ring-line transition-colors hover:bg-surface sm:w-auto"
-              >
-                See how booking works
-              </Link>
+      {/* ── ONLINE BOOKING ────────────────────────────────────────────── */}
+      <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
+            <div className="scroll-reveal order-1 min-[1025px]:order-2 min-[1025px]:col-span-5">
+              <span className="rule-brass mb-5" />
+              <p className="eyebrow">Online booking</p>
+  
+              <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+                Turn your business software into your 24/7 booking channel.
+              </h2>
+  
+              <p className="mt-4 min-[1025px]:max-w-[46ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
+                Customers book directly from your own business address — choosing
+                a service, a professional and a time that works for them, with
+                real availability, clear pricing and secure payments built into
+                every step.
+              </p>
+  
+              <div className="mt-8 flex flex-wrap items-center gap-3">
+                <Link
+                  href="/register"
+                  className="btn-shine inline-flex w-full items-center justify-center rounded-full bg-primary px-5 py-3 text-center text-sm font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-brass-soft hover:shadow-card sm:w-auto sm:px-6"
+                >
+                  Get Your Business Software
+                </Link>
+  
+                <Link
+                  href="/how-it-works"
+                  className="flex w-full items-center justify-center rounded-full px-5 py-3 text-sm font-semibold text-foreground ring-1 ring-line transition-colors hover:bg-surface sm:w-auto"
+                >
+                  See how booking works
+                </Link>
+              </div>
+  
+              <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-line pt-5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
+                <span>Deposits</span>
+                <span>Reminders</span>
+                <span>Customer accounts</span>
+              </div>
             </div>
-
-            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-line pt-5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
-              <span>Deposits</span>
-              <span>Reminders</span>
-              <span>Customer accounts</span>
-            </div>
-          </div>
-
-          <div className="scroll-reveal order-2 lg:order-1 lg:col-span-7">
-            <div className="overflow-hidden rounded-xl border border-line bg-background shadow-lift">
-              <Image
-                src="/assets/admin-website/mobile-booking.png"
-                alt="Fyncho customer booking experience"
-                width={1600}
-                height={900}
-                sizes="(min-width: 1024px) 58vw, 92vw"
-                className="aspect-[16/9] w-full object-cover"
-              unoptimized
-              />
-              <div className="flex min-h-24 items-end gap-4 border-t border-line bg-primary px-5 py-4 text-primary-foreground sm:px-7">
-                <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
-                <div className="min-w-0 flex-1">
-                  <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
-                    Online booking
-                  </p>
-                  <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">
-                    A complete booking experience, available around the clock.
-                  </p>
+  
+            <div className="scroll-reveal order-2 min-[1025px]:order-1 min-[1025px]:col-span-7">
+              <div className="overflow-hidden rounded-xl border border-line bg-background shadow-lift">
+                <Image
+                  src="/assets/admin-website/mobile-booking.png"
+                  alt="Fyncho customer booking experience"
+                  width={1600}
+                  height={900}
+                  sizes="(min-width: 1024px) 58vw, 92vw"
+                  className="aspect-[16/9] w-full object-cover"
+                unoptimized
+                />
+                <div className="flex min-h-24 items-end gap-4 border-t border-line bg-primary px-5 py-4 text-primary-foreground sm:px-7">
+                  <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
+                  <div className="min-w-0 flex-1">
+                    <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+                      Online booking
+                    </p>
+                    <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">
+                      A complete booking experience, available around the clock.
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1058,25 +1073,25 @@ export default function HomePage() {
       </section>
 
       {/* ── DASHBOARD ─────────────────────────────────────────────────── */}
-      <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
+      <section className="bg-background py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="scroll-reveal grid items-end gap-8 lg:grid-cols-12 lg:gap-6 sm:gap-8 lg:gap-12">
-            <div className="lg:col-span-7">
+          <div className="scroll-reveal grid items-end gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-6 min-[640px]:gap-8 min-[1025px]:gap-12">
+            <div className="min-[1025px]:col-span-7">
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Business management</p>
 
-              <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+              <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
                 Run your business from one dashboard.
               </h2>
 
-              <p className="mt-4 max-w-[52ch] text-pretty text-muted-foreground">
+              <p className="mt-4 min-[1025px]:max-w-[52ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
                 Appointments, revenue, customers, team activity, services, and
                 reports stay connected — so you always have a clear view of the
                 day ahead.
               </p>
             </div>
 
-            <div className="flex justify-start lg:col-span-5 lg:justify-end lg:self-end">
+            <div className="flex justify-start min-[1025px]:col-span-5 min-[1025px]:justify-end min-[1025px]:self-end">
               <Link
                 href="/features"
                 className="group inline-flex items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
@@ -1091,8 +1106,8 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="scroll-reveal mt-12 grid gap-6 sm:gap-8 lg:gap-12 lg:grid-cols-12 lg:gap-8 sm:gap-12 lg:gap-16 lg:items-stretch">
-            <div className="order-2 mx-auto w-full overflow-hidden rounded-xl border border-line bg-background shadow-lift lg:order-2 lg:col-span-7">
+          <div className="scroll-reveal mt-12 grid gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-8 min-[640px]:gap-12 min-[1025px]:gap-16 min-[1025px]:items-stretch">
+            <div className="order-2 mx-auto w-full overflow-hidden rounded-xl border border-line bg-surface shadow-lift min-[1025px]:order-2 min-[1025px]:col-span-7">
               <div className="flex items-center gap-1.5 border-b border-line px-4 py-3">
                 <span className="size-2 rounded-full bg-muted-foreground/25" />
                 <span className="size-2 rounded-full bg-muted-foreground/25" />
@@ -1112,7 +1127,7 @@ export default function HomePage() {
               />
             </div>
 
-            <div className="order-1 min-h-full rounded-xl border border-line bg-background p-6 shadow-card sm:p-8 lg:order-1 lg:col-span-5">
+            <div className="order-1 min-h-full rounded-xl border border-line bg-surface p-6 shadow-card sm:p-8 min-[1025px]:order-1 min-[1025px]:col-span-5">
               <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass">
                 One clear overview
               </p>
@@ -1123,11 +1138,11 @@ export default function HomePage() {
               {/* Two columns only where they genuinely fit: below 425px a single
                   "Appointments" cell ran past its edge and got clipped by the
                   rounded frame, so narrow screens get one label per row. */}
-              <div className="mt-6 grid grid-cols-1 gap-px overflow-hidden rounded-lg border border-line bg-line min-[425px]:grid-cols-2 lg:grid-cols-1">
+              <div className="mt-6 grid grid-cols-1 gap-px overflow-hidden rounded-lg border border-line bg-line min-[425px]:grid-cols-2 min-[1025px]:grid-cols-1">
                 {dashboardHighlights.map((item) => (
                   <div
                     key={item}
-                    className="flex items-center gap-2 bg-background px-4 py-3 text-sm text-muted-foreground"
+                    className="flex items-center gap-2 bg-surface px-4 py-3 text-sm text-muted-foreground"
                   >
                     <Check
                       size={13}
@@ -1191,16 +1206,16 @@ export default function HomePage() {
 
       {/* ── FAQ ───────────────────────────────────────────────────────── */}
       <section className="border-t border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="mx-auto grid max-w-7xl gap-6 sm:gap-8 lg:gap-12 px-6 lg:grid-cols-12 lg:gap-8 sm:gap-12 lg:gap-16">
-          <div className="scroll-reveal lg:col-span-5">
+        <div className="mx-auto grid max-w-7xl gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 px-6 min-[1025px]:grid-cols-12 min-[1025px]:gap-8 min-[640px]:gap-12 min-[1025px]:gap-16">
+          <div className="scroll-reveal min-[1025px]:col-span-5">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Frequently asked</p>
 
-            <h2 className="mt-4 text-4xl leading-tight text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
               Frequently asked questions.
             </h2>
 
-            <p className="mt-4 max-w-[38ch] text-pretty text-muted-foreground">
+            <p className="mt-4 min-[1025px]:max-w-[38ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
               Everything you need to know before giving your business its own
               software — answered clearly, in one place.
             </p>
@@ -1218,7 +1233,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="scroll-reveal lg:col-span-7">
+          <div className="scroll-reveal min-[1025px]:col-span-7">
             <div className="grid gap-3">
               {faqs.map((faq, index) => (
                 <FaqItem key={faq.q} index={index} question={faq.q} answer={faq.a} />
