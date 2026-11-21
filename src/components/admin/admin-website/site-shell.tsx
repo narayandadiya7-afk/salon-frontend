@@ -37,6 +37,7 @@ export function HeroShell({
   children,
   bottom,
   flushBottom = false,
+  heightClassName = "min-h-[50vh] lg:min-h-[720px]",
 }: {
   eyebrow: string;
   topRight?: string;
@@ -47,11 +48,14 @@ export function HeroShell({
   children: ReactNode;
   bottom?: ReactNode;
   flushBottom?: boolean;
+  heightClassName?: string;
 }) {
   return (
     <section
       className={
-        "page-banner relative isolate flex min-h-[50vh] lg:min-h-[720px] flex-col overflow-hidden bg-primary " +
+        "page-banner relative isolate flex " +
+        heightClassName +
+        " flex-col overflow-hidden bg-primary " +
         (flushBottom ? "" : "mb-8 sm:mb-12")
       }
     >
@@ -137,8 +141,9 @@ export function PageHero({
     { label: "Experience", value: "Beautiful from first click." },
     { label: "Growth", value: "One connected platform." },
   ],
-  metaClassName = "grid grid-cols-1 sm:grid-cols-3",
-  metaStripClassName = "grid gap-4 sm:grid-cols-[1fr_auto] sm:items-end sm:gap-8",
+  metaClassName = "contents",
+  metaStripClassName = "grid grid-cols-2 items-start gap-3 sm:grid-cols-[1fr_1fr_1fr_auto] sm:gap-8",
+  heightClassName = "min-h-[calc(100svh-4rem)] min-[1600px]:min-h-[720px]",
 }: {
   eyebrow: string;
   topRight?: string;
@@ -153,6 +158,7 @@ export function PageHero({
   meta?: Array<{ label: string; value: string }>;
   metaClassName?: string;
   metaStripClassName?: string;
+  heightClassName?: string;
 }) {
   return (
     <HeroShell
@@ -160,6 +166,7 @@ export function PageHero({
       topRight={topRight}
       image={image}
       imageAlt={imageAlt}
+      heightClassName={heightClassName}
       bottom={
         <div className={metaStripClassName}>
           <dl className={`gap-3 sm:gap-6 ${metaClassName}`}>
