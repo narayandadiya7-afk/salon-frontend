@@ -13,6 +13,9 @@ type HeroPanel = {
   link?: HeroCta;
 };
 
+export const BANNER_VIEWPORT_HEIGHT_CLASS =
+  "min-h-[calc(100svh-4rem)] min-[1600px]:min-h-[720px]";
+
 export function SiteShell({ children }: { children: ReactNode }) {
   return (
     <div className="avivane-site min-h-screen bg-background">
@@ -107,7 +110,7 @@ export function HeroShell({
             </p>
           </div>
 
-          <div className="flex-1 py-10 lg:content-center lg:py-14">{children}</div>
+          <div className="flex flex-1 flex-col justify-center py-10 lg:py-14">{children}</div>
 
           {bottom && (
             <div className="anim-rise-4 border-t border-primary-foreground/20 pt-5">
@@ -143,7 +146,7 @@ export function PageHero({
   ],
   metaClassName = "contents",
   metaStripClassName = "grid grid-cols-2 items-start gap-3 sm:grid-cols-[1fr_1fr_1fr_auto] sm:gap-8",
-  heightClassName = "min-h-[calc(100svh-4rem)] min-[1600px]:min-h-[720px]",
+  heightClassName = BANNER_VIEWPORT_HEIGHT_CLASS,
 }: {
   eyebrow: string;
   topRight?: string;

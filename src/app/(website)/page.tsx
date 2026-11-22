@@ -16,7 +16,11 @@ import {
   Users,
   ArrowRight,
 } from "lucide-react";
-import { SiteShell, HeroShell } from "@/components/admin/admin-website/site-shell";
+import {
+  SiteShell,
+  HeroShell,
+  BANNER_VIEWPORT_HEIGHT_CLASS,
+} from "@/components/admin/admin-website/site-shell";
 import { FaqItem } from "@/components/admin/admin-website/faq-item";
 import { LoopRail } from "@/components/admin/admin-website/looping-rail";
 import {
@@ -354,6 +358,7 @@ export default function HomePage() {
       <HeroShell
         eyebrow="Home"
         flushBottom
+        heightClassName={BANNER_VIEWPORT_HEIGHT_CLASS}
         videoSrc="/assets/admin-website/home-banner.mp4"
         poster="/assets/admin-website/home-banner.png"
         imageAlt="Premium modern salon interior with warm light and brass details"
@@ -800,7 +805,7 @@ export default function HomePage() {
 
               <Link
                 href="/register"
-                className="btn-shine mt-8 inline-flex items-center justify-center rounded-full bg-primary px-5 py-3 text-center text-sm font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-brass-soft hover:shadow-card"
+                className="btn-shine mt-8 inline-flex w-full items-center justify-center rounded-full bg-primary px-5 py-3 text-center text-sm font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-brass-soft hover:shadow-card sm:w-auto"
               >
                 Get Your Business Software
               </Link>
