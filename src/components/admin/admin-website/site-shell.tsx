@@ -13,8 +13,7 @@ type HeroPanel = {
   link?: HeroCta;
 };
 
-export const BANNER_VIEWPORT_HEIGHT_CLASS =
-  "min-h-[calc(100svh-4rem)] min-[1600px]:min-h-[720px]";
+export const BANNER_VIEWPORT_HEIGHT_CLASS = "min-h-[calc(100svh-4rem)]";
 
 export function SiteShell({ children }: { children: ReactNode }) {
   return (
@@ -40,7 +39,7 @@ export function HeroShell({
   children,
   bottom,
   flushBottom = false,
-  heightClassName = "min-h-[50vh] lg:min-h-[720px]",
+  heightClassName = BANNER_VIEWPORT_HEIGHT_CLASS,
 }: {
   eyebrow: string;
   topRight?: string;
@@ -96,9 +95,9 @@ export function HeroShell({
       )}
       <div className="banner-shade absolute inset-0" />
 
-      {/* Same container as the header (mx-auto max-w-7xl px-6): the frame lines
-          up with the header and page-section content by construction, and the
-          inner padding restores the previous banner content inset. */}
+      {/* Same container as the header (mx-auto max-w-7xl with the shared
+          content width): the frame lines up with the header and page-section
+          content by construction, and the inner padding keeps the banner inset. */}
       <div className="relative mx-auto flex w-full max-w-7xl flex-1 flex-col px-6 py-6">
         <div className="flex flex-1 flex-col border border-primary-foreground/15 px-4 pb-4 pt-6 sm:px-4 sm:pb-8 lg:px-6">
           <div className="anim-rise flex items-center justify-between border-b border-primary-foreground/20 pb-5">
