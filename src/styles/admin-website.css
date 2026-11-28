@@ -16,14 +16,14 @@
   width: 100%;
   max-width: 100%;
   --container-max-width: 1600px;
-  --content-width: min(95%, var(--container-max-width, 1600px)) !important;
+  --content-width: min(92%, var(--container-max-width, 1600px)) !important;
 }
 
 /* Keep marketing content edges aligned with the shared header and footer. */
 .avivane-site .mx-auto.max-w-7xl {
   max-width: var(--content-width) !important;
   /* The 95% width already creates the side gap; drop the per-section px-6. */
-  /* padding-inline: 0 !important; */
+  padding-inline: 0 !important;
 }
 
 @theme inline {
@@ -336,17 +336,14 @@ html .avivane-site {
   animation-range: entry 0% cover 24%;
 }
 
-@media(max-width: 1200px){
-  .avivane-site .mx-auto.max-w-7xl {
-  padding-inline: 0 !important;
-}
+/* Slightly more breathing room on the smallest screens. */
+@media (max-width: 575px) {
+  .avivane-site {
+    --content-width: min(93%, var(--container-max-width, 1600px)) !important;
+  }
 }
 
 @media (max-width: 639px) {
-  .avivane-site {
-  --container-max-width: 1600px;
-  --content-width: min(90%, var(--container-max-width, 1600px)) !important;
-}
   .banner-shade {
     background:
       linear-gradient(90deg, color-mix(in oklab, var(--foreground) 78%, transparent), color-mix(in oklab, var(--foreground) 68%, transparent)),

@@ -343,11 +343,9 @@ export default function SolutionsPage() {
       {solutionGroups.map((group, gi) => (
         <section
           key={group.group}
-          className={`${
-            gi === 0
-              ? "pb-12 pt-8 sm:pb-16 sm:pt-10 lg:pb-20 lg:pt-12 xl:pb-24 xl:pt-14"
-              : "py-12 sm:py-16 lg:py-20 xl:py-24"
-          } ${gi % 2 === 1 ? "border-y border-line bg-surface" : ""}`}
+          className={`py-12 sm:py-16 lg:py-20 xl:py-24 ${
+            gi % 2 === 1 ? "border-y border-line bg-surface" : ""
+          }`}
         >
           <div className="mx-auto max-w-7xl px-6">
             <div className="scroll-reveal">

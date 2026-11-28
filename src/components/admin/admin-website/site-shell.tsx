@@ -38,7 +38,6 @@ export function HeroShell({
   poster,
   children,
   bottom,
-  flushBottom = false,
   heightClassName = BANNER_VIEWPORT_HEIGHT_CLASS,
 }: {
   eyebrow: string;
@@ -49,7 +48,6 @@ export function HeroShell({
   poster?: string;
   children: ReactNode;
   bottom?: ReactNode;
-  flushBottom?: boolean;
   heightClassName?: string;
 }) {
   return (
@@ -57,8 +55,7 @@ export function HeroShell({
       className={
         "page-banner relative isolate flex " +
         heightClassName +
-        " flex-col overflow-hidden bg-primary " +
-        (flushBottom ? "" : "mb-8 sm:mb-12")
+        " flex-col overflow-hidden bg-primary"
       }
     >
       {videoSrc ? (

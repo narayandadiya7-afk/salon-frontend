@@ -357,7 +357,6 @@ export default function HomePage() {
       {/* ── HERO ───────────────────────────────────────────────────────── */}
       <HeroShell
         eyebrow="Home"
-        flushBottom
         heightClassName={BANNER_VIEWPORT_HEIGHT_CLASS}
         videoSrc="/assets/admin-website/home-banner.mp4"
         poster="/assets/admin-website/home-banner.png"
@@ -483,7 +482,7 @@ export default function HomePage() {
       </section>
 
       {/* ── PROOF POINTS ──────────────────────────────────────────────── */}
-      <section className="bg-background py-10 sm:py-12">
+      <section className="bg-background pt-10 sm:pt-12">
         <div className="mx-auto w-full max-w-7xl px-6">
           <MetricBand items={metrics} />
         </div>
@@ -1272,7 +1271,7 @@ export default function HomePage() {
 
       <ClosingCta
         title="Ready to give your business its own software?"
-        description="Create your account, choose your unique business address, and start building your professional business presence today."
+        description="Create your account, choose your unique business address, and start building your professional business presence today. Services, bookings, customers and payments stay connected in one place."
         secondary={{ label: "View Pricing", to: "/pricing" }}
       />
     </SiteShell>

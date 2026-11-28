@@ -245,7 +245,7 @@ export default function FeaturesPage() {
       {/* ── CONNECTED PLATFORM & CARDS ───────────────────────────────── */}
       <section
         id="platform-overview"
-        className="scroll-mt-20 pb-12 pt-8 sm:pb-16 sm:pt-10 lg:pb-20 lg:pt-12 xl:pb-24 xl:pt-14"
+        className="scroll-mt-20 py-12 sm:py-16 lg:py-20 xl:py-24"
       >
         <div className="mx-auto max-w-7xl px-6">
           <SectionHeading

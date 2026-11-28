@@ -81,7 +81,7 @@ export function SolutionPageTemplate({
       />
 
       {/* CHALLENGES */}
-      <section className="mx-auto max-w-7xl px-6 pb-20">
+      <section className="mx-auto max-w-7xl px-6 py-20">
         <SectionHeading
           eyebrow="The challenges"
           title="Running this type of business has its own complexity."

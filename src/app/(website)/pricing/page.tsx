@@ -294,7 +294,7 @@ export default function PricingPage() {
         ]}
       />
 
-      <section className="mx-auto max-w-7xl px-6 pb-20">
+      <section className="mx-auto max-w-7xl px-6 py-20 sm:py-28">
         <div className="relative overflow-hidden rounded-3xl bg-primary px-8 py-14 shadow-lift ring-1 ring-brass/30 sm:px-14 sm:py-20">
           <div className="grid gap-12 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-6">
