@@ -316,7 +316,7 @@ export default function SolutionsPage() {
             <em className="italic text-brass">actually runs.</em>
           </>
         }
-        intro="The platform is the same. The fit is not. Fyncho adapts to the needs of service-based businesses — from an independent professional to a growing team or multi-location business."
+        intro="Fyncho adapts the same connected platform to every service business — from an independent professional to a growing team or multi-location business. Set up your services, availability and bookings your way."
         image="/assets/admin-website/solution-banner.png"
         imageAlt="Beauty professional styling a customer in a premium studio"
         secondaryCta={{ label: "Explore features", to: "/features" }}
@@ -370,15 +370,6 @@ export default function SolutionsPage() {
           </div>
         </section>
       ))}
-
-      <section className="mx-auto max-w-7xl px-6 py-12 text-center sm:py-16 lg:py-20 xl:py-24">
-        <Link
-          href="/register"
-          className="rounded-full bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-brass-soft"
-        >
-          Get Your Business Software
-        </Link>
-      </section>
 
       <section className="border-y border-line py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
