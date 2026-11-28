@@ -510,7 +510,7 @@ export default function SolutionsPage() {
 
       <ClosingCta
         title="Choose a platform that fits the business you are building."
-        description="Launch your business software with the tools you need today and grow with Fyncho as your business evolves."
+        description="Launch your business software with the tools you need today and grow with Fyncho as your business evolves. Services, team schedules, bookings, customers and payments stay connected in one place."
         secondary={{ label: "Explore Features", to: "/features" }}
       />
     </SiteShell>

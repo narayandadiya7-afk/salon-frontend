@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { BarChart3, Bell, CalendarCheck2, CreditCard, Globe2, Users } from "lucide-react";
 import { SiteShell, PageHero } from "@/components/admin/admin-website/site-shell";
@@ -81,37 +82,50 @@ export function SolutionPageTemplate({
       />
 
       {/* CHALLENGES */}
-      <section className="mx-auto max-w-7xl px-6 py-20">
-        <SectionHeading
-          eyebrow="The challenges"
-          title="Running this type of business has its own complexity."
-        />
-        <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
+        <div className="scroll-reveal">
+          <SectionHeading
+            natural
+            eyebrow="The challenges"
+            title="Running this type of business has its own complexity."
+          />
+        </div>
+        <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
           {challenges.map((c, i) => (
-            <div key={c.title} className="card-lux p-7">
+            <div key={c.title} className="card-lux min-h-0 p-6 sm:p-8">
               <span className="numeral">{String(i + 1).padStart(2, "0")}</span>
-              <h3 className="mt-4 text-2xl">{c.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{c.description}</p>
+              <h3 className="mt-4 font-display text-xl leading-tight sm:text-2xl">{c.title}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                {c.description}
+              </p>
             </div>
           ))}
         </div>
       </section>
 
       {/* HOW FYNCHO HELPS */}
-      <section className="border-y border-line bg-surface py-20">
+      <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <SectionHeading
-            eyebrow="How Fyncho helps"
-            title="One platform covering every part of the operation."
-          />
-          <div className="mt-10 divide-y divide-line border-y border-line">
+          <div className="scroll-reveal">
+            <SectionHeading
+              natural
+              eyebrow="How Fyncho helps"
+              title="One platform covering every part of the operation."
+            />
+          </div>
+          <div className="mt-10 divide-y divide-line border-y border-line sm:mt-12">
             {howFynchoHelps.map((item, index) => (
-              <div key={item.title} className="grid gap-4 py-7 sm:grid-cols-12">
-                <span className="font-mono text-xs text-brass sm:col-span-1">
+              <div
+                key={item.title}
+                className="scroll-reveal grid gap-4 py-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-12 sm:py-7"
+              >
+                <span className="font-mono text-xs text-brass min-[1025px]:col-span-1">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <h3 className="text-2xl sm:col-span-3">{item.title}</h3>
-                <p className="leading-relaxed text-muted-foreground sm:col-span-8">
+                <h3 className="font-display text-xl leading-tight min-[1025px]:col-span-3 sm:text-2xl">
+                  {item.title}
+                </h3>
+                <p className="min-[1025px]:col-span-8 text-sm leading-relaxed text-muted-foreground sm:text-base">
                   {item.description}
                 </p>
               </div>
@@ -121,17 +135,20 @@ export function SolutionPageTemplate({
       </section>
 
       {/* USE CASES */}
-      <section className="mx-auto max-w-7xl px-6 py-20">
-        <div className="grid gap-12 lg:grid-cols-2">
-          <SectionHeading
-            eyebrow="Use cases"
-            title="Typical services and scenarios Fyncho handles."
-          />
-          <ul className="space-y-3">
+      <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
+        <div className="grid gap-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-12 min-[1025px]:gap-16">
+          <div className="scroll-reveal min-[1025px]:col-span-5">
+            <SectionHeading
+              natural
+              eyebrow="Use cases"
+              title="Typical services and scenarios Fyncho handles."
+            />
+          </div>
+          <ul className="scroll-reveal min-[1025px]:col-span-7 space-y-3">
             {useCases.map((uc) => (
               <li
                 key={uc}
-                className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
+                className="flex items-start gap-3 border-b border-line pb-3 text-sm leading-relaxed last:border-b-0 sm:text-base"
               >
                 <span className="mt-0.5 text-brass">✓</span>
                 <span>{uc}</span>
@@ -142,14 +159,16 @@ export function SolutionPageTemplate({
       </section>
 
       {/* BENEFITS */}
-      <section className="border-y border-line bg-surface py-20">
+      <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <SectionHeading eyebrow="Benefits" title="What changes when you run on Fyncho." />
-          <div className="mt-10 grid gap-8 sm:grid-cols-3">
+          <div className="scroll-reveal">
+            <SectionHeading natural eyebrow="Benefits" title="What changes when you run on Fyncho." />
+          </div>
+          <div className="mt-10 grid gap-5 sm:mt-12 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
             {benefits.map((b, i) => (
-              <article key={b} className="border-t border-brass pt-6">
+              <article key={b} className="scroll-reveal border-t border-brass pt-6">
                 <span className="font-mono text-xs text-brass">0{i + 1}</span>
-                <p className="mt-4 font-display text-2xl leading-snug">{b}</p>
+                <p className="mt-4 font-display text-xl leading-snug sm:text-2xl">{b}</p>
               </article>
             ))}
           </div>
@@ -157,14 +176,15 @@ export function SolutionPageTemplate({
       </section>
 
       {/* DASHBOARD PREVIEW */}
-      <section className="mx-auto max-w-7xl px-6 py-20">
-        <div className="grid gap-12 lg:grid-cols-2">
-          <div>
+      <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
+        <div className="grid gap-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-12 min-[1025px]:gap-16">
+          <div className="scroll-reveal min-[1025px]:col-span-5">
+            <span className="rule-brass mb-5" />
             <p className="eyebrow">Business dashboard</p>
-            <h2 className="mt-3 text-4xl leading-tight text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
               One view of your whole operation.
             </h2>
-            <p className="mt-4 text-pretty text-muted-foreground">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
               Appointments, revenue, customers, staff, services and reports — accessible from the
               moment your business goes live on Fyncho.
             </p>
@@ -178,35 +198,38 @@ export function SolutionPageTemplate({
               </span>
             </Link>
           </div>
-          <img
-            src="/assets/admin-website/dashboard-preview.jpg"
-            alt="Fyncho business dashboard"
-            loading="lazy"
-            width={1408}
-            height={912}
-            className="w-full rounded-2xl border border-line shadow-lift"
-          />
+          <figure className="scroll-reveal overflow-hidden rounded-xl border border-line bg-background shadow-lift">
+            <Image
+              src="/assets/admin-website/dashboard-preview.jpg"
+              alt="Fyncho business dashboard"
+              width={1408}
+              height={912}
+              sizes="(min-width: 1025px) 58vw, 92vw"
+              className="aspect-[16/10] w-full object-cover"
+              unoptimized
+            />
+          </figure>
         </div>
       </section>
 
       {/* RELATED SOLUTIONS */}
       {relatedSolutions.length > 0 && (
-        <section className="border-y border-line bg-surface py-16">
+        <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
           <div className="mx-auto max-w-7xl px-6">
-            <p className="eyebrow mb-8">Related solutions</p>
-            <div className="flex flex-wrap gap-3">
+            <p className="eyebrow mb-6 scroll-reveal sm:mb-8">Related solutions</p>
+            <div className="scroll-reveal flex flex-wrap gap-2.5 sm:gap-3">
               {relatedSolutions.map((r) => (
                 <Link
                   key={r.to}
                   href={r.to}
-                  className="rounded-full border border-line bg-background px-5 py-2.5 text-sm text-muted-foreground transition-colors hover:border-brass hover:text-foreground"
+                  className="rounded-full border border-line bg-background px-4 py-2.5 text-xs text-muted-foreground transition-colors hover:border-brass hover:text-foreground sm:px-5 sm:text-sm"
                 >
                   {r.label}
                 </Link>
               ))}
               <Link
                 href="/solutions"
-                className="group inline-flex items-center gap-2 rounded-full border border-brass/40 bg-background px-5 py-2.5 text-sm text-brass-soft transition-colors hover:border-brass hover:text-brass"
+                className="group inline-flex items-center gap-2 rounded-full border border-brass/40 bg-background px-4 py-2.5 text-xs text-brass-soft transition-colors hover:border-brass hover:text-brass sm:px-5 sm:text-sm"
               >
                 All solutions
                 <span className="transition-transform duration-300 group-hover:translate-x-1">
