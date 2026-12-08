@@ -161,7 +161,7 @@ export default function CustomersPage() {
           <div className="mb-10 max-w-2xl">
             <p className="eyebrow">Different businesses</p>
 
-            <h2 className="mt-3 text-4xl leading-tight text-balance sm:text-5xl">
+            <h2 className="mt-3 text-4xl leading-tight sm:text-5xl">
               The same platform. A different fit for every business.
             </h2>
 

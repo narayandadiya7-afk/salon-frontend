@@ -494,7 +494,7 @@ export default function HomePage() {
           <div className="min-[1025px]:max-w-2xl">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Built for your business</p>
-            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
               One platform for beauty, wellness, grooming, and beyond.
             </h2>
             <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
@@ -543,11 +543,11 @@ export default function HomePage() {
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Your business address</p>
 
-            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
               Every business gets its own address.
             </h2>
 
-            <p className="mt-4 min-[1025px]:max-w-[48ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
               Give your business its own professional online presence with a
               unique, memorable address that is ready to share anywhere — on
               social media, your website or directly with customers — so they
@@ -669,7 +669,7 @@ export default function HomePage() {
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Your own business software</p>
 
-            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
               Get your own business software in minutes.
             </h2>
 
@@ -711,11 +711,11 @@ export default function HomePage() {
             <span className="rule-brass mb-5" />
             <p className="eyebrow">How it works</p>
 
-            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
               Live in four considered steps.
             </h2>
 
-            <p className="mt-4 min-[1025px]:max-w-[52ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
               From creating your account to taking your first booking, setup is
               guided, quick and entirely yours — with each step designed to get
               your services, availability and business details ready without
@@ -767,7 +767,7 @@ export default function HomePage() {
                 One guided setup. No technical work.
               </h2>
 
-              <p className="mt-4 leading-relaxed text-muted-foreground">
+              <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">
                 Create your account, shape your business software, add services, and open your booking calendar — all in one guided flow.
               </p>
 
@@ -842,13 +842,13 @@ export default function HomePage() {
       <div className="bg-surface">
         <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
           <div className="scroll-reveal flex flex-wrap items-end justify-between gap-6">
-            <div className="min-[1025px]:max-w-xl">
+            <div className="min-[1025px]:max-w-2xl">
               <span className="rule-brass mb-5" />
               <p className="eyebrow">One platform</p>
-              <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
                 Everything your business needs, in one place.
               </h2>
-              <p className="mt-4 min-[1025px]:max-w-[52ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
+              <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
                 From your business presence and online booking to team, customers,
                 payments and reports — everything you need to run your business is
                 connected in one platform, so information stays consistent and your
@@ -915,11 +915,11 @@ export default function HomePage() {
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Your gallery</p>
 
-              <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
                 Let the work speak before the first appointment.
               </h2>
 
-              <p className="mt-4 min-[1025px]:max-w-[52ch] text-wrap text-primary-foreground/65 min-[1025px]:text-pretty">
+              <p className="mt-4 text-wrap text-primary-foreground/65 min-[1025px]:text-pretty">
                 Build a gallery that reflects the quality of your service and
                 the atmosphere of your space — showcase real results, highlight
                 your team’s work and make it effortless for customers to book
@@ -960,10 +960,10 @@ export default function HomePage() {
           <span className="rule-brass mb-5" />
           <p className="eyebrow">The customer journey</p>
 
-          <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+          <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
             Five steps from discovery to repeat booking.
           </h2>
-          <p className="mt-4 min-[1025px]:max-w-[52ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
+          <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
             A seamless path from first visit to loyal customer — discover your
             business, choose the right service, book a convenient time, confirm
             with confidence and return with ease whenever they need you again.
@@ -1014,11 +1014,11 @@ export default function HomePage() {
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Online booking</p>
   
-              <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
                 Turn your business software into your 24/7 booking channel.
               </h2>
   
-              <p className="mt-4 min-[1025px]:max-w-[46ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
+              <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
                 Customers book directly from your own business address — choosing
                 a service, a professional and a time that works for them, with
                 real availability, clear pricing and secure payments built into
@@ -1084,11 +1084,11 @@ export default function HomePage() {
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Business management</p>
 
-              <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
                 Run your business from one dashboard.
               </h2>
 
-              <p className="mt-4 min-[1025px]:max-w-[52ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
+              <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
                 Appointments, revenue, customers, team activity, services, and
                 reports stay connected — so you always have a clear view of the
                 day ahead.
@@ -1215,11 +1215,11 @@ export default function HomePage() {
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Frequently asked</p>
 
-            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
               Frequently asked questions.
             </h2>
 
-            <p className="mt-4 min-[1025px]:max-w-[38ch] text-wrap text-muted-foreground min-[1025px]:text-pretty">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
               Everything you need to know before giving your business its own
               software — answered clearly, in one place.
             </p>

@@ -72,7 +72,7 @@ export default function AboutPage() {
       </section>
 
       <section className="mx-auto max-w-3xl px-6 py-20">
-        <h2 className="text-4xl text-balance sm:text-5xl">
+        <h2 className="text-4xl sm:text-5xl">
           What we are building
         </h2>
 

@@ -137,7 +137,7 @@ export default function HowItWorksPage() {
         <div className="mx-auto max-w-3xl px-6 text-center">
           <p className="eyebrow">Once you&apos;re ready</p>
 
-          <h2 className="mt-4 text-4xl text-balance sm:text-5xl">
+          <h2 className="mt-4 text-4xl sm:text-5xl">
             Your business has a place customers can return to.
           </h2>
 

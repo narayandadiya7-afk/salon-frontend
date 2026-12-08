@@ -217,7 +217,7 @@ function SectionIntro({
       <span className="rule-brass mb-5" />
       <p className="eyebrow">{eyebrow}</p>
 
-      <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+      <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
         {title}
       </h2>
 
@@ -290,9 +290,6 @@ function SolutionCard({ item, group }: { item: Solution; group: string }) {
           <h3 className="mt-1 font-display text-xl leading-tight text-primary-foreground">
             {item.t}
           </h3>
-          <p className="mt-2 text-xs leading-relaxed text-primary-foreground/65">
-            {item.d}
-          </p>
         </div>
 
         <span className="flex size-8 shrink-0 items-center justify-center rounded-full border border-primary-foreground/25 text-primary-foreground transition-colors duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-primary">
@@ -371,7 +368,7 @@ export default function SolutionsPage() {
         </section>
       ))}
 
-      <section className="border-y border-line py-12 sm:py-16 lg:py-20 xl:py-24">
+      <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-12 min-[1025px]:gap-16">
             <div className="scroll-reveal min-[1025px]:col-span-5">
@@ -402,15 +399,10 @@ export default function SolutionsPage() {
                 ].map(([title, copy], index) => (
                   <div
                     key={title}
-                    className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-12 sm:gap-4"
+                    className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-3 sm:gap-4"
                   >
-                    <span className="font-mono text-xs text-brass sm:col-span-1">
-                      0{index + 1}
-                    </span>
-                    <dt className="font-display text-xl sm:col-span-3">
-                      {title}
-                    </dt>
-                    <dd className="text-sm leading-relaxed text-muted-foreground sm:col-span-8">
+                    <dt className="font-display text-xl">{title}</dt>
+                    <dd className="text-sm leading-relaxed text-muted-foreground sm:col-span-2">
                       {copy}
                     </dd>
                   </div>

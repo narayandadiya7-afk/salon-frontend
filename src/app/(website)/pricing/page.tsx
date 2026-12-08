@@ -152,6 +152,7 @@ const included = [
       "Customer accounts",
       "Appointment history",
       "Memberships and loyalty",
+      "Customer contact details",
     ],
   },
   {
@@ -161,6 +162,7 @@ const included = [
       "Booking deposits",
       "Payment requirements",
       "Payment and booking information",
+      "Payment gateway options",
     ],
   },
   {
@@ -170,6 +172,7 @@ const included = [
       "Revenue reporting",
       "Booking reporting",
       "Business activity overview",
+      "Team performance insights",
     ],
   },
 ];
@@ -179,12 +182,12 @@ const includedIcons = [Globe2, CalendarCheck2, Users, Sparkles, CreditCard, BarC
 const includedHighlights = [
   [
     "One platform",
-    "Services, bookings, customers and payments stay connected in one place.",
+    "Services, bookings, customers and payments stay connected in one place. Your calendar and client records all live on the same platform.",
   ],
-  ["No tiers", "No feature-based subscription plans and no add-on modules."],
+  ["No tiers", "No feature-based subscription plans and no add-on modules. Everything is included in the platform fee, so nothing is locked behind a higher plan."],
   [
     "Ready from day one",
-    "Every capability is available as soon as your business goes live.",
+    "Every capability is available as soon as your business goes live. No setup wait, no feature unlocks, and no upgrade required to start taking bookings.",
   ],
 ] as const;
 
@@ -256,13 +259,14 @@ type ChargeLine = {
 const charges: ChargeLine[] = [
   {
     label: "Fyncho platform fee",
-    detail: `${PLATFORM_FEE_LABEL} on eligible booking and payment value processed through your Fyncho software.`,
+    detail:
+      `A usage-based platform fee of ${PLATFORM_FEE_LABEL} on eligible booking and payment value processed through your Fyncho business software. You pay nothing toward a fixed monthly software subscription — the fee scales with your activity, so quieter months cost less and every feature stays included with no tiers or upgrade paths.`,
     rate: PLATFORM_FEE_LABEL,
   },
   {
     label: "Payment gateway processing fee",
     detail:
-      "A separate third-party processing fee may apply to online payments. The applicable amount depends on the payment gateway and payment method.",
+      "A separate third-party processing fee may apply when customers pay online. The exact amount depends on the payment gateway, payment method and market where the transaction takes place, and it is charged independently of the Fyncho platform fee. It is not included in the platform fee percentage and appears as its own line item.",
     rateNote: "Applicable",
   },
 ];
@@ -272,14 +276,14 @@ const modelComparison = {
     label: "Subscription model",
     headline: "Fixed monthly payment",
     detail:
-      "A recurring software charge that remains due regardless of how much booking activity your business has.",
+      "A flat monthly software charge you pay every month whether your business is fully booked or quiet. It stays the same regardless of how many appointments you take or payments you process, and useful features are often locked behind pricier tiers.",
     formula: "Monthly subscription → fixed software cost",
   },
   fyncho: {
     label: "Fyncho model",
     headline: `${PLATFORM_FEE_LABEL} on eligible processed value`,
     detail:
-      "A percentage-based platform fee that follows the eligible booking and payment value processed through Fyncho.",
+      "A percentage-based platform fee that scales with the eligible booking and payment value processed through Fyncho. You pay more when you take more bookings and payments, and less when things are quieter — there's no flat monthly charge to cover when business slows down.",
     formula: "Processed booking value → platform fee → usage-based cost",
   },
 };
@@ -358,7 +362,7 @@ function SectionIntro({
       <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">{title}</h2>
 
       {description && (
-        <p className="mt-4 leading-relaxed text-muted-foreground">{description}</p>
+        <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">{description}</p>
       )}
     </div>
   );
@@ -471,7 +475,7 @@ export default function PricingPage() {
 
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="relative overflow-hidden rounded-3xl bg-primary px-6 py-10 shadow-lift ring-1 ring-brass/30 sm:px-10 sm:py-14 lg:px-14 lg:py-20">
-          <div className="grid gap-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-12 min-[1025px]:items-end">
+          <div className="grid gap-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-12 min-[1025px]:items-start">
             <div className="scroll-reveal min-[1025px]:col-span-6">
               <span className="rule-brass" />
 
@@ -520,11 +524,11 @@ export default function PricingPage() {
           <SectionIntro
             eyebrow="Why it works differently"
             title="A pricing model that follows your booking activity."
-            description="Instead of paying a fixed software subscription every month, your Fyncho platform fee is based on the eligible booking and payment value processed through the platform."
+            description="Instead of a fixed monthly subscription, your Fyncho platform fee is a percentage of eligible booking and payment value processed through the platform. The fee follows your activity, so you pay less in quieter months. Online payments may carry a separate gateway fee, and every feature is included with no tiers."
           />
 
-          <div className={`mt-10 ${splitGrid} min-[1025px]:items-stretch sm:mt-12`}>
-            <div className="grid h-full gap-4 min-[1025px]:col-span-5 min-[1025px]:grid-rows-2">
+          <div className={`mt-10 ${splitGrid} min-[1025px]:items-center sm:mt-12`}>
+            <div className="grid h-full gap-4 min-[1025px]:col-span-12 min-[1025px]:grid-cols-2">
               <div className="scroll-reveal group relative flex h-full flex-col overflow-hidden rounded-xl border border-line bg-background p-5 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-6">
                 <CardHeader icon={CreditCard} numeral="01" />
 
@@ -567,10 +571,6 @@ export default function PricingPage() {
                 />
               </div>
             </div>
-
-            <div className="scroll-reveal min-[1025px]:col-span-7">
-              <PricingImageCard image={pricingImages.model} />
-            </div>
           </div>
         </div>
       </section>
@@ -612,7 +612,7 @@ export default function PricingPage() {
               <SectionIntro
                 eyebrow="No feature restrictions"
                 title="Everything you need. One platform."
-                description="Every capability below is part of the standard Fyncho platform. There are no feature-based subscription tiers."
+                description="Every capability below is part of the standard Fyncho platform — online bookings, payments, customer records, reports, and more — all included from day one. No feature-based subscription tiers or paywalled add-ons."
               />
 
               <dl className="mt-8 divide-y divide-line border-y border-line">
@@ -628,16 +628,6 @@ export default function PricingPage() {
                   </div>
                 ))}
               </dl>
-
-              <Link
-                href="/features"
-                className="group mt-8 inline-flex items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
-              >
-                Explore all features
-                <span className="transition-transform duration-300 group-hover:translate-x-1">
-                  →
-                </span>
-              </Link>
             </div>
 
             <div className="scroll-reveal min-[1025px]:col-span-7">
@@ -710,7 +700,7 @@ export default function PricingPage() {
               <SectionIntro
                 eyebrow="Who Fyncho is for"
                 title="The same platform, whichever kind of service business you run."
-                description="These are business types, not pricing tiers. The platform and percentage-based pricing model remain the same."
+                description="These are business types, not pricing tiers. Whether you run a salon, spa, clinic, or studio, the platform and percentage-based pricing model stay the same — no feature tiers, no upgrade paths, and one clear rate for everyone."
               />
 
               <dl className="mt-8 divide-y divide-line border-y border-line">
@@ -743,8 +733,8 @@ export default function PricingPage() {
             description={`When customers pay online through Fyncho, the Fyncho platform fee and any payment gateway processing fee are separate charges. Fyncho's platform fee remains ${PLATFORM_FEE_LABEL}, while any payment gateway processing fee depends on the gateway and payment method used.`}
           />
 
-          <div className={`mt-10 ${splitGrid} min-[1025px]:items-stretch sm:mt-12`}>
-            <div className="grid h-full gap-4 min-[1025px]:col-span-5 min-[1025px]:grid-rows-2">
+          <div className={`mt-10 ${splitGrid} min-[1025px]:items-center sm:mt-12`}>
+            <div className="grid h-full gap-4 min-[1025px]:col-span-12 min-[1025px]:grid-cols-2">
               {charges.map((charge, i) => {
                 const Icon = i === 0 ? CreditCard : Globe2;
                 const dark = i === 1;
@@ -800,15 +790,11 @@ export default function PricingPage() {
                 );
               })}
             </div>
-
-            <div className="scroll-reveal min-[1025px]:col-span-7">
-              <PricingImageCard image={pricingImages.payments} />
-            </div>
           </div>
         </div>
       </section>
 
-      <section className="border-t border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
+      <section className="border-t border-line py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className={splitGrid}>
             <div className="scroll-reveal min-[1025px]:col-span-5">
@@ -834,7 +820,13 @@ export default function PricingPage() {
             <div className="scroll-reveal min-[1025px]:col-span-7">
               <div className="grid gap-3">
                 {faqs.map((faq, index) => (
-                  <FaqItem key={faq.q} index={index} question={faq.q} answer={faq.a} />
+                  <FaqItem
+                    key={faq.q}
+                    index={index}
+                    question={faq.q}
+                    answer={faq.a}
+                    className="bg-surface border-surface/40 text-secondary-foreground"
+                  />
                 ))}
               </div>
 

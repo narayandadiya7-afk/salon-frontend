@@ -313,7 +313,7 @@ export default function FeaturesPage() {
                   {chapter.title}
                 </h2>
 
-                <p className="mt-4 leading-relaxed text-muted-foreground">
+                <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">
                   {chapter.description}
                 </p>
 
@@ -372,7 +372,7 @@ export default function FeaturesPage() {
                   {dive.title}
                 </h2>
 
-                <p className="mt-4 leading-relaxed text-muted-foreground">
+                <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">
                   {dive.description}
                 </p>
 
@@ -414,7 +414,7 @@ export default function FeaturesPage() {
             <span className="rule-brass mb-5" />
             <p className="eyebrow">One connected platform</p>
 
-            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
               Every feature works with the next.
             </h2>
             <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
@@ -490,7 +490,7 @@ export default function FeaturesPage() {
                 Run the whole business from one screen.
               </h2>
 
-              <p className="mt-4 leading-relaxed text-muted-foreground">
+              <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">
                 {"Today's appointments, tomorrow's revenue, your team's capacity"}
                 and customer activity all live on the same dashboard. With no
                 switching between tools and no duplicate entry, you get a clear
@@ -560,7 +560,7 @@ export default function FeaturesPage() {
               Make it simple for customers to discover, book and return.
             </h2>
 
-            <p className="mt-5 leading-relaxed text-muted-foreground">
+            <p className="mt-5 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">
               Customers can explore your services, see available times, choose a
               team member where applicable, complete the booking and manage their
               appointments through your Fyncho business presence — a smooth
