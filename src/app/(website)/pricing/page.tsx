@@ -105,7 +105,7 @@ const steps = [
   {
     n: "02",
     t: "Accept bookings",
-    d: "Customers explore your services, see available appointment times and book through your Fyncho business presence.",
+    d: "Customers explore your services, see available appointment times and book through your Fyncho business software.",
   },
   {
     n: "03",
@@ -122,7 +122,6 @@ const included = [
       "Unique business address",
       "Services, gallery and team profiles",
       "Business information and contact details",
-      "Business content management",
     ],
   },
   {
@@ -130,7 +129,6 @@ const included = [
     points: [
       "Online booking",
       "Service availability",
-      "Appointment management",
       "Booking status and queue visibility",
       "Appointment reminders and notifications",
     ],
@@ -138,7 +136,6 @@ const included = [
   {
     title: "Services and team",
     points: [
-      "Service management",
       "Service descriptions, durations and pricing",
       "Team management",
       "Working hours and availability",
@@ -152,7 +149,6 @@ const included = [
       "Customer accounts",
       "Appointment history",
       "Memberships and loyalty",
-      "Customer contact details",
     ],
   },
   {
@@ -162,15 +158,13 @@ const included = [
       "Booking deposits",
       "Payment requirements",
       "Payment and booking information",
-      "Payment gateway options",
     ],
   },
   {
     title: "Business management",
     points: [
       "Business management dashboard",
-      "Revenue reporting",
-      "Booking reporting",
+      "Revenue reports",
       "Business activity overview",
       "Team performance insights",
     ],
@@ -182,7 +176,7 @@ const includedIcons = [Globe2, CalendarCheck2, Users, Sparkles, CreditCard, BarC
 const includedHighlights = [
   [
     "One platform",
-    "Services, bookings, customers and payments stay connected in one place. Your calendar and client records all live on the same platform.",
+    "Services, bookings, customers and payments stay connected in one place. Your calendar and customers records all live on the same platform.",
   ],
   ["No tiers", "No feature-based subscription plans and no add-on modules. Everything is included in the platform fee, so nothing is locked behind a higher plan."],
   [
@@ -241,7 +235,7 @@ const faqs = [
   },
   {
     q: "What happens if I have fewer bookings?",
-    a: `Because the Fyncho platform fee is percentage-based, the fee applied to your eligible processed value decreases when the value processed through Fyncho decreases.`,
+    a: `Because the platform fee is a percentage of what you process, you pay less in quieter months and more when you take more bookings and payments.`,
   },
   {
     q: "What happens as my business grows?",
@@ -475,13 +469,13 @@ export default function PricingPage() {
 
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="relative overflow-hidden rounded-3xl bg-primary px-6 py-10 shadow-lift ring-1 ring-brass/30 sm:px-10 sm:py-14 lg:px-14 lg:py-20">
-          <div className="grid gap-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-12 min-[1025px]:items-start">
-            <div className="scroll-reveal min-[1025px]:col-span-6">
+          <div className="grid gap-6 min-[640px]:gap-8 min-[1024px]:grid-cols-12 min-[1024px]:gap-12 min-[1024px]:items-start">
+            <div className="scroll-reveal min-[1024px]:col-span-6">
               <span className="rule-brass" />
 
               <p className="eyebrow mt-7">One clear platform fee</p>
 
-              <p className="mt-5 font-display text-6xl leading-[0.85] text-brass sm:text-8xl min-[1025px]:text-9xl">
+              <p className="mt-5 font-display text-6xl leading-[0.85] text-brass sm:text-8xl min-[1024px]:text-9xl">
                 {PLATFORM_FEE_LABEL}
               </p>
 
@@ -493,22 +487,15 @@ export default function PricingPage() {
               <GatewayCharge tone="onDark" />
             </div>
 
-            <ul className="scroll-reveal divide-y divide-primary-foreground/15 border-y border-primary-foreground/15 min-[1025px]:col-span-6">
-              {assurances.map((item, i) => (
-                <li
-                  key={item.title}
-                  className="grid grid-cols-[auto_1fr] gap-x-5 py-6"
-                >
-                  <span className="font-mono text-[11px] tracking-[0.18em] text-brass/70">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-
+            <ul className="scroll-reveal divide-y divide-primary-foreground/15 border-y border-primary-foreground/15 min-[1024px]:col-span-6">
+              {assurances.map((item) => (
+                <li key={item.title} className="py-6">
                   <div>
                     <h2 className="font-display text-xl text-primary-foreground sm:text-2xl">
                       {item.title}
                     </h2>
 
-                    <p className="mt-2 max-w-[44ch] text-sm leading-relaxed text-primary-foreground/60">
+                    <p className="mt-2 text-sm leading-relaxed text-primary-foreground/60 min-[1024px]:max-w-[44ch]">
                       {item.description}
                     </p>
                   </div>
@@ -528,7 +515,7 @@ export default function PricingPage() {
           />
 
           <div className={`mt-10 ${splitGrid} min-[1025px]:items-center sm:mt-12`}>
-            <div className="grid h-full gap-4 min-[1025px]:col-span-12 min-[1025px]:grid-cols-2">
+            <div className="grid h-full gap-4 min-[1024px]:col-span-12 min-[1024px]:grid-cols-2">
               <div className="scroll-reveal group relative flex h-full flex-col overflow-hidden rounded-xl border border-line bg-background p-5 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-6">
                 <CardHeader icon={CreditCard} numeral="01" />
 
@@ -734,7 +721,7 @@ export default function PricingPage() {
           />
 
           <div className={`mt-10 ${splitGrid} min-[1025px]:items-center sm:mt-12`}>
-            <div className="grid h-full gap-4 min-[1025px]:col-span-12 min-[1025px]:grid-cols-2">
+            <div className="grid h-full gap-4 min-[1024px]:col-span-12 min-[1024px]:grid-cols-2">
               {charges.map((charge, i) => {
                 const Icon = i === 0 ? CreditCard : Globe2;
                 const dark = i === 1;
