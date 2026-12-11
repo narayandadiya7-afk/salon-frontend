@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CalendarCheck2, Crown, Globe2, Heart, Sparkles, Users } from "lucide-react";
 import {
   SiteShell,
   PageHero,
@@ -92,10 +93,36 @@ export default function CustomersPage() {
     <SiteShell>
       <PageHero
         eyebrow="Customer stories"
-        title={<>Built around the businesses that use it.</>}
+        topRight="One platform, many businesses"
+        kicker="Made for real businesses"
+        title={
+          <>
+            Built around the businesses{" "}
+            <em className="italic text-brass">that use it.</em>
+          </>
+        }
         intro="Every service business works a little differently. Fyncho brings the essential tools together while giving each business its own professional business software and customer experience."
         image="/assets/admin-website/stories-banner.png"
         imageAlt="Service business owner creating a polished customer experience"
+        secondaryCta={{ label: "Explore solutions", to: "/solutions" }}
+        panel={{
+          title: "Who we serve",
+          badge: "Real businesses",
+          items: [
+            { icon: Sparkles, label: "Salons & studios" },
+            { icon: Heart, label: "Spas & wellness" },
+            { icon: Crown, label: "Beauty brands" },
+            { icon: Globe2, label: "Independent pros" },
+            { icon: CalendarCheck2, label: "Bookings first" },
+            { icon: Users, label: "Growing teams" },
+          ],
+          link: { label: "See all solutions", to: "/solutions" },
+        }}
+        meta={[
+          { label: "One platform", value: "Different businesses" },
+          { label: "Experience", value: "Personal at every visit" },
+          { label: "Growth", value: "Relationships that last" },
+        ]}
       />
 
       <section className="mx-auto max-w-7xl px-6 pb-16">
@@ -114,8 +141,8 @@ export default function CustomersPage() {
 
             <blockquote className="mt-5">
               <p className="font-display text-3xl leading-snug text-balance sm:text-4xl">
-                "Your business should have the tools to manage the work behind
-                every customer experience."
+                &ldquo;Your business should have the tools to manage the work behind
+                every customer experience.&rdquo;
               </p>
             </blockquote>
 
@@ -134,7 +161,7 @@ export default function CustomersPage() {
           <div className="mb-10 max-w-2xl">
             <p className="eyebrow">Different businesses</p>
 
-            <h2 className="mt-3 text-4xl leading-tight text-balance sm:text-5xl">
+            <h2 className="mt-3 text-4xl leading-tight sm:text-5xl">
               The same platform. A different fit for every business.
             </h2>
 

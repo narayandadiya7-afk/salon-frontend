@@ -19,19 +19,40 @@ export function SectionHeading({
   title,
   description,
   align = "left",
+  natural = false,
 }: {
   eyebrow: string;
   title: ReactNode;
   description?: string;
   align?: "left" | "center";
+  /**
+   * At 1024px and below — the range where image-based sections stack their
+   * image under the text — drop the max-width and balanced wrapping so the
+   * text runs naturally full width. From 1025px the original constrained
+   * style is kept.
+   */
+  natural?: boolean;
 }) {
+  const width = natural
+    ? align === "center"
+      ? "mx-auto text-center min-[1025px]:max-w-3xl"
+      : "min-[1025px]:max-w-2xl"
+    : align === "center"
+      ? "mx-auto max-w-3xl text-center"
+      : "max-w-2xl";
+
+  const headingWrap = natural ? "text-wrap min-[1025px]:text-balance" : "text-balance";
+  const descriptionWrap = natural ? "text-wrap min-[1025px]:text-pretty" : "text-pretty";
+
   return (
-    <div className={align === "center" ? "mx-auto max-w-3xl text-center" : "max-w-2xl"}>
+    <div className={width}>
       <span className={align === "center" ? "rule-brass mx-auto mb-5" : "rule-brass mb-5"} />
       <p className="eyebrow">{eyebrow}</p>
-      <h2 className="mt-4 text-4xl leading-[1.02] text-balance sm:text-5xl">{title}</h2>
+      <h2 className={`mt-4 text-4xl leading-[1.02] sm:text-5xl ${headingWrap}`}>
+        {title}
+      </h2>
       {description && (
-        <p className="mt-5 text-base leading-relaxed text-pretty text-muted-foreground sm:text-lg">
+        <p className={`mt-5 text-base leading-relaxed text-muted-foreground sm:text-lg ${descriptionWrap}`}>
           {description}
         </p>
       )}
@@ -63,7 +84,7 @@ export function MetricBand({
             {item.value}
           </dd>
           {item.detail && (
-            <p className="mt-3 max-w-[28ch] text-xs leading-relaxed text-muted-foreground sm:text-sm">{item.detail}</p>
+            <p className="mt-3 text-xs leading-relaxed text-muted-foreground sm:text-sm">{item.detail}</p>
           )}
         </div>
       ))}

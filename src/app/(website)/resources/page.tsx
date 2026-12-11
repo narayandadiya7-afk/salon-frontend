@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BookOpen, CircleHelp, Lightbulb, PenLine } from "lucide-react";
 import { SiteShell, PageHero } from "@/components/admin/admin-website/site-shell";
 import { ClosingCta, SectionHeading } from "@/components/admin/admin-website/marketing-sections";
 
@@ -42,10 +43,34 @@ export default function ResourcesPage() {
     <SiteShell>
       <PageHero
         eyebrow="Resources"
-        title={<>Everything we know about filling a booking calendar.</>}
+        topRight="Guides & help"
+        kicker="Guides, articles & help"
+        title={
+          <>
+            Everything we know about{" "}
+            <em className="italic text-brass">filling a calendar.</em>
+          </>
+        }
         intro="Practical writing for owners — short, specific and free of platform jargon. Useful for salons, barbershops, spas, wellness centres and independent professionals alike."
         image="/assets/admin-website/avivane-banner-business.jpg"
         imageAlt="Professional beauty tools and business notebook"
+        secondaryCta={{ label: "Talk to us", to: "/contact" }}
+        panel={{
+          title: "Browse resources",
+          badge: "3 collections",
+          items: [
+            { icon: BookOpen, label: "Guides" },
+            { icon: PenLine, label: "Blog articles" },
+            { icon: CircleHelp, label: "Help centre" },
+            { icon: Lightbulb, label: "Practical tips" },
+          ],
+          link: { label: "Explore features", to: "/features" },
+        }}
+        meta={[
+          { label: "Guides", value: "Launch your business site" },
+          { label: "Blog", value: "Grow and retain clients" },
+          { label: "Help", value: "Setup and troubleshooting" },
+        ]}
       />
 
       <section className="mx-auto max-w-7xl px-6 pb-20">

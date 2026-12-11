@@ -14,12 +14,16 @@
 
 .avivane-site {
   width: 100%;
-  max-width: 100vw;
+  max-width: 100%;
+  --container-max-width: 1600px;
+  --content-width: min(92%, var(--container-max-width, 1600px)) !important;
 }
 
 /* Keep marketing content edges aligned with the shared header and footer. */
 .avivane-site .mx-auto.max-w-7xl {
-  max-width: 90rem;
+  max-width: var(--content-width) !important;
+  /* The 95% width already creates the side gap; drop the per-section px-6. */
+  padding-inline: 0 !important;
 }
 
 @theme inline {
@@ -242,9 +246,10 @@ html .avivane-site {
 
 @utility rule-brass {
   display: block;
-  width: 3.5rem;
-  height: 1px;
-  background: linear-gradient(90deg, var(--brass), transparent);
+  width: 4rem;
+  height: 3px;
+  border-radius: 9999px;
+  background: var(--brass);
 }
 
 @utility banner-image {
@@ -329,6 +334,13 @@ html .avivane-site {
   animation: scroll-reveal-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
   animation-timeline: view();
   animation-range: entry 0% cover 24%;
+}
+
+/* Slightly more breathing room on the smallest screens. */
+@media (max-width: 575px) {
+  .avivane-site {
+    --content-width: min(93%, var(--container-max-width, 1600px)) !important;
+  }
 }
 
 @media (max-width: 639px) {

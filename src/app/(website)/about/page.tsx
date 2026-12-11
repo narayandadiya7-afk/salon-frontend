@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BarChart3, CalendarCheck2, Globe2, Heart, Sparkles, Users } from "lucide-react";
 import {
   SiteShell,
   PageHero,
@@ -27,14 +28,36 @@ export default function AboutPage() {
     <SiteShell>
       <PageHero
         eyebrow="About"
+        topRight="Why Fyncho exists"
+        kicker="Our mission"
         title={
           <>
-            We believe every service business deserves a place of its own.
+            Every service business deserves a place{" "}
+            <em className="italic text-brass">of its own.</em>
           </>
         }
         intro="Fyncho exists to give service-based businesses their own professional business software — bringing their services, customers, bookings, team, and daily operations together in one place."
         image="/assets/admin-website/about-banner.png"
         imageAlt="Sunlit premium service business interior designed around the customer experience"
+        secondaryCta={{ label: "Explore features", to: "/features" }}
+        panel={{
+          title: "What we believe",
+          badge: "Our mission",
+          items: [
+            { icon: Globe2, label: "A place of your own" },
+            { icon: Sparkles, label: "Professional by default" },
+            { icon: Users, label: "Customers first" },
+            { icon: CalendarCheck2, label: "Bookings made simple" },
+            { icon: Heart, label: "Built for your craft" },
+            { icon: BarChart3, label: "Clear decisions" },
+          ],
+          link: { label: "Meet the platform", to: "/features" },
+        }}
+        meta={[
+          { label: "Mission", value: "A professional place online" },
+          { label: "Approach", value: "One connected platform" },
+          { label: "Built for", value: "Service-based businesses" },
+        ]}
       />
 
       <section className="mx-auto max-w-7xl px-6 pb-16">
@@ -49,7 +72,7 @@ export default function AboutPage() {
       </section>
 
       <section className="mx-auto max-w-3xl px-6 py-20">
-        <h2 className="text-4xl text-balance sm:text-5xl">
+        <h2 className="text-4xl sm:text-5xl">
           What we are building
         </h2>
 
