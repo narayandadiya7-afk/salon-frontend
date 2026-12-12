@@ -66,6 +66,12 @@
   --shadow-card: 0 24px 48px -28px oklch(0.24 0.012 60 / 0.4);
 }
 
+/* Card grids switch to two columns at 1200px and below, keeping their
+   original multi-column layout on larger screens. */
+@theme {
+  --breakpoint-wide: 75rem;
+}
+
 html .avivane-site {
   --radius: 0.75rem;
   --radius-sm: calc(var(--radius) - 4px);

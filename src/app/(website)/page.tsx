@@ -491,13 +491,13 @@ export default function HomePage() {
       {/* ── SOLUTIONS ─────────────────────────────────────────────────── */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="scroll-reveal flex flex-wrap items-end justify-between gap-6">
-          <div className="min-[1025px]:max-w-2xl">
+          <div className="min-[1201px]:max-w-2xl">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Built for your business</p>
             <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
               One platform for beauty, wellness, grooming, and beyond.
             </h2>
-            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
               Whether you run a hair salon, barbershop, spa, nail studio, beauty
               clinic or work independently, Fyncho adapts to the way your
               service business operates — bringing bookings, services, team,
@@ -538,8 +538,8 @@ export default function HomePage() {
 
       {/* ── BUSINESS ADDRESS ──────────────────────────────────────────── */}
       <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 px-6 min-[1025px]:grid-cols-12 min-[1025px]:gap-8 min-[640px]:gap-12 min-[1025px]:gap-16">
-          <div className="scroll-reveal min-[1025px]:col-span-5">
+        <div className="mx-auto grid max-w-7xl items-center gap-6 min-[640px]:gap-8 min-[1201px]:gap-12 px-6 min-[1201px]:grid-cols-12 min-[1201px]:gap-8 min-[640px]:gap-12 min-[1201px]:gap-16">
+          <div className="scroll-reveal min-[1201px]:col-span-5">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Your business address</p>
 
@@ -547,7 +547,7 @@ export default function HomePage() {
               Every business gets its own address.
             </h2>
 
-            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
               Give your business its own professional online presence with a
               unique, memorable address that is ready to share anywhere — on
               social media, your website or directly with customers — so they
@@ -582,7 +582,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="scroll-reveal relative min-[1025px]:col-span-7">
+          <div className="scroll-reveal relative min-[1201px]:col-span-7">
             <div
               aria-hidden="true"
               className="glow-pulse absolute -inset-4 rounded-[2rem] bg-brass/10 blur-2xl"
@@ -639,8 +639,8 @@ export default function HomePage() {
       {/* Image: /assets/admin-website/salon-hero.jpg (existing asset).
           A bespoke replacement prompt is in docs/homepage-image-prompts.md. */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-8 min-[640px]:gap-12 min-[1025px]:gap-16">
-          <div className="scroll-reveal order-2 min-[1025px]:order-none min-[1025px]:col-span-7">
+        <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1201px]:gap-12 min-[1201px]:grid-cols-12 min-[1201px]:gap-8 min-[640px]:gap-12 min-[1201px]:gap-16">
+          <div className="scroll-reveal order-2 min-[1201px]:order-none min-[1201px]:col-span-7">
             <figure className="mx-auto w-full overflow-hidden rounded-xl bg-primary shadow-card">
               <Image
                 src="/assets/admin-website/salon-hero.png"
@@ -665,7 +665,7 @@ export default function HomePage() {
             </figure>
           </div>
 
-          <div className="scroll-reveal order-1 min-[1025px]:order-none min-[1025px]:col-span-5">
+          <div className="scroll-reveal order-1 min-[1201px]:order-none min-[1201px]:col-span-5">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Your own business software</p>
 
@@ -673,7 +673,7 @@ export default function HomePage() {
               Get your own business software in minutes.
             </h2>
 
-            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
               Every business gets a professional online presence with the
               essential tools to showcase services, present your team, manage
               customers and accept bookings from day one — all set up in
@@ -707,7 +707,7 @@ export default function HomePage() {
       {/* ── HOW IT WORKS ──────────────────────────────────────────────── */}
       <section className="border-t border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="scroll-reveal min-[1025px]:max-w-2xl">
+          <div className="scroll-reveal min-[1201px]:max-w-2xl">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">How it works</p>
 
@@ -715,7 +715,7 @@ export default function HomePage() {
               Live in four considered steps.
             </h2>
 
-            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
               From creating your account to taking your first booking, setup is
               guided, quick and entirely yours — with each step designed to get
               your services, availability and business details ready without
@@ -723,7 +723,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <ol className="scroll-reveal mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <ol className="scroll-reveal mt-12 grid gap-5 sm:grid-cols-2 wide:grid-cols-4">
             {steps.map((step, index) => {
               const Icon = stepIcons[index] ?? Sparkles;
 
@@ -758,8 +758,8 @@ export default function HomePage() {
       {/* ── YOUR LAUNCH PLAN ──────────────────────────────────────────── */}
       <section className="border-b border-line bg-background py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
-            <div className="scroll-reveal min-[1025px]:col-span-5">
+          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1201px]:gap-12 min-[1201px]:grid-cols-12 min-[1201px]:gap-16">
+            <div className="scroll-reveal min-[1201px]:col-span-5">
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Your launch plan</p>
 
@@ -767,7 +767,7 @@ export default function HomePage() {
                 One guided setup. No technical work.
               </h2>
 
-              <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">
+              <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">
                 Create your account, shape your business software, add services, and open your booking calendar — all in one guided flow.
               </p>
 
@@ -810,7 +810,7 @@ export default function HomePage() {
               </Link>
             </div>
 
-            <div className="scroll-reveal min-[1025px]:col-span-7">
+            <div className="scroll-reveal min-[1201px]:col-span-7">
               <figure className="overflow-hidden rounded-xl border border-line bg-background shadow-lift">
                 <Image
                   src="/assets/admin-website/launch-plan-banner.png"
@@ -842,13 +842,13 @@ export default function HomePage() {
       <div className="bg-surface">
         <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
           <div className="scroll-reveal flex flex-wrap items-end justify-between gap-6">
-            <div className="min-[1025px]:max-w-2xl">
+            <div className="min-[1201px]:max-w-2xl">
               <span className="rule-brass mb-5" />
               <p className="eyebrow">One platform</p>
               <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
                 Everything your business needs, in one place.
               </h2>
-              <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
+              <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
                 From your business presence and online booking to team, customers,
                 payments and reports — everything you need to run your business is
                 connected in one platform, so information stays consistent and your
@@ -869,7 +869,7 @@ export default function HomePage() {
             </Link>
           </div>
   
-          <div className="scroll-reveal mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="scroll-reveal mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 wide:grid-cols-3">
             {homePageFeatures.map((feature, index) => {
               const Icon = featureIcons[index] ?? Sparkles;
   
@@ -911,7 +911,7 @@ export default function HomePage() {
       <section className="bg-primary py-20 text-primary-foreground sm:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="scroll-reveal flex flex-wrap items-end justify-between gap-6">
-            <div className="min-[1025px]:max-w-2xl">
+            <div className="min-[1201px]:max-w-2xl">
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Your gallery</p>
 
@@ -919,7 +919,7 @@ export default function HomePage() {
                 Let the work speak before the first appointment.
               </h2>
 
-              <p className="mt-4 text-wrap text-primary-foreground/65 min-[1025px]:text-pretty">
+              <p className="mt-4 text-wrap text-primary-foreground/65 min-[1201px]:text-pretty">
                 Build a gallery that reflects the quality of your service and
                 the atmosphere of your space — showcase real results, highlight
                 your team’s work and make it effortless for customers to book
@@ -956,21 +956,21 @@ export default function HomePage() {
 
       {/* ── CUSTOMER JOURNEY ──────────────────────────────────────────── */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="scroll-reveal min-[1025px]:max-w-2xl">
+        <div className="scroll-reveal min-[1201px]:max-w-2xl">
           <span className="rule-brass mb-5" />
           <p className="eyebrow">The customer journey</p>
 
           <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
             Five steps from discovery to repeat booking.
           </h2>
-          <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
+          <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
             A seamless path from first visit to loyal customer — discover your
             business, choose the right service, book a convenient time, confirm
             with confidence and return with ease whenever they need you again.
           </p>
         </div>
 
-        <ol className="scroll-reveal mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <ol className="scroll-reveal mt-10 grid gap-5 sm:grid-cols-2 wide:grid-cols-3">
           {bookingFlow.map((step, index) => {
             const Icon = bookingFlowIcons[index] ?? Sparkles;
 
@@ -1009,8 +1009,8 @@ export default function HomePage() {
       {/* ── ONLINE BOOKING ────────────────────────────────────────────── */}
       <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
-            <div className="scroll-reveal order-1 min-[1025px]:order-2 min-[1025px]:col-span-5">
+          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1201px]:gap-12 min-[1201px]:grid-cols-12 min-[1201px]:gap-16">
+            <div className="scroll-reveal order-1 min-[1201px]:order-2 min-[1201px]:col-span-5">
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Online booking</p>
   
@@ -1018,7 +1018,7 @@ export default function HomePage() {
                 Turn your business software into your 24/7 booking channel.
               </h2>
   
-              <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
+              <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
                 Customers book directly from your own business address — choosing
                 a service, a professional and a time that works for them, with
                 real availability, clear pricing and secure payments built into
@@ -1048,7 +1048,7 @@ export default function HomePage() {
               </div>
             </div>
   
-            <div className="scroll-reveal order-2 min-[1025px]:order-1 min-[1025px]:col-span-7">
+            <div className="scroll-reveal order-2 min-[1201px]:order-1 min-[1201px]:col-span-7">
               <div className="overflow-hidden rounded-xl border border-line bg-background shadow-lift">
                 <Image
                   src="/assets/admin-website/mobile-booking.png"
@@ -1079,8 +1079,8 @@ export default function HomePage() {
       {/* ── DASHBOARD ─────────────────────────────────────────────────── */}
       <section className="bg-background py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="scroll-reveal grid items-end gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-6 min-[640px]:gap-8 min-[1025px]:gap-12">
-            <div className="min-[1025px]:col-span-7">
+          <div className="scroll-reveal grid items-end gap-8 min-[1201px]:grid-cols-12 min-[1201px]:gap-6 min-[640px]:gap-8 min-[1201px]:gap-12">
+            <div className="min-[1201px]:col-span-7">
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Business management</p>
 
@@ -1088,14 +1088,14 @@ export default function HomePage() {
                 Run your business from one dashboard.
               </h2>
 
-              <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
+              <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
                 Appointments, revenue, customers, team activity, services, and
                 reports stay connected — so you always have a clear view of the
                 day ahead.
               </p>
             </div>
 
-            <div className="flex justify-start min-[1025px]:col-span-5 min-[1025px]:justify-end min-[1025px]:self-end">
+            <div className="flex justify-start min-[1201px]:col-span-5 min-[1201px]:justify-end min-[1201px]:self-end">
               <Link
                 href="/features"
                 className="group inline-flex items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
@@ -1110,8 +1110,8 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="scroll-reveal mt-12 grid gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-8 min-[640px]:gap-12 min-[1025px]:gap-16 min-[1025px]:items-stretch">
-            <div className="order-2 mx-auto w-full overflow-hidden rounded-xl border border-line bg-surface shadow-lift min-[1025px]:order-2 min-[1025px]:col-span-7">
+          <div className="scroll-reveal mt-12 grid gap-6 min-[640px]:gap-8 min-[1201px]:gap-12 min-[1201px]:grid-cols-12 min-[1201px]:gap-8 min-[640px]:gap-12 min-[1201px]:gap-16 min-[1201px]:items-stretch">
+            <div className="order-2 mx-auto w-full overflow-hidden rounded-xl border border-line bg-surface shadow-lift min-[1201px]:order-2 min-[1201px]:col-span-7">
               <div className="flex items-center gap-1.5 border-b border-line px-4 py-3">
                 <span className="size-2 rounded-full bg-muted-foreground/25" />
                 <span className="size-2 rounded-full bg-muted-foreground/25" />
@@ -1131,7 +1131,7 @@ export default function HomePage() {
               />
             </div>
 
-            <div className="order-1 min-h-full rounded-xl border border-line bg-surface p-6 shadow-card sm:p-8 min-[1025px]:order-1 min-[1025px]:col-span-5">
+            <div className="order-1 min-h-full rounded-xl border border-line bg-surface p-6 shadow-card sm:p-8 min-[1201px]:order-1 min-[1201px]:col-span-5">
               <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass">
                 One clear overview
               </p>
@@ -1142,7 +1142,7 @@ export default function HomePage() {
               {/* Two columns only where they genuinely fit: below 425px a single
                   "Appointments" cell ran past its edge and got clipped by the
                   rounded frame, so narrow screens get one label per row. */}
-              <div className="mt-6 grid grid-cols-1 gap-px overflow-hidden rounded-lg border border-line bg-line min-[425px]:grid-cols-2 min-[1025px]:grid-cols-1">
+              <div className="mt-6 grid grid-cols-1 gap-px overflow-hidden rounded-lg border border-line bg-line min-[425px]:grid-cols-2 min-[1201px]:grid-cols-1">
                 {dashboardHighlights.map((item) => (
                   <div
                     key={item}
@@ -1210,8 +1210,8 @@ export default function HomePage() {
 
       {/* ── FAQ ───────────────────────────────────────────────────────── */}
       <section className="border-t border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="mx-auto grid max-w-7xl gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 px-6 min-[1025px]:grid-cols-12 min-[1025px]:gap-8 min-[640px]:gap-12 min-[1025px]:gap-16">
-          <div className="scroll-reveal min-[1025px]:col-span-5">
+        <div className="mx-auto grid max-w-7xl gap-6 min-[640px]:gap-8 min-[1201px]:gap-12 px-6 min-[1201px]:grid-cols-12 min-[1201px]:gap-8 min-[640px]:gap-12 min-[1201px]:gap-16">
+          <div className="scroll-reveal min-[1201px]:col-span-5">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Frequently asked</p>
 
@@ -1219,7 +1219,7 @@ export default function HomePage() {
               Frequently asked questions.
             </h2>
 
-            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
               Everything you need to know before giving your business its own
               software — answered clearly, in one place.
             </p>
@@ -1237,7 +1237,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="scroll-reveal min-[1025px]:col-span-7">
+          <div className="scroll-reveal min-[1201px]:col-span-7">
             <div className="grid gap-3">
               {faqs.map((faq, index) => (
                 <FaqItem key={faq.q} index={index} question={faq.q} answer={faq.a} />

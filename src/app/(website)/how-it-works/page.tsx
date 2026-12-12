@@ -11,10 +11,7 @@ import {
   Users,
 } from "lucide-react";
 import { SiteShell, PageHero } from "@/components/admin/admin-website/site-shell";
-import {
-  ClosingCta,
-  SectionHeading,
-} from "@/components/admin/admin-website/marketing-sections";
+import { ClosingCta } from "@/components/admin/admin-website/marketing-sections";
 
 const TITLE = "How It Works — Get Your Business Live with Fyncho";
 const DESCRIPTION =
@@ -31,25 +28,25 @@ const steps = [
   {
     n: "01",
     t: "Create your account",
-    d: "Register your business and create your Fyncho account with your basic business information.",
+    d: "Register your business and create your Fyncho account with your basic business information. Your account gives you one place to manage your business presence, services, team and bookings.",
     icon: UserCog,
   },
   {
     n: "02",
     t: "Choose your business address",
-    d: "Choose a unique name for your business and get your own easy-to-remember address, such as glam-studio.fyncho.com.",
+    d: "Choose a unique name and get your easy-to-remember address, such as glam-studio.fyncho.com. Share this link so customers can find and book your services online.",
     icon: Globe2,
   },
   {
     n: "03",
     t: "Set up your business",
-    d: "Add your business information, services, pricing, durations, team members, availability and gallery.",
+    d: "Add your business information, services, pricing, durations, team members, availability and gallery. Set working hours and booking settings so customers see accurate appointment times.",
     icon: Sparkles,
   },
   {
     n: "04",
     t: "Start taking bookings",
-    d: "Once your business is ready, share your Fyncho address and let customers explore your services and book online.",
+    d: "Once your business is ready, share your Fyncho address and let customers explore and book your services online. New bookings and customer details stay together in your dashboard.",
     icon: CalendarCheck2,
   },
 ];
@@ -57,22 +54,22 @@ const steps = [
 const preparation = [
   {
     title: "Your business",
-    copy: "Business name, contact details, introduction and gallery images.",
+    copy: "Business name, contact details, an introduction and gallery images that show your work. These essentials become your public storefront — the first thing customers see and book from.",
     icon: Globe2,
   },
   {
     title: "Your services",
-    copy: "Service descriptions, prices and durations.",
+    copy: "Service descriptions, prices and durations for each offering. Customers can compare options clearly and book the right appointment without back-and-forth.",
     icon: Settings2,
   },
   {
     title: "Your team",
-    copy: "Team member profiles, working hours and availability.",
+    copy: "Team member profiles, working hours and availability. Customers see who is available and when, so every booking goes to the right person.",
     icon: Users,
   },
   {
     title: "Your booking settings",
-    copy: "Deposits, cancellation requirements and appointment settings.",
+    copy: "Deposits, cancellation requirements and appointment settings. Set the rules up front so bookings run smoothly and your calendar stays under your control.",
     icon: Clock3,
   },
 ];
@@ -80,19 +77,19 @@ const preparation = [
 const afterLaunch = [
   [
     "Be discovered",
-    "Share one memorable business address across search, social profiles, messages and printed material.",
+    "Share one memorable business address across search, social profiles, messages and printed material so customers always know how to find you.",
   ],
   [
     "Take bookings",
-    "Let customers explore services, see available times and book without waiting for a reply.",
+    "Let customers explore services, see available times and book online without waiting for a reply. Confirmed bookings go straight to your dashboard.",
   ],
   [
     "Build relationships",
-    "Use customer accounts, appointment history, memberships and loyalty to support repeat visits.",
+    "Use customer accounts, appointment history, memberships and loyalty to encourage repeat visits and keep customers coming back.",
   ],
   [
     "Manage your business",
-    "Keep appointments, customers, services, team members, payments and business activity together.",
+    "Keep appointments, customers, services, team members, payments and business activity together in one place so everything stays connected.",
   ],
 ] as const;
 
@@ -102,7 +99,7 @@ const howItWorksImages = {
     src: "/assets/admin-website/how-it-works-ready-banner.png",
     alt: "Fyncho business page with services and online booking",
     label: "Once you're ready",
-    caption: "Your business has a place customers can return to.",
+    caption: "Share your Fyncho address and let customers book online.",
     prompt:
       "A premium editorial photograph of a professional business page on a laptop in a warm cream studio, showing a service menu and booking calendar, brass accents, natural window light, potted greenery, shallow depth of field, high-end commercial photography, 16:9 aspect ratio, no text overlays.",
   },
@@ -110,7 +107,7 @@ const howItWorksImages = {
     src: "/assets/admin-website/how-it-works-launch-banner.png",
     alt: "Returning customer welcomed at a service business reception",
     label: "After launch",
-    caption: "Your business address becomes the place customers return to.",
+    caption: "One address customers return to, with services they can book online.",
     prompt:
       "A warm editorial photograph of a returning customer being welcomed at a refined salon reception, a tablet on the desk showing an upcoming appointment, cream and brass interior, soft window light, professional and inviting atmosphere, high-end hospitality photography, 16:9 aspect ratio, no text overlays.",
   },
@@ -168,7 +165,7 @@ export default function HowItWorksPage() {
             <em className="italic text-brass">your own platform.</em>
           </>
         }
-        intro="Fyncho brings your business presence, services, team, customers, bookings and payments together in one place, so you can get started without managing separate systems."
+        intro="Fyncho brings your business presence, services, team, customers, bookings and payments together in one place. Set up your business profile, list your services and team, share your business address and let customers book online — all without juggling separate systems."
         image="/assets/admin-website/how-it-works-banner.png"
         imageAlt="Professional service business workspace"
         secondaryCta={{ label: "Explore features", to: "/features" }}
@@ -192,7 +189,7 @@ export default function HowItWorksPage() {
 
       {/* ── FOUR STEPS ────────────────────────────────────────────────── */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <ol className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
+        <ol className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 wide:grid-cols-4">
           {steps.map((step) => {
             const Icon = step.icon;
 
@@ -230,14 +227,23 @@ export default function HowItWorksPage() {
       {/* ── WHAT YOU PREPARE ──────────────────────────────────────────── */}
       <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <SectionHeading
-            natural
-            eyebrow="What you prepare"
-            title="Start with the information your customers already need."
-            description="Bring together your business details, services, team information and images. Fyncho turns those essentials into a clear professional business presence."
-          />
+          <div className="min-[1201px]:max-w-2xl">
+            <span className="rule-brass mb-5" />
+            <p className="eyebrow">What you prepare</p>
 
-          <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
+            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+              Start with the information your customers already need.
+            </h2>
+
+            <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
+              Bring together your business details, services, team information and images. Add
+              contact details, service names, prices and durations, team member profiles, working
+              hours and gallery images that show your work. Fyncho turns those essentials into a
+              clear, professional presence your customers can browse and book from.
+            </p>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 wide:grid-cols-4">
             {preparation.map((item, i) => {
               const Icon = item.icon;
 
@@ -276,17 +282,18 @@ export default function HowItWorksPage() {
       {/* ── ONCE YOU'RE READY ─────────────────────────────────────────── */}
       <section className="border-b border-line bg-background py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
-            <div className="scroll-reveal min-[1025px]:col-span-5">
+          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1201px]:grid-cols-12 min-[1201px]:gap-16">
+            <div className="scroll-reveal min-[1201px]:col-span-5">
               <p className="eyebrow">Once you&apos;re ready</p>
 
-              <h2 className="mt-4 text-4xl sm:text-5xl">
+              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
                 Your business has a place customers can return to.
               </h2>
 
-              <p className="mt-4 max-w-[52ch] text-pretty text-muted-foreground">
-                Share your Fyncho business address, let customers explore your services and
-                make appointments online, while you manage the business from your dashboard.
+              <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:max-w-[52ch] min-[1201px]:text-pretty">
+                Share your Fyncho business address so customers can find you online, browse your
+                services and book appointments — without waiting for a reply. From your dashboard
+                you manage bookings, customers and payments in one place.
               </p>
 
               <Link
@@ -297,7 +304,7 @@ export default function HowItWorksPage() {
               </Link>
             </div>
 
-            <div className="scroll-reveal min-[1025px]:col-span-7">
+            <div className="scroll-reveal min-[1201px]:col-span-7">
               <SectionImageCard image={howItWorksImages.ready} surface />
             </div>
           </div>
@@ -306,12 +313,20 @@ export default function HowItWorksPage() {
 
       {/* ── AFTER LAUNCH ──────────────────────────────────────────────── */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
-          <div className="scroll-reveal min-[1025px]:col-span-5 min-[1025px]:order-2">
-            <SectionHeading
-              eyebrow="After launch"
-              title="Your business address becomes the place customers return to."
-            />
+        <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1201px]:grid-cols-12 min-[1201px]:gap-16">
+          <div className="scroll-reveal min-[1201px]:col-span-5 min-[1201px]:order-2">
+            <span className="rule-brass mb-5" />
+            <p className="eyebrow">After launch</p>
+
+            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+              Your business address becomes the place customers return to.
+            </h2>
+
+            <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">
+              One memorable address your customers can keep coming back to. Share it everywhere,
+              let people explore your services and book online, and use customer history and
+              loyalty to bring them back again.
+            </p>
 
             <dl className="mt-8 divide-y divide-line border-y border-line">
               {afterLaunch.map(([title, copy]) => (
@@ -328,7 +343,7 @@ export default function HowItWorksPage() {
             </dl>
           </div>
 
-          <div className="scroll-reveal min-[1025px]:col-span-7 min-[1025px]:order-1">
+          <div className="scroll-reveal min-[1201px]:col-span-7 min-[1201px]:order-1">
             <SectionImageCard image={howItWorksImages.afterLaunch} surface />
           </div>
         </div>
@@ -336,7 +351,7 @@ export default function HowItWorksPage() {
 
       <ClosingCta
         title="Give your business a place of its own."
-        description="Create your account, choose your business address and bring your services, team, customers and bookings together with Fyncho."
+        description="Create your account, choose your unique business address, add your services, pricing and team, then bring your customers, bookings and payments together in one place with Fyncho."
         secondary={{ label: "View Pricing", to: "/pricing" }}
       />
     </SiteShell>

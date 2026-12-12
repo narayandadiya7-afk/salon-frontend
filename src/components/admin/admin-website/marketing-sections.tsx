@@ -26,23 +26,23 @@ export function SectionHeading({
   description?: string;
   align?: "left" | "center";
   /**
-   * At 1024px and below — the range where image-based sections stack their
+   * At 1200px and below — the range where image-based sections stack their
    * image under the text — drop the max-width and balanced wrapping so the
-   * text runs naturally full width. From 1025px the original constrained
+   * text runs naturally full width. From 1201px the original constrained
    * style is kept.
    */
   natural?: boolean;
 }) {
   const width = natural
     ? align === "center"
-      ? "mx-auto text-center min-[1025px]:max-w-3xl"
-      : "min-[1025px]:max-w-2xl"
+      ? "mx-auto text-center min-[1201px]:max-w-3xl"
+      : "min-[1201px]:max-w-2xl"
     : align === "center"
       ? "mx-auto max-w-3xl text-center"
       : "max-w-2xl";
 
-  const headingWrap = natural ? "text-wrap min-[1025px]:text-balance" : "text-balance";
-  const descriptionWrap = natural ? "text-wrap min-[1025px]:text-pretty" : "text-pretty";
+  const headingWrap = natural ? "text-wrap min-[1201px]:text-balance" : "text-balance";
+  const descriptionWrap = natural ? "text-wrap min-[1201px]:text-pretty" : "text-pretty";
 
   return (
     <div className={width}>
