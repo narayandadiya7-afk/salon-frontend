@@ -15,6 +15,9 @@
 .avivane-site {
   width: 100%;
   max-width: 100%;
+  /* Break long unbroken tokens (URLs, IDs, single long words) instead of
+     letting them spill outside cards and panels. */
+  overflow-wrap: break-word;
   --container-max-width: 1600px;
   --content-width: min(92%, var(--container-max-width, 1600px)) !important;
 }

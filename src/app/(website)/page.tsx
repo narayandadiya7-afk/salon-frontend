@@ -18,8 +18,7 @@ import {
 } from "lucide-react";
 import {
   SiteShell,
-  HeroShell,
-  BANNER_VIEWPORT_HEIGHT_CLASS,
+  PageHero,
 } from "@/components/admin/admin-website/site-shell";
 import { FaqItem } from "@/components/admin/admin-website/faq-item";
 import { LoopRail } from "@/components/admin/admin-website/looping-rail";
@@ -355,12 +354,24 @@ export default function HomePage() {
   return (
     <SiteShell>
       {/* ── HERO ───────────────────────────────────────────────────────── */}
-      <HeroShell
+      <PageHero
         eyebrow="Home"
-        heightClassName={BANNER_VIEWPORT_HEIGHT_CLASS}
+        title={
+          <>
+            Your business. <em className="italic text-brass">Your platform.</em>
+          </>
+        }
+        intro="Fyncho gives beauty, wellness, grooming, and other service-based businesses professional business software, online booking, and the tools to manage services, teams, customers, and daily operations — all from one connected platform."
         videoSrc="/assets/admin-website/home-banner.mp4"
         poster="/assets/admin-website/home-banner.png"
         imageAlt="Premium modern salon interior with warm light and brass details"
+        secondaryCta={{ label: "See how it works", to: "/how-it-works" }}
+        panel={{
+          title: "Everything included",
+          badge: "One login",
+          items: heroIncludes,
+          link: { label: "See everything included", to: "/features" },
+        }}
         bottom={
           <div className="flex flex-wrap gap-x-8 gap-y-2 font-mono text-[10px] uppercase tracking-[0.18em] text-primary-foreground/60">
             <span>No card required</span>
@@ -368,88 +379,7 @@ export default function HomePage() {
             <span>Your address · Your customers · Your business</span>
           </div>
         }
-      >
-        <div className="grid gap-10 lg:grid-cols-12 lg:gap-6 sm:gap-8 lg:gap-12 items-end">
-          <div className="lg:col-span-8">
-            <p className="anim-rise eyebrow text-brass">
-              Business management &amp; booking software
-            </p>
-
-            <h1 className="anim-rise-2 mt-5 max-w-5xl font-display text-5xl leading-[0.88] text-balance text-primary-foreground sm:text-7xl lg:text-8xl">
-              Your business.{" "}
-              <em className="italic text-brass">Your platform.</em>
-            </h1>
-
-            <p className="anim-rise-3 mt-6 max-w-[62ch] text-base leading-relaxed text-pretty text-primary-foreground/75 sm:text-lg">
-              Fyncho gives beauty, wellness, grooming, and other
-              service-based businesses professional business software, online
-              booking, and the tools to manage services, teams, customers,
-              and daily operations — all from one connected platform.
-            </p>
-
-            {/* On phones the two calls to action can't share a row, so each one
-                takes the full width instead of sitting short and ragged. */}
-            <div className="anim-rise-3 mt-8 flex flex-wrap items-center gap-3">
-              <Link
-                href="/register"
-                className="btn-shine w-full rounded-full bg-brass px-7 py-3.5 text-center text-sm font-semibold text-accent-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-surface hover:text-foreground hover:shadow-lift sm:w-auto"
-              >
-                Get Your Business Software
-              </Link>
-
-              <Link
-                href="/how-it-works"
-                className="w-full rounded-full px-7 py-3.5 text-center text-sm font-semibold text-primary-foreground ring-1 ring-primary-foreground/35 transition-colors hover:bg-primary-foreground/10 sm:w-auto"
-              >
-                See how it works
-              </Link>
-            </div>
-          </div>
-
-          {/* What the platform actually hands over — six things a business
-              owner wants, with no sample business data. */}
-          <aside className="anim-rise-4 hidden lg:col-span-4 lg:block">
-            <div className="float-soft rounded-2xl border border-primary-foreground/15 bg-primary/35 p-5 shadow-lift backdrop-blur-md">
-              <div className="flex items-center justify-between gap-4">
-                <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-primary-foreground/55">
-                  Everything included
-                </p>
-                <span className="rounded-full bg-brass/15 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
-                  One login
-                </span>
-              </div>
-
-              <ul className="mt-4 grid grid-cols-2 gap-2">
-                {heroIncludes.map(({ icon: Icon, label }) => (
-                  <li
-                    key={label}
-                    className="flex items-center gap-2.5 rounded-xl border border-primary-foreground/10 bg-primary-foreground/5 px-3 py-2.5"
-                  >
-                    <span className="flex size-7 shrink-0 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass">
-                      <Icon size={13} strokeWidth={1.75} aria-hidden="true" />
-                    </span>
-                    <span className="text-[11px] font-medium leading-snug text-primary-foreground/90">
-                      {label}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-
-              <Link
-                href="/features"
-                className="group mt-4 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.18em] text-brass transition-colors hover:text-primary-foreground"
-              >
-                See everything included
-                <ArrowRight
-                  size={14}
-                  className="transition-transform duration-300 group-hover:translate-x-1"
-                  aria-hidden="true"
-                />
-              </Link>
-            </div>
-          </aside>
-        </div>
-      </HeroShell>
+      />
 
       {/* ── BUSINESS TYPES MARQUEE ────────────────────────────────────── */}
       <section
