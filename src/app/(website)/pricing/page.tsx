@@ -334,14 +334,14 @@ type PricingImage = (typeof pricingImages)[keyof typeof pricingImages];
 
 /** Shared two-column split used by the Home, Features and Solutions pages. */
 const splitGrid =
-  "grid gap-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-12 min-[1025px]:gap-16";
+  "grid gap-6 min-[640px]:gap-8 min-[1201px]:grid-cols-12 min-[1201px]:gap-12 min-[1201px]:gap-16";
 
 /** Plain section heading matching the Features and Home content sections. */
 function SectionIntro({
   eyebrow,
   title,
   description,
-  className = "min-[1025px]:max-w-2xl",
+  className = "min-[1201px]:max-w-2xl",
 }: {
   eyebrow: string;
   title: string;
@@ -356,7 +356,7 @@ function SectionIntro({
       <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">{title}</h2>
 
       {description && (
-        <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">{description}</p>
+        <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">{description}</p>
       )}
     </div>
   );
@@ -514,7 +514,7 @@ export default function PricingPage() {
             description="Instead of a fixed monthly subscription, your Fyncho platform fee is a percentage of eligible booking and payment value processed through the platform. The fee follows your activity, so you pay less in quieter months. Online payments may carry a separate gateway fee, and every feature is included with no tiers."
           />
 
-          <div className={`mt-10 ${splitGrid} min-[1025px]:items-center sm:mt-12`}>
+          <div className={`mt-10 ${splitGrid} min-[1201px]:items-center sm:mt-12`}>
             <div className="grid h-full gap-4 min-[1024px]:col-span-12 min-[1024px]:grid-cols-2">
               <div className="scroll-reveal group relative flex h-full flex-col overflow-hidden rounded-xl border border-line bg-background p-5 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-6">
                 <CardHeader icon={CreditCard} numeral="01" />
@@ -564,7 +564,7 @@ export default function PricingPage() {
 
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className={`${splitGrid} items-center`}>
-          <div className="scroll-reveal min-[1025px]:col-span-5 min-[1025px]:order-2">
+          <div className="scroll-reveal min-[1201px]:col-span-5">
             <SectionIntro
               eyebrow="How it works"
               title="Three steps, and the platform fee follows the value processed."
@@ -586,7 +586,7 @@ export default function PricingPage() {
             </dl>
           </div>
 
-          <div className="scroll-reveal min-[1025px]:col-span-7 min-[1025px]:order-1">
+          <div className="scroll-reveal min-[1201px]:col-span-7">
             <PricingImageCard image={pricingImages.booking} surface />
           </div>
         </div>
@@ -595,7 +595,7 @@ export default function PricingPage() {
       <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className={`${splitGrid} items-center`}>
-            <div className="scroll-reveal min-[1025px]:col-span-5">
+            <div className="scroll-reveal min-[1201px]:order-2 min-[1201px]:col-span-5">
               <SectionIntro
                 eyebrow="No feature restrictions"
                 title="Everything you need. One platform."
@@ -617,7 +617,7 @@ export default function PricingPage() {
               </dl>
             </div>
 
-            <div className="scroll-reveal min-[1025px]:col-span-7">
+            <div className="scroll-reveal min-[1201px]:order-1 min-[1201px]:col-span-7">
               <div className="overflow-hidden rounded-xl border border-line bg-background shadow-lift">
                 <div className="flex items-center gap-1.5 border-b border-line px-4 py-3">
                   <span className="size-2 rounded-full bg-muted-foreground/25" />
@@ -640,7 +640,7 @@ export default function PricingPage() {
             </div>
           </div>
 
-          <div className="mt-10 grid gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+          <div className="mt-10 grid gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 wide:grid-cols-3">
             {included.map((group, i) => {
               const Icon = includedIcons[i] ?? Sparkles;
 
@@ -683,7 +683,7 @@ export default function PricingPage() {
       <section className="border-y border-line py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className={`${splitGrid} items-center`}>
-            <div className="scroll-reveal min-[1025px]:col-span-5 min-[1025px]:order-2">
+            <div className="scroll-reveal min-[1201px]:col-span-5">
               <SectionIntro
                 eyebrow="Who Fyncho is for"
                 title="The same platform, whichever kind of service business you run."
@@ -705,7 +705,7 @@ export default function PricingPage() {
               </dl>
             </div>
 
-            <div className="scroll-reveal min-[1025px]:col-span-7 min-[1025px]:order-1">
+            <div className="scroll-reveal min-[1201px]:col-span-7">
               <PricingImageCard image={pricingImages.audiences} surface />
             </div>
           </div>
@@ -720,7 +720,7 @@ export default function PricingPage() {
             description={`When customers pay online through Fyncho, the Fyncho platform fee and any payment gateway processing fee are separate charges. Fyncho's platform fee remains ${PLATFORM_FEE_LABEL}, while any payment gateway processing fee depends on the gateway and payment method used.`}
           />
 
-          <div className={`mt-10 ${splitGrid} min-[1025px]:items-center sm:mt-12`}>
+          <div className={`mt-10 ${splitGrid} min-[1201px]:items-center sm:mt-12`}>
             <div className="grid h-full gap-4 min-[1024px]:col-span-12 min-[1024px]:grid-cols-2">
               {charges.map((charge, i) => {
                 const Icon = i === 0 ? CreditCard : Globe2;
@@ -784,7 +784,7 @@ export default function PricingPage() {
       <section className="border-t border-line py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className={splitGrid}>
-            <div className="scroll-reveal min-[1025px]:col-span-5">
+            <div className="scroll-reveal min-[1201px]:col-span-5">
               <SectionIntro
                 eyebrow="Pricing questions"
                 title="Straight answers before you decide."
@@ -804,7 +804,7 @@ export default function PricingPage() {
               </Link>
             </div>
 
-            <div className="scroll-reveal min-[1025px]:col-span-7">
+            <div className="scroll-reveal min-[1201px]:col-span-7">
               <div className="grid gap-3">
                 {faqs.map((faq, index) => (
                   <FaqItem

@@ -213,7 +213,7 @@ function SectionIntro({
   description: string;
 }) {
   return (
-    <div className="min-[1025px]:max-w-2xl">
+    <div className="min-[1201px]:max-w-2xl">
       <span className="rule-brass mb-5" />
       <p className="eyebrow">{eyebrow}</p>
 
@@ -221,7 +221,7 @@ function SectionIntro({
         {title}
       </h2>
 
-      <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">
+      <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">
         {description}
       </p>
     </div>
@@ -370,8 +370,8 @@ export default function SolutionsPage() {
 
       <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-12 min-[1025px]:gap-16">
-            <div className="scroll-reveal min-[1025px]:col-span-5">
+          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1201px]:grid-cols-12 min-[1201px]:gap-12 min-[1201px]:gap-16">
+            <div className="scroll-reveal min-[1201px]:col-span-5">
               <SectionIntro
                 eyebrow="A platform that fits the trade"
                 title="Different businesses need different services — not different systems."
@@ -410,7 +410,7 @@ export default function SolutionsPage() {
               </dl>
             </div>
 
-            <div className="scroll-reveal min-[1025px]:col-span-7">
+            <div className="scroll-reveal min-[1201px]:col-span-7">
               <SectionImageCard
                 image={platformImage}
                 label="Behind the scenes"
@@ -422,7 +422,7 @@ export default function SolutionsPage() {
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="grid items-stretch gap-6 min-[640px]:gap-8 lg:grid-cols-2 lg:gap-12 min-[1025px]:gap-16">
+        <div className="grid items-stretch gap-6 min-[640px]:gap-8 lg:grid-cols-2 lg:gap-12 min-[1201px]:gap-16">
           <div className="scroll-reveal">
             <SectionIntro
               eyebrow="From independent professionals to growing businesses"

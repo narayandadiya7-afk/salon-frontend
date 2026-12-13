@@ -117,15 +117,15 @@ export function SolutionPageTemplate({
             {howFynchoHelps.map((item, index) => (
               <div
                 key={item.title}
-                className="scroll-reveal grid gap-4 py-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-12 sm:py-7"
+                className="scroll-reveal grid gap-4 py-6 min-[640px]:gap-8 min-[1201px]:grid-cols-12 min-[1201px]:gap-12 sm:py-7"
               >
-                <span className="font-mono text-xs text-brass min-[1025px]:col-span-1">
+                <span className="font-mono text-xs text-brass min-[1201px]:col-span-1">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <h3 className="font-display text-xl leading-tight min-[1025px]:col-span-3 sm:text-2xl">
+                <h3 className="font-display text-xl leading-tight min-[1201px]:col-span-3 sm:text-2xl">
                   {item.title}
                 </h3>
-                <p className="min-[1025px]:col-span-8 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                <p className="min-[1201px]:col-span-8 text-sm leading-relaxed text-muted-foreground sm:text-base">
                   {item.description}
                 </p>
               </div>
@@ -136,15 +136,15 @@ export function SolutionPageTemplate({
 
       {/* USE CASES */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="grid gap-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-12 min-[1025px]:gap-16">
-          <div className="scroll-reveal min-[1025px]:col-span-5">
+        <div className="grid gap-6 min-[640px]:gap-8 min-[1201px]:grid-cols-12 min-[1201px]:gap-12 min-[1201px]:gap-16">
+          <div className="scroll-reveal min-[1201px]:col-span-5">
             <SectionHeading
               natural
               eyebrow="Use cases"
               title="Typical services and scenarios Fyncho handles."
             />
           </div>
-          <ul className="scroll-reveal min-[1025px]:col-span-7 space-y-3">
+          <ul className="scroll-reveal min-[1201px]:col-span-7 space-y-3">
             {useCases.map((uc) => (
               <li
                 key={uc}
@@ -177,14 +177,14 @@ export function SolutionPageTemplate({
 
       {/* DASHBOARD PREVIEW */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="grid gap-6 min-[640px]:gap-8 min-[1025px]:grid-cols-12 min-[1025px]:gap-12 min-[1025px]:gap-16">
-          <div className="scroll-reveal min-[1025px]:col-span-5">
+        <div className="grid gap-6 min-[640px]:gap-8 min-[1201px]:grid-cols-12 min-[1201px]:gap-12 min-[1201px]:gap-16">
+          <div className="scroll-reveal min-[1201px]:col-span-5">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Business dashboard</p>
-            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1025px]:text-balance sm:text-5xl">
+            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1201px]:text-balance sm:text-5xl">
               One view of your whole operation.
             </h2>
-            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
               Appointments, revenue, customers, staff, services and reports — accessible from the
               moment your business goes live on Fyncho.
             </p>

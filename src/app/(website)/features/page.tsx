@@ -255,7 +255,7 @@ export default function FeaturesPage() {
             description="Services, team availability, customers, bookings and payments work together so you can manage the business from one place — with consistent information, fewer manual steps and no need to rely on disconnected tools."
           />
 
-          <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 wide:grid-cols-3">
             {features.map((f, i) => {
               const Icon = featureIcons[i] ?? Sparkles;
               return (
@@ -300,10 +300,10 @@ export default function FeaturesPage() {
           }
         >
           <div className="mx-auto max-w-7xl px-6">
-            <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
+            <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1201px]:gap-12 min-[1201px]:grid-cols-12 min-[1201px]:gap-16">
               <div
                 className={
-                  "scroll-reveal min-[1025px]:col-span-5 " + (index % 2 === 1 ? "min-[1025px]:order-2" : "")
+                  "scroll-reveal min-[1201px]:col-span-5 " + (index % 2 === 1 ? "min-[1201px]:order-2" : "")
                 }
               >
                 <span className="rule-brass mb-5" />
@@ -313,7 +313,7 @@ export default function FeaturesPage() {
                   {chapter.title}
                 </h2>
 
-                <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">
+                <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">
                   {chapter.description}
                 </p>
 
@@ -334,7 +334,7 @@ export default function FeaturesPage() {
 
               <div
                 className={
-                  "scroll-reveal min-[1025px]:col-span-7 " + (index % 2 === 1 ? "min-[1025px]:order-1" : "")
+                  "scroll-reveal min-[1201px]:col-span-7 " + (index % 2 === 1 ? "min-[1201px]:order-1" : "")
                 }
               >
                 <FeatureImageCard
@@ -361,9 +361,9 @@ export default function FeaturesPage() {
           }
         >
           <div className="mx-auto max-w-7xl px-6">
-            <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
+            <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1201px]:gap-12 min-[1201px]:grid-cols-12 min-[1201px]:gap-16">
               <div
-                className={"scroll-reveal min-[1025px]:col-span-5 " + (dive.reverse ? "min-[1025px]:order-2" : "")}
+                className={"scroll-reveal min-[1201px]:col-span-5 " + (dive.reverse ? "min-[1201px]:order-2" : "")}
               >
                 <span className="rule-brass mb-5" />
                 <p className="eyebrow">{dive.eyebrow}</p>
@@ -372,7 +372,7 @@ export default function FeaturesPage() {
                   {dive.title}
                 </h2>
 
-                <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">
+                <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">
                   {dive.description}
                 </p>
 
@@ -392,7 +392,7 @@ export default function FeaturesPage() {
               </div>
 
               <div
-                className={"scroll-reveal min-[1025px]:col-span-7 " + (dive.reverse ? "min-[1025px]:order-1" : "")}
+                className={"scroll-reveal min-[1201px]:col-span-7 " + (dive.reverse ? "min-[1201px]:order-1" : "")}
               >
                 <FeatureImageCard
                   src={dive.image}
@@ -410,14 +410,14 @@ export default function FeaturesPage() {
       {/* ── PLATFORM ECOSYSTEM ───────────────────────────────────────── */}
       <section className="border-y border-line py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="scroll-reveal min-[1025px]:max-w-2xl">
+          <div className="scroll-reveal min-[1201px]:max-w-2xl">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">One connected platform</p>
 
             <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
               Every feature works with the next.
             </h2>
-            <p className="mt-4 text-wrap text-muted-foreground min-[1025px]:text-pretty">
+            <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
               Services feed the booking calendar. Bookings build customer
               records. Payments attach to appointments. Your team sees the same
               schedule everywhere — with no disconnected tools, no duplicate
@@ -426,7 +426,7 @@ export default function FeaturesPage() {
             </p>
           </div>
 
-          <ol className="scroll-reveal mt-10 grid gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
+          <ol className="scroll-reveal mt-10 grid gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 wide:grid-cols-4">
             {[
               {
                 t: "Services catalogue",
@@ -481,8 +481,8 @@ export default function FeaturesPage() {
       {/* ── DASHBOARD DEEP DIVE ────────────────────────────────────────── */}
       <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
-            <div className="scroll-reveal min-[1025px]:col-span-5 min-[1025px]:order-2">
+          <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1201px]:gap-12 min-[1201px]:grid-cols-12 min-[1201px]:gap-16">
+            <div className="scroll-reveal min-[1201px]:col-span-5 min-[1201px]:order-2">
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Business command center</p>
 
@@ -490,7 +490,7 @@ export default function FeaturesPage() {
                 Run the whole business from one screen.
               </h2>
 
-              <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">
+              <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">
                 {"Today's appointments, tomorrow's revenue, your team's capacity"}
                 and customer activity all live on the same dashboard. With no
                 switching between tools and no duplicate entry, you get a clear
@@ -520,7 +520,7 @@ export default function FeaturesPage() {
               </ul>
             </div>
 
-            <div className="scroll-reveal min-[1025px]:col-span-7 min-[1025px]:order-1">
+            <div className="scroll-reveal min-[1201px]:col-span-7 min-[1201px]:order-1">
               <div className="mx-auto w-full overflow-hidden rounded-xl border border-line bg-background shadow-lift">
                 <div className="flex items-center gap-1.5 border-b border-line px-4 py-3">
                   <span className="size-2 rounded-full bg-muted-foreground/25" />
@@ -551,8 +551,8 @@ export default function FeaturesPage() {
       {/* ── MOBILE BOOKING ───────────────────────────────────────────── */}
       <section className="border-y border-line py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
-        <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1025px]:gap-12 min-[1025px]:grid-cols-12 min-[1025px]:gap-16">
-          <div className="scroll-reveal order-1 min-[1025px]:order-1 min-[1025px]:col-span-5">
+        <div className="grid items-center gap-6 min-[640px]:gap-8 min-[1201px]:gap-12 min-[1201px]:grid-cols-12 min-[1201px]:gap-16">
+          <div className="scroll-reveal order-1 min-[1201px]:order-1 min-[1201px]:col-span-5">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">The customer side</p>
 
@@ -560,7 +560,7 @@ export default function FeaturesPage() {
               Make it simple for customers to discover, book and return.
             </h2>
 
-            <p className="mt-5 text-wrap leading-relaxed text-muted-foreground min-[1025px]:text-pretty">
+            <p className="mt-5 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">
               Customers can explore your services, see available times, choose a
               team member where applicable, complete the booking and manage their
               appointments through your Fyncho business presence — a smooth
@@ -592,7 +592,7 @@ export default function FeaturesPage() {
             </dl>
           </div>
 
-          <div className="scroll-reveal order-2 min-[1025px]:order-2 min-[1025px]:col-span-7">
+          <div className="scroll-reveal order-2 min-[1201px]:order-2 min-[1201px]:col-span-7">
             <div className="overflow-hidden rounded-xl border border-line bg-surface shadow-lift">
               <Image
                 src="/assets/admin-website/mobile-booking.png"

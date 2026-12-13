@@ -6,7 +6,7 @@ import { SiteFooter } from "./site-footer";
 
 type HeroCta = { label: string; to: string };
 
-type HeroPanel = {
+type HeroPanelData = {
   title?: string;
   badge?: string;
   items: Array<{ icon: LucideIcon; label: string }>;
@@ -120,6 +120,62 @@ export function HeroShell({
 }
 
 /**
+ * The floating "what's included" card shown on the right of a hero. Shared by
+ * the homepage hero and every PageHero so the panel is maintained in one place.
+ */
+export function HeroPanel({ title, badge, items, link }: HeroPanelData) {
+  return (
+    <aside
+      aria-label={title ?? "What is included"}
+      className="anim-rise-4 hidden lg:col-span-4 lg:block"
+    >
+      <div className="float-soft rounded-2xl border border-primary-foreground/15 bg-primary/35 p-5 shadow-lift backdrop-blur-md">
+        <div className="flex items-center justify-between gap-3">
+          <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-primary-foreground/55">
+            {title ?? "Inside the platform"}
+          </p>
+          {badge && (
+            <span className="rounded-full bg-brass/15 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
+              {badge}
+            </span>
+          )}
+        </div>
+
+        <ul className="mt-4 grid grid-cols-2 gap-2">
+          {items.map(({ icon: Icon, label }) => (
+            <li
+              key={label}
+              className="flex min-h-12 items-center gap-2.5 rounded-xl border border-primary-foreground/10 bg-primary-foreground/5 px-3 py-2.5"
+            >
+              <span className="flex size-7 shrink-0 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass">
+                <Icon size={13} strokeWidth={1.75} aria-hidden="true" />
+              </span>
+              <span className="min-w-0 text-[11px] font-medium leading-snug text-primary-foreground/90">
+                {label}
+              </span>
+            </li>
+          ))}
+        </ul>
+
+        {link && (
+          <Link
+            href={link.to}
+            className="group mt-5 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.18em] text-brass transition-colors hover:text-primary-foreground"
+          >
+            {link.label}
+            <ArrowRight
+              size={14}
+              className="transition-transform duration-300 group-hover:translate-x-1"
+              aria-hidden="true"
+            />
+          </Link>
+        )}
+      </div>
+    </aside>
+  );
+}
+
+/**
  * Shared subpage hero. It follows the same visual grammar as the homepage
  * hero (eyebrow, display headline, intro, pill CTAs, floating panel and meta
  * strip) while each page supplies its own message, image and panel content.
@@ -132,6 +188,8 @@ export function PageHero({
   intro,
   image,
   imageAlt,
+  videoSrc,
+  poster,
   primaryCta = { label: "Get Your Business Software", to: "/register" },
   secondaryCta,
   panel,
@@ -143,21 +201,26 @@ export function PageHero({
   metaClassName = "contents",
   metaStripClassName = "grid grid-cols-2 items-start gap-3 sm:grid-cols-[1fr_1fr_1fr_auto] sm:gap-8",
   heightClassName = BANNER_VIEWPORT_HEIGHT_CLASS,
+  bottom,
 }: {
   eyebrow: string;
   topRight?: string;
   kicker?: string;
   title: ReactNode;
   intro: string;
-  image: string;
+  image?: string;
   imageAlt: string;
+  videoSrc?: string;
+  poster?: string;
   primaryCta?: HeroCta;
   secondaryCta?: HeroCta;
-  panel?: HeroPanel;
+  panel?: HeroPanelData;
   meta?: Array<{ label: string; value: string }>;
   metaClassName?: string;
   metaStripClassName?: string;
   heightClassName?: string;
+  /** Overrides the default meta strip at the bottom of the hero. */
+  bottom?: ReactNode;
 }) {
   return (
     <HeroShell
@@ -165,31 +228,35 @@ export function PageHero({
       topRight={topRight}
       image={image}
       imageAlt={imageAlt}
+      videoSrc={videoSrc}
+      poster={poster}
       heightClassName={heightClassName}
       bottom={
-        <div className={metaStripClassName}>
-          <dl className={`gap-3 sm:gap-6 ${metaClassName}`}>
-            {meta.map((item) => (
-              <div key={item.label}>
-                <dt className="font-mono text-[9px] uppercase tracking-[0.2em] text-primary-foreground/45">
-                  {item.label}
-                </dt>
-                <dd className="mt-2 text-xs text-primary-foreground/80">
-                  {item.value}
-                </dd>
-              </div>
-            ))}
-          </dl>
-          <div className="inline-flex items-center gap-3 justify-self-start font-mono text-[10px] uppercase tracking-[0.2em] text-primary-foreground/60 sm:justify-self-end">
-            Explore
-            <span
-              aria-hidden="true"
-              className="flex size-9 items-center justify-center rounded-full border border-primary-foreground/25 text-brass"
-            >
-              ↓
-            </span>
+        bottom ?? (
+          <div className={metaStripClassName}>
+            <dl className={`gap-3 sm:gap-6 ${metaClassName}`}>
+              {meta.map((item) => (
+                <div key={item.label}>
+                  <dt className="font-mono text-[9px] uppercase tracking-[0.2em] text-primary-foreground/45">
+                    {item.label}
+                  </dt>
+                  <dd className="mt-2 text-xs text-primary-foreground/80">
+                    {item.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <div className="inline-flex items-center gap-3 justify-self-start font-mono text-[10px] uppercase tracking-[0.2em] text-primary-foreground/60 sm:justify-self-end">
+              Explore
+              <span
+                aria-hidden="true"
+                className="flex size-9 items-center justify-center rounded-full border border-primary-foreground/25 text-brass"
+              >
+                ↓
+              </span>
+            </div>
           </div>
-        </div>
+        )
       }
     >
       <div className="grid items-end gap-10 lg:grid-cols-12 lg:gap-12">
@@ -222,55 +289,7 @@ export function PageHero({
           </div>
         </div>
 
-        {panel && (
-          <aside
-            aria-label={panel.title ?? "What is included"}
-            className="anim-rise-4 hidden lg:col-span-4 lg:block"
-          >
-            <div className="float-soft rounded-2xl border border-primary-foreground/15 bg-primary/35 p-5 shadow-lift backdrop-blur-md">
-              <div className="flex items-center justify-between gap-3">
-                <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-primary-foreground/55">
-                  {panel.title ?? "Inside the platform"}
-                </p>
-                {panel.badge && (
-                  <span className="rounded-full bg-brass/15 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
-                    {panel.badge}
-                  </span>
-                )}
-              </div>
-
-              <ul className="mt-4 grid grid-cols-2 gap-2">
-                {panel.items.map(({ icon: Icon, label }) => (
-                  <li
-                    key={label}
-                    className="flex min-h-12 items-center gap-2.5 rounded-xl border border-primary-foreground/10 bg-primary-foreground/5 px-3 py-2.5"
-                  >
-                    <span className="flex size-7 shrink-0 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass">
-                      <Icon size={13} strokeWidth={1.75} aria-hidden="true" />
-                    </span>
-                    <span className="line-clamp-2 min-w-0 text-[11px] font-medium leading-snug text-primary-foreground/90">
-                      {label}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-
-              {panel.link && (
-                <Link
-                  href={panel.link.to}
-                  className="group mt-5 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.18em] text-brass transition-colors hover:text-primary-foreground"
-                >
-                  {panel.link.label}
-                  <ArrowRight
-                    size={14}
-                    className="transition-transform duration-300 group-hover:translate-x-1"
-                    aria-hidden="true"
-                  />
-                </Link>
-              )}
-            </div>
-          </aside>
-        )}
+        {panel && <HeroPanel {...panel} />}
       </div>
     </HeroShell>
   );
