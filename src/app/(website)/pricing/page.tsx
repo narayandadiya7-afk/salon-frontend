@@ -564,7 +564,7 @@ export default function PricingPage() {
 
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className={`${splitGrid} items-center`}>
-          <div className="scroll-reveal min-[1201px]:col-span-5 min-[1201px]:order-2">
+          <div className="scroll-reveal min-[1201px]:col-span-5">
             <SectionIntro
               eyebrow="How it works"
               title="Three steps, and the platform fee follows the value processed."
@@ -586,7 +586,7 @@ export default function PricingPage() {
             </dl>
           </div>
 
-          <div className="scroll-reveal min-[1201px]:col-span-7 min-[1201px]:order-1">
+          <div className="scroll-reveal min-[1201px]:col-span-7">
             <PricingImageCard image={pricingImages.booking} surface />
           </div>
         </div>
@@ -595,7 +595,7 @@ export default function PricingPage() {
       <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className={`${splitGrid} items-center`}>
-            <div className="scroll-reveal min-[1201px]:col-span-5">
+            <div className="scroll-reveal min-[1201px]:order-2 min-[1201px]:col-span-5">
               <SectionIntro
                 eyebrow="No feature restrictions"
                 title="Everything you need. One platform."
@@ -617,7 +617,7 @@ export default function PricingPage() {
               </dl>
             </div>
 
-            <div className="scroll-reveal min-[1201px]:col-span-7">
+            <div className="scroll-reveal min-[1201px]:order-1 min-[1201px]:col-span-7">
               <div className="overflow-hidden rounded-xl border border-line bg-background shadow-lift">
                 <div className="flex items-center gap-1.5 border-b border-line px-4 py-3">
                   <span className="size-2 rounded-full bg-muted-foreground/25" />
@@ -683,7 +683,7 @@ export default function PricingPage() {
       <section className="border-y border-line py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className={`${splitGrid} items-center`}>
-            <div className="scroll-reveal min-[1201px]:col-span-5 min-[1201px]:order-2">
+            <div className="scroll-reveal min-[1201px]:col-span-5">
               <SectionIntro
                 eyebrow="Who Fyncho is for"
                 title="The same platform, whichever kind of service business you run."
@@ -705,7 +705,7 @@ export default function PricingPage() {
               </dl>
             </div>
 
-            <div className="scroll-reveal min-[1201px]:col-span-7 min-[1201px]:order-1">
+            <div className="scroll-reveal min-[1201px]:col-span-7">
               <PricingImageCard image={pricingImages.audiences} surface />
             </div>
           </div>
