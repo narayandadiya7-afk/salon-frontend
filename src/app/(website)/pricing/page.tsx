@@ -6,6 +6,7 @@ import {
   ArrowRight,
   BarChart3,
   CalendarCheck2,
+  Check,
   CreditCard,
   Globe2,
   Sparkles,
@@ -571,19 +572,19 @@ export default function PricingPage() {
               description="Set up your business, start accepting bookings and let the percentage-based platform fee follow the eligible booking and payment value processed through Fyncho."
             />
 
-            <dl className="mt-8 divide-y divide-line border-y border-line">
+            <ul className="mt-8 space-y-3">
               {steps.map((step) => (
-                <div
+                <li
                   key={step.n}
-                  className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-3 sm:gap-4"
+                  className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
                 >
-                  <dt className="font-display text-xl">{step.t}</dt>
-                  <dd className="text-sm leading-relaxed text-muted-foreground sm:col-span-2">
-                    {step.d}
-                  </dd>
-                </div>
+                  <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                    <Check size={12} strokeWidth={3} aria-hidden="true" />
+                  </span>
+                  <span>{step.d}</span>
+                </li>
               ))}
-            </dl>
+            </ul>
           </div>
 
           <div className="scroll-reveal min-[1201px]:col-span-7">
@@ -602,19 +603,19 @@ export default function PricingPage() {
                 description="Every capability below is part of the standard Fyncho platform — online bookings, payments, customer records, reports, and more — all included from day one. No feature-based subscription tiers or paywalled add-ons."
               />
 
-              <dl className="mt-8 divide-y divide-line border-y border-line">
-                {includedHighlights.map(([title, copy]) => (
-                  <div
-                    key={title}
-                    className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-3 sm:gap-4"
+              <ul className="mt-8 space-y-3">
+                {includedHighlights.map(([, copy]) => (
+                  <li
+                    key={copy}
+                    className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
                   >
-                    <dt className="font-display text-xl">{title}</dt>
-                    <dd className="text-sm leading-relaxed text-muted-foreground sm:col-span-2">
-                      {copy}
-                    </dd>
-                  </div>
+                    <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                      <Check size={12} strokeWidth={3} aria-hidden="true" />
+                    </span>
+                    <span>{copy}</span>
+                  </li>
                 ))}
-              </dl>
+              </ul>
             </div>
 
             <div className="scroll-reveal min-[1201px]:order-1 min-[1201px]:col-span-7">
@@ -690,19 +691,19 @@ export default function PricingPage() {
                 description="These are business types, not pricing tiers. Whether you run a salon, spa, clinic, or studio, the platform and percentage-based pricing model stay the same — no feature tiers, no upgrade paths, and one clear rate for everyone."
               />
 
-              <dl className="mt-8 divide-y divide-line border-y border-line">
+              <ul className="mt-8 space-y-3">
                 {audiences.map((audience) => (
-                  <div
+                  <li
                     key={audience.title}
-                    className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-3 sm:gap-4"
+                    className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
                   >
-                    <dt className="font-display text-xl">{audience.title}</dt>
-                    <dd className="text-sm leading-relaxed text-muted-foreground sm:col-span-2">
-                      {audience.description}
-                    </dd>
-                  </div>
+                    <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                      <Check size={12} strokeWidth={3} aria-hidden="true" />
+                    </span>
+                    <span>{audience.description}</span>
+                  </li>
                 ))}
-              </dl>
+              </ul>
             </div>
 
             <div className="scroll-reveal min-[1201px]:col-span-7">

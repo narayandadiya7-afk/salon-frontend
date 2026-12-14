@@ -164,14 +164,10 @@ const solutions = [
 ];
 
 const softwareIncludes = [
-  "Home",
-  "Services",
-  "Team",
-  "Gallery",
-  "About",
-  "Contact",
-  "Booking",
-  "Customer login",
+  "Your own business address customers can find and share",
+  "Services, pricing, team profiles and gallery in one place",
+  "Online booking customers can use anytime",
+  "Customer accounts, booking history and payments",
 ];
 
 const gallery = [
@@ -610,26 +606,19 @@ export default function HomePage() {
               minutes and ready to share with your customers.
             </p>
 
-            <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 text-sm">
+            <ul className="mt-8 space-y-3">
               {softwareIncludes.map((item) => (
-                <li key={item} className="flex items-center gap-2 text-foreground">
-                  <Check
-                    size={14}
-                    strokeWidth={2.5}
-                    aria-hidden="true"
-                    className="text-brass"
-                  />
-                  {item}
+                <li
+                  key={item}
+                  className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
+                >
+                  <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                    <Check size={12} strokeWidth={3} aria-hidden="true" />
+                  </span>
+                  <span>{item}</span>
                 </li>
               ))}
             </ul>
-
-            <Link
-              href="/register"
-              className="btn-shine mt-9 flex w-full items-center justify-center rounded-full bg-primary px-5 py-3 text-center text-sm font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-brass-soft hover:shadow-card sm:inline-flex sm:w-auto"
-            >
-              <span className="block sm:inline">Get Your Business Software</span>
-            </Link>
           </div>
         </div>
       </section>
@@ -731,13 +720,6 @@ export default function HomePage() {
                   ))}
                 </ul>
               </div>
-
-              <Link
-                href="/register"
-                className="btn-shine mt-8 inline-flex w-full items-center justify-center rounded-full bg-primary px-5 py-3 text-center text-sm font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-brass-soft hover:shadow-card sm:w-auto"
-              >
-                Get Your Business Software
-              </Link>
             </div>
 
             <div className="scroll-reveal min-[1201px]:col-span-7">

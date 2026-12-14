@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import {
   CalendarCheck2,
+  Check,
   CreditCard,
   Crown,
   Flower2,
@@ -169,25 +170,6 @@ const tools = [
     title: "Memberships & Loyalty",
     copy: "Offer memberships and loyalty programs that encourage customers to return regularly. Reward the visits that keep them coming back.",
     icon: Crown,
-  },
-];
-
-const audiences = [
-  {
-    title: "Independent",
-    copy: "Manage your services, customers, bookings, payments, and daily business operations from one place. One platform covers the work you do every day.",
-  },
-  {
-    title: "Growing Team",
-    copy: "Bring team members, services, schedules, appointments, and customers together as the business grows. Everyone works from the same view.",
-  },
-  {
-    title: "Specialist Studio",
-    copy: "Present your services professionally while giving customers a simple way to explore and book. A focused experience that reflects your work.",
-  },
-  {
-    title: "Multi-Location Group",
-    copy: "Bring multiple locations, teams, services, customers, and bookings together on one platform. See the whole business from one place.",
   },
 ];
 
@@ -409,7 +391,7 @@ export default function CustomersPage() {
                   key={story.business}
                   className="scroll-reveal group relative flex min-h-0 flex-col overflow-hidden rounded-xl border border-line bg-background p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-8"
                 >
-                  <div className="flex items-start justify-between gap-4 border-b border-line pb-5">
+                  <div className="flex items-start justify-between gap-4 border-b border-line pb-5 !items-center">
                     <span className="flex size-11 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground">
                       <Icon size={18} strokeWidth={1.75} aria-hidden="true" />
                     </span>
@@ -466,6 +448,24 @@ export default function CustomersPage() {
               title="One connected platform, shaped around each business."
               description="The businesses above rely on the same connected essentials every day. Services, bookings, customers and payments stay linked in one place, so owners and teams can manage the work behind every customer experience."
             />
+
+            <ul className="mt-8 space-y-3">
+              {[
+                "Keep services, schedules, bookings and payments connected in one view so nothing falls out of sync",
+                "See customer details and appointment history before every visit, so every experience feels personal",
+                "Give owners and teams the same clear picture of the day ahead, from first booking to final payment",
+              ].map((item) => (
+                <li
+                  key={item}
+                  className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
+                >
+                  <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                    <Check size={12} strokeWidth={3} aria-hidden="true" />
+                  </span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
 
           <div className="scroll-reveal min-[1201px]:order-1 min-[1201px]:col-span-7">
@@ -520,19 +520,24 @@ export default function CustomersPage() {
                 description="Fyncho is designed for independent professionals, growing teams, specialist studios, and businesses operating across multiple locations. The same platform adapts as your business grows."
               />
 
-              <dl className="mt-8 divide-y divide-line border-y border-line">
-                {audiences.map((audience) => (
-                  <div
-                    key={audience.title}
-                    className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-3 sm:gap-4"
+              <ul className="mt-8 space-y-3">
+                {[
+                  "Manage services, customers, bookings and payments from one place as an independent professional",
+                  "Bring team members, services, schedules, appointments and customers together as your team grows",
+                  "Present services professionally with a simple way for customers to explore and book",
+                  "Manage locations, teams, services, customers and bookings across multiple sites",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
                   >
-                    <dt className="font-display text-xl">{audience.title}</dt>
-                    <dd className="text-sm leading-relaxed text-muted-foreground sm:col-span-2">
-                      {audience.copy}
-                    </dd>
-                  </div>
+                    <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                      <Check size={12} strokeWidth={3} aria-hidden="true" />
+                    </span>
+                    <span>{item}</span>
+                  </li>
                 ))}
-              </dl>
+              </ul>
             </div>
 
             <div className="scroll-reveal min-[1201px]:col-span-7">
