@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   CalendarCheck2,
+  Check,
   Clock3,
   Globe2,
   Settings2,
@@ -328,19 +329,19 @@ export default function HowItWorksPage() {
               loyalty to bring them back again.
             </p>
 
-            <dl className="mt-8 divide-y divide-line border-y border-line">
-              {afterLaunch.map(([title, copy]) => (
-                <div
-                  key={title}
-                  className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-3 sm:gap-4"
+            <ul className="mt-8 space-y-3">
+              {afterLaunch.map(([, copy]) => (
+                <li
+                  key={copy}
+                  className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
                 >
-                  <dt className="font-display text-xl">{title}</dt>
-                  <dd className="text-sm leading-relaxed text-muted-foreground sm:col-span-2">
-                    {copy}
-                  </dd>
-                </div>
+                  <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                    <Check size={12} strokeWidth={3} aria-hidden="true" />
+                  </span>
+                  <span>{copy}</span>
+                </li>
               ))}
-            </dl>
+            </ul>
           </div>
 
           <div className="scroll-reveal min-[1201px]:col-span-7 min-[1201px]:order-1">

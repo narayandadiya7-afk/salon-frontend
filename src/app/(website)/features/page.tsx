@@ -567,29 +567,23 @@ export default function FeaturesPage() {
               experience from first visit to every return.
             </p>
 
-            <dl className="mt-8 divide-y divide-line border-y border-line">
+            <ul className="mt-8 space-y-3">
               {[
-                [
-                  "Explore",
-                  "Browse clear services, prices, durations, team profiles, gallery and business details before deciding to book.",
-                ],
-                [
-                  "Book",
-                  "Choose a service, select a preferred team member and pick from real available times, then confirm with any required payment.",
-                ],
-                [
-                  "Return",
-                  "Use customer accounts and appointment history to manage upcoming visits and rebook favourite services with ease.",
-                ],
-              ].map(([term, detail]) => (
-                <div key={term} className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-3 sm:gap-4">
-                  <dt className="font-display text-xl">{term}</dt>
-                  <dd className="text-sm leading-relaxed text-muted-foreground sm:col-span-2">
-                    {detail}
-                  </dd>
-                </div>
+                "Browse clear services, prices, durations, team profiles, gallery and business details before deciding to book",
+                "Choose a service, select a preferred team member and pick from real available times, then confirm with any required payment",
+                "Use customer accounts and appointment history to manage upcoming visits and rebook favourite services with ease",
+              ].map((item) => (
+                <li
+                  key={item}
+                  className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
+                >
+                  <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                    <Check size={12} strokeWidth={3} aria-hidden="true" />
+                  </span>
+                  <span>{item}</span>
+                </li>
               ))}
-            </dl>
+            </ul>
           </div>
 
           <div className="scroll-reveal order-2 min-[1201px]:order-2 min-[1201px]:col-span-7">

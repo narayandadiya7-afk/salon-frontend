@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
+  Check,
   Crown,
   Flower2,
   Heart,
@@ -378,36 +379,24 @@ export default function SolutionsPage() {
                 description="Fyncho brings services, team management, customers, bookings, payments, memberships, and loyalty together in one business platform. Set up services with clear durations and pricing, and keep every appointment, customer and payment connected."
               />
 
-              <dl className="mt-8 divide-y divide-line border-y border-line">
+              <ul className="mt-8 space-y-3">
                 {[
-                  [
-                    "Services",
-                    "Manage your services with clear descriptions, durations, and pricing so customers know exactly what they are booking.",
-                  ],
-                  [
-                    "People",
-                    "Manage team members, availability, schedules, services, and appointments in one place.",
-                  ],
-                  [
-                    "Customers",
-                    "Keep customer profiles and appointment history organized so your team can provide a consistent experience.",
-                  ],
-                  [
-                    "Growth",
-                    "Use online booking, deposits, payments, memberships, loyalty, and business reports to support your day-to-day operations and customer relationships.",
-                  ],
-                ].map(([title, copy], index) => (
-                  <div
-                    key={title}
-                    className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-3 sm:gap-4"
+                  "Manage your services with clear descriptions, durations, and pricing so customers know exactly what they are booking",
+                  "Manage team members, availability, schedules, services, and appointments in one place",
+                  "Keep customer profiles and appointment history organized so your team can provide a consistent experience",
+                  "Use online booking, deposits, payments, memberships, loyalty, and business reports to support your day-to-day operations and customer relationships",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
                   >
-                    <dt className="font-display text-xl">{title}</dt>
-                    <dd className="text-sm leading-relaxed text-muted-foreground sm:col-span-2">
-                      {copy}
-                    </dd>
-                  </div>
+                    <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                      <Check size={12} strokeWidth={3} aria-hidden="true" />
+                    </span>
+                    <span>{item}</span>
+                  </li>
                 ))}
-              </dl>
+              </ul>
             </div>
 
             <div className="scroll-reveal min-[1201px]:col-span-7">

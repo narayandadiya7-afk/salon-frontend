@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import {
   CalendarCheck2,
+  Check,
   CreditCard,
   Crown,
   Flower2,
@@ -169,25 +170,6 @@ const tools = [
     title: "Memberships & Loyalty",
     copy: "Offer memberships and loyalty programs that encourage customers to return regularly. Reward the visits that keep them coming back.",
     icon: Crown,
-  },
-];
-
-const audiences = [
-  {
-    title: "Independent",
-    copy: "Manage your services, customers, bookings, payments, and daily business operations from one place. One platform covers the work you do every day.",
-  },
-  {
-    title: "Growing Team",
-    copy: "Bring team members, services, schedules, appointments, and customers together as the business grows. Everyone works from the same view.",
-  },
-  {
-    title: "Specialist Studio",
-    copy: "Present your services professionally while giving customers a simple way to explore and book. A focused experience that reflects your work.",
-  },
-  {
-    title: "Multi-Location Group",
-    copy: "Bring multiple locations, teams, services, customers, and bookings together on one platform. See the whole business from one place.",
   },
 ];
 
@@ -520,19 +502,24 @@ export default function CustomersPage() {
                 description="Fyncho is designed for independent professionals, growing teams, specialist studios, and businesses operating across multiple locations. The same platform adapts as your business grows."
               />
 
-              <dl className="mt-8 divide-y divide-line border-y border-line">
-                {audiences.map((audience) => (
-                  <div
-                    key={audience.title}
-                    className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-3 sm:gap-4"
+              <ul className="mt-8 space-y-3">
+                {[
+                  "Manage services, customers, bookings and payments from one place as an independent professional",
+                  "Bring team members, services, schedules, appointments and customers together as your team grows",
+                  "Present services professionally with a simple way for customers to explore and book",
+                  "Manage locations, teams, services, customers and bookings across multiple sites",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
                   >
-                    <dt className="font-display text-xl">{audience.title}</dt>
-                    <dd className="text-sm leading-relaxed text-muted-foreground sm:col-span-2">
-                      {audience.copy}
-                    </dd>
-                  </div>
+                    <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                      <Check size={12} strokeWidth={3} aria-hidden="true" />
+                    </span>
+                    <span>{item}</span>
+                  </li>
                 ))}
-              </dl>
+              </ul>
             </div>
 
             <div className="scroll-reveal min-[1201px]:col-span-7">
