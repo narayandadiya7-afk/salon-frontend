@@ -290,7 +290,7 @@ export default function HowItWorksPage() {
                 Your business has a place customers can return to.
               </h2>
 
-              <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:max-w-[52ch] min-[1201px]:text-pretty">
+              <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">
                 Share your Fyncho business address so customers can find you online, browse your
                 services and book appointments — without waiting for a reply. From your dashboard
                 you manage bookings, customers and payments in one place.
