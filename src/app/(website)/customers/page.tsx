@@ -391,7 +391,7 @@ export default function CustomersPage() {
                   key={story.business}
                   className="scroll-reveal group relative flex min-h-0 flex-col overflow-hidden rounded-xl border border-line bg-background p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:p-8"
                 >
-                  <div className="flex items-start justify-between gap-4 border-b border-line pb-5">
+                  <div className="flex items-start justify-between gap-4 border-b border-line pb-5 !items-center">
                     <span className="flex size-11 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground">
                       <Icon size={18} strokeWidth={1.75} aria-hidden="true" />
                     </span>
@@ -448,6 +448,24 @@ export default function CustomersPage() {
               title="One connected platform, shaped around each business."
               description="The businesses above rely on the same connected essentials every day. Services, bookings, customers and payments stay linked in one place, so owners and teams can manage the work behind every customer experience."
             />
+
+            <ul className="mt-8 space-y-3">
+              {[
+                "Keep services, schedules, bookings and payments connected in one view so nothing falls out of sync",
+                "See customer details and appointment history before every visit, so every experience feels personal",
+                "Give owners and teams the same clear picture of the day ahead, from first booking to final payment",
+              ].map((item) => (
+                <li
+                  key={item}
+                  className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
+                >
+                  <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                    <Check size={12} strokeWidth={3} aria-hidden="true" />
+                  </span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
 
           <div className="scroll-reveal min-[1201px]:order-1 min-[1201px]:col-span-7">

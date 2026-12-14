@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import {
   CalendarCheck2,
   Check,
@@ -297,12 +296,23 @@ export default function HowItWorksPage() {
                 you manage bookings, customers and payments in one place.
               </p>
 
-              <Link
-                href="/register"
-                className="mt-8 inline-block rounded-full bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-brass-soft"
-              >
-                Get Your Business Software
-              </Link>
+              <ul className="mt-8 space-y-3">
+                {[
+                  "Share one memorable business address customers can find, save and return to whenever they need you",
+                  "Let customers browse your services, see real available times and book appointments online at any time",
+                  "See new bookings, customer details and payments together in your dashboard so every visit stays organized",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
+                  >
+                    <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                      <Check size={12} strokeWidth={3} aria-hidden="true" />
+                    </span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <div className="scroll-reveal min-[1201px]:col-span-7">
