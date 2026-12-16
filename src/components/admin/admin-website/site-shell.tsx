@@ -34,6 +34,7 @@ export function HeroShell({
   topRight = "Beauty & Wellness Platform",
   image,
   imageAlt,
+  imagePrompt,
   videoSrc,
   poster,
   children,
@@ -44,6 +45,8 @@ export function HeroShell({
   topRight?: string;
   image?: string;
   imageAlt?: string;
+  /** When set, the banner image is replaced by a prompt placeholder. */
+  imagePrompt?: string;
   videoSrc?: string;
   poster?: string;
   children: ReactNode;
@@ -58,7 +61,9 @@ export function HeroShell({
         " flex-col overflow-hidden bg-primary"
       }
     >
-      {videoSrc ? (
+      {imagePrompt ? (
+        <div className="absolute inset-0 bg-primary" aria-hidden="true" />
+      ) : videoSrc ? (
         <>
           {poster && (
             <img
@@ -188,6 +193,7 @@ export function PageHero({
   intro,
   image,
   imageAlt,
+  imagePrompt,
   videoSrc,
   poster,
   primaryCta = { label: "Get Your Business Software", to: "/register" },
@@ -210,6 +216,8 @@ export function PageHero({
   intro: string;
   image?: string;
   imageAlt: string;
+  /** When set, the hero banner shows a copyable prompt instead of its image. */
+  imagePrompt?: string;
   videoSrc?: string;
   poster?: string;
   primaryCta?: HeroCta;
@@ -228,6 +236,7 @@ export function PageHero({
       topRight={topRight}
       image={image}
       imageAlt={imageAlt}
+      imagePrompt={imagePrompt}
       videoSrc={videoSrc}
       poster={poster}
       heightClassName={heightClassName}
@@ -287,6 +296,30 @@ export function PageHero({
               </Link>
             )}
           </div>
+
+          {imagePrompt && (
+            <div
+              aria-label="Banner image prompt"
+              className="anim-rise-3 mt-8 max-w-3xl rounded-xl border border-brass/30 bg-primary/70 p-5 shadow-lift backdrop-blur-sm sm:p-6"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+                  Banner image prompt
+                </p>
+                <span className="rounded-full border border-brass/30 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
+                  Awaiting generation
+                </span>
+              </div>
+
+              <p className="mt-3 select-all cursor-text text-wrap text-sm leading-relaxed text-primary-foreground/85 sm:text-base">
+                {imagePrompt}
+              </p>
+
+              <p className="mt-4 font-mono text-[9px] uppercase tracking-[0.14em] text-primary-foreground/45">
+                {image}
+              </p>
+            </div>
+          )}
         </div>
 
         {panel && <HeroPanel {...panel} />}
