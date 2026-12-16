@@ -35,6 +35,14 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
 };
 
+const storiesBanner = {
+  src: "/assets/admin-website/stories-banner.png",
+  generated: true,
+  alt: "Service business owners creating a polished customer experience together",
+  prompt:
+    "A premium editorial hero photograph of a refined service business interior in warm cream and brass, a confident woman business owner and a male team member welcoming a customer beside an elegant reception desk with a tablet showing an upcoming booking, soft natural window light, potted greenery, calm professional hospitality mood, shallow depth of field, generous negative space on the left for headline text, high-end architectural photography, 16:9 aspect ratio, no text overlays.",
+} as const;
+
 /**
  * Story-section images. Set `generated` to `false` on an image that should show
  * its prompt instead of the asset, so the brief can be copied into an image AI.
@@ -318,8 +326,9 @@ export default function CustomersPage() {
           </>
         }
         intro="Every service business works a little differently. Here is how owners and teams use Fyncho to manage services, bookings, customers and payments in one connected place, shaped around the way each business works."
-        image="/assets/admin-website/stories-banner.png"
-        imageAlt="Service business owner creating a polished customer experience"
+        image={storiesBanner.src}
+        imageAlt={storiesBanner.alt}
+        imagePrompt={storiesBanner.generated ? undefined : storiesBanner.prompt}
         secondaryCta={{ label: "Explore solutions", to: "/solutions" }}
         panel={{
           title: "Featured businesses",

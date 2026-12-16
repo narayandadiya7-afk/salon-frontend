@@ -24,6 +24,14 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
 };
 
+const howItWorksBanner = {
+  src: "/assets/admin-website/how-it-works-banner.png",
+  generated: true,
+  alt: "Service business owner and team member setting up bookings in a refined studio",
+  prompt:
+    "A premium editorial hero photograph of a confident woman service business owner and a male team member setting up a booking page together at a warm cream and brass reception desk, a laptop and tablet showing a clean service list and calendar, elegant interior with soft natural window light, potted greenery, calm professional atmosphere, shallow depth of field, generous negative space on the left for headline text, high-end hospitality photography, 16:9 aspect ratio, no text overlays.",
+} as const;
+
 const steps = [
   {
     n: "01",
@@ -93,10 +101,15 @@ const afterLaunch = [
   ],
 ] as const;
 
-/** Each generated image keeps its brief beside the asset path, as on the other pages. */
+/**
+ * Each image keeps its prompt beside the asset path. Set `generated` to `false`
+ * to show the prompt instead of the asset, then set it back to `true` once the
+ * generated image has been saved at `src`.
+ */
 const howItWorksImages = {
   ready: {
     src: "/assets/admin-website/how-it-works-ready-banner.png",
+    generated: true,
     alt: "Fyncho business page with services and online booking",
     label: "Once you're ready",
     caption: "Share your Fyncho address and let customers book online.",
@@ -105,15 +118,40 @@ const howItWorksImages = {
   },
   afterLaunch: {
     src: "/assets/admin-website/how-it-works-launch-banner.png",
-    alt: "Returning customer welcomed at a service business reception",
+    generated: true,
+    alt: "Woman owner welcoming a returning customer with a male team member at a service business reception",
     label: "After launch",
     caption: "One address customers return to, with services they can book online.",
     prompt:
-      "A warm editorial photograph of a returning customer being welcomed at a refined salon reception, a tablet on the desk showing an upcoming appointment, cream and brass interior, soft window light, professional and inviting atmosphere, high-end hospitality photography, 16:9 aspect ratio, no text overlays.",
+      "A warm editorial photograph of a refined service business reception in cream and brass, a woman business owner welcoming a returning female customer while a male team member prepares a tablet showing an upcoming booking, a laptop with a clean service list nearby, soft natural window light, potted greenery, calm professional hospitality mood, shallow depth of field, high-end hospitality photography, 16:9 aspect ratio, no text overlays.",
   },
 } as const;
 
 type HowItWorksImage = (typeof howItWorksImages)[keyof typeof howItWorksImages];
+
+/** Shown in place of an image until its prompt has been generated. */
+function ImagePromptPlaceholder({ image }: { image: HowItWorksImage }) {
+  return (
+    <div className="flex min-h-72 w-full flex-col justify-between gap-5 bg-primary p-6 text-primary-foreground sm:min-h-80 sm:p-8">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+          Image prompt
+        </p>
+        <span className="rounded-full border border-brass/30 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
+          Awaiting generation
+        </span>
+      </div>
+
+      <p className="select-text text-wrap text-sm leading-relaxed text-primary-foreground/85 sm:text-base">
+        {image.prompt}
+      </p>
+
+      <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-primary-foreground/45">
+        {image.src}
+      </p>
+    </div>
+  );
+}
 
 function SectionImageCard({
   image,
@@ -128,15 +166,19 @@ function SectionImageCard({
         surface ? "bg-surface" : "bg-background"
       }`}
     >
-      <Image
-        src={image.src}
-        alt={image.alt}
-        width={1600}
-        height={900}
-        sizes="(min-width: 1025px) 58vw, 92vw"
-        className="aspect-[16/9] w-full object-cover"
-        unoptimized
-      />
+      {image.generated ? (
+        <Image
+          src={image.src}
+          alt={image.alt}
+          width={1600}
+          height={900}
+          sizes="(min-width: 1025px) 58vw, 92vw"
+          className="aspect-[16/9] w-full object-cover"
+          unoptimized
+        />
+      ) : (
+        <ImagePromptPlaceholder image={image} />
+      )}
       <figcaption className="flex min-h-24 items-end gap-4 border-t border-line bg-primary px-5 py-4 text-primary-foreground sm:px-7">
         <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
         <div className="min-w-0 flex-1">
@@ -166,8 +208,9 @@ export default function HowItWorksPage() {
           </>
         }
         intro="Fyncho brings your business presence, services, team, customers, bookings and payments together in one place. Set up your business profile, list your services and team, share your business address and let customers book online — all without juggling separate systems."
-        image="/assets/admin-website/how-it-works-banner.png"
-        imageAlt="Professional service business workspace"
+        image={howItWorksBanner.src}
+        imageAlt={howItWorksBanner.alt}
+        imagePrompt={howItWorksBanner.generated ? undefined : howItWorksBanner.prompt}
         secondaryCta={{ label: "Explore features", to: "/features" }}
         panel={{
           title: "Your setup path",
