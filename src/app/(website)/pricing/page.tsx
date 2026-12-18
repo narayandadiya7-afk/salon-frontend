@@ -42,6 +42,14 @@ export const metadata: Metadata = {
   },
 };
 
+const pricingBanner = {
+  src: "/assets/admin-website/pricing-banner.png",
+  generated: true,
+  alt: "Service business owners reviewing simple transparent pricing in a refined studio",
+  prompt:
+    "A premium editorial hero photograph of a refined service business interior in warm cream and brass, a confident woman business owner and a male team member reviewing a clean booking and payment dashboard together at an elegant reception desk, laptop and tablet showing a simple summary, soft natural window light, potted greenery, calm professional atmosphere, shallow depth of field, generous negative space on the left for headline text, high-end hospitality photography, 16:9 aspect ratio, no text overlays.",
+} as const;
+
 const GATEWAY_LABEL = "Payment gateway processing fee";
 const GATEWAY_VALUE = "Applicable";
 const GATEWAY_DETAIL =
@@ -284,13 +292,14 @@ const modelComparison = {
 };
 
 /**
- * Each pricing section image keeps its brief beside the asset path, as on the
- * Features and Solutions pages, so it can be regenerated in place without
- * touching the layout.
+ * Each image keeps its prompt beside the asset path. Set `generated` to `false`
+ * on an image that should show its prompt instead, then set it back to `true`
+ * once the generated image has been saved at `src`.
  */
 const pricingImages = {
   model: {
     src: "/assets/admin-website/pricing-different-work-banner.png",
+    generated: true,
     alt: "Refined service business workspace with a clear pricing card",
     label: "Simple by design",
     caption: "One clear platform fee instead of tiers and monthly subscriptions.",
@@ -299,6 +308,7 @@ const pricingImages = {
   },
   booking: {
     src: "/assets/admin-website/pricing-mobile-booking.webp",
+    generated: true,
     alt: "Customer booking an appointment on a phone in a salon",
     label: "Booking in motion",
     caption: "Every booking feeds the same connected platform, from first click to payment.",
@@ -307,6 +317,7 @@ const pricingImages = {
   },
   included: {
     src: "/assets/admin-website/dashboard-preview.jpg",
+    generated: true,
     alt: "Fyncho business management dashboard showing appointments, revenue and customers",
     label: "Inside the platform",
     caption: "Services, bookings, customers and revenue stay in one view.",
@@ -315,14 +326,16 @@ const pricingImages = {
   },
   audiences: {
     src: "/assets/admin-website/pricing-fyncho-for-banner.png",
-    alt: "Confident owner in a beautifully arranged service studio",
+    generated: true,
+    alt: "Woman salon owner and male spa professional reviewing one platform together",
     label: "One platform, many businesses",
     caption: "Built around the way different service businesses actually work.",
     prompt:
-      "A warm editorial photograph of a confident service business owner arranging tools in a refined cream and brass studio, soft window light, potted greenery, calm professional atmosphere, luxury hospitality photography, 16:9 aspect ratio, no text overlays.",
+      "A warm editorial photograph of a refined cream and brass studio where a woman salon owner and a male spa professional review a single tablet dashboard together, subtle salon styling tools and spa treatment products arranged neatly in the background, a clinic reception detail and a studio workspace suggested in the same calm interior, soft natural window light, potted greenery, calm professional hospitality atmosphere, high-end editorial photography, 16:9 aspect ratio, no text overlays.",
   },
   payments: {
     src: "/assets/admin-website/pricing-payment-transparency.png",
+    generated: true,
     alt: "Payment terminal and phone showing a booking payment confirmation",
     label: "Clear at checkout",
     caption: "The platform fee and any gateway fee stay separate and easy to understand.",
@@ -332,6 +345,30 @@ const pricingImages = {
 } as const;
 
 type PricingImage = (typeof pricingImages)[keyof typeof pricingImages];
+
+/** Shown in place of an image until its prompt has been generated. */
+function ImagePromptPlaceholder({ image }: { image: PricingImage }) {
+  return (
+    <div className="flex min-h-72 w-full flex-col justify-between gap-5 bg-primary p-6 text-primary-foreground sm:min-h-80 sm:p-8">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+          Image prompt
+        </p>
+        <span className="rounded-full border border-brass/30 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
+          Awaiting generation
+        </span>
+      </div>
+
+      <p className="select-text text-wrap text-sm leading-relaxed text-primary-foreground/85 sm:text-base">
+        {image.prompt}
+      </p>
+
+      <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-primary-foreground/45">
+        {image.src}
+      </p>
+    </div>
+  );
+}
 
 /** Shared two-column split used by the Home, Features and Solutions pages. */
 const splitGrid =
@@ -408,15 +445,19 @@ function PricingImageCard({
         surface ? "bg-surface" : "bg-background"
       }`}
     >
-      <Image
-        src={image.src}
-        alt={image.alt}
-        width={1600}
-        height={900}
-        sizes="(min-width: 1025px) 58vw, 92vw"
-        className={`${aspect} w-full object-cover`}
-        unoptimized
-      />
+      {image.generated ? (
+        <Image
+          src={image.src}
+          alt={image.alt}
+          width={1600}
+          height={900}
+          sizes="(min-width: 1025px) 58vw, 92vw"
+          className={`${aspect} w-full object-cover`}
+          unoptimized
+        />
+      ) : (
+        <ImagePromptPlaceholder image={image} />
+      )}
       <figcaption className="flex min-h-24 items-end gap-4 border-t border-line bg-primary px-5 py-4 text-primary-foreground sm:px-7">
         <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
         <div className="min-w-0 flex-1">
@@ -445,8 +486,9 @@ export default function PricingPage() {
           </>
         }
         intro={`No monthly subscription. No feature tiers. Fyncho charges ${PLATFORM_FEE_LABEL} on eligible booking and payment value processed through the platform. Online payments may also carry a separate payment gateway processing fee.`}
-        image="/assets/admin-website/pricing-banner.png"
-        imageAlt="Elegant modern service business interior"
+        image={pricingBanner.src}
+        imageAlt={pricingBanner.alt}
+        imagePrompt={pricingBanner.generated ? undefined : pricingBanner.prompt}
         secondaryCta={{ label: "See what's included", to: "/features" }}
         panel={{
           title: "Included from day one",

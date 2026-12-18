@@ -67,7 +67,7 @@ const buildingPoints = [
 const audiences = [
   "Independent professionals managing their own services, customers, schedule, and day-to-day business in one place",
   "Growing teams coordinating staff, appointments, and daily operations without losing visibility",
-  "Specialist studios that want a polished, professional booking experience that reflects the quality of their work",
+  "Focused service businesses that want a polished, professional booking experience that reflects the quality of their work",
   "Multi-location businesses keeping teams, customers, and bookings connected across every location on one platform",
 ];
 
@@ -210,23 +210,23 @@ export default function AboutPage() {
             <em className="italic text-brass">of its own.</em>
           </>
         }
-        intro="Fyncho exists to give service-based businesses their own professional business software — bringing their services, customers, bookings, team, and daily operations together in one place."
+        intro="Fyncho exists to give service-based businesses their own professional business software — a place that reflects their brand, not a generic listing. It brings services, customers, bookings, team, and daily operations together in one connected platform."
         image={aboutBanner.src}
         imageAlt={aboutBanner.alt}
         imagePrompt={aboutBanner.generated ? undefined : aboutBanner.prompt}
         secondaryCta={{ label: "Explore features", to: "/features" }}
         panel={{
-          title: "What we believe",
-          badge: "Our mission",
+          title: "Fyncho at a glance",
+          badge: "About Fyncho",
           items: [
-            { icon: Globe2, label: "A place of your own" },
-            { icon: Sparkles, label: "Professional by default" },
-            { icon: Users, label: "Customers first" },
+            { icon: Globe2, label: "Your own business address" },
+            { icon: Sparkles, label: "One connected platform" },
             { icon: CalendarCheck2, label: "Bookings made simple" },
-            { icon: Heart, label: "Built for your craft" },
-            { icon: BarChart3, label: "Clear decisions" },
+            { icon: Users, label: "Customers & team together" },
+            { icon: Heart, label: "Built for service businesses" },
+            { icon: BarChart3, label: "Clear daily operations" },
           ],
-          link: { label: "Meet the platform", to: "/features" },
+          link: { label: "Explore features", to: "/features" },
         }}
         meta={[
           { label: "Mission", value: "A professional place online" },
@@ -319,7 +319,7 @@ export default function AboutPage() {
             <SectionIntro
               eyebrow="Built to grow with you"
               title="Start with what your business needs today."
-              description="Fyncho is designed for independent professionals building a business on their own, growing teams coordinating more appointments and staff, specialist studios delivering a distinctive service, and businesses operating across multiple locations — all within one connected platform."
+              description="Start with the essentials — your business address, services and online booking — then add your team, customer records, memberships and payments as you grow. Fyncho keeps every part of the business connected in one place, so your setup evolves with your business without starting over or moving to another system."
             />
 
             <ul className="mt-8 space-y-3">
@@ -344,7 +344,7 @@ export default function AboutPage() {
       </section>
 
       <ClosingCta
-        title="Give your business a place of its own."
+        title="Run your business from one place customers trust."
         description="Create your business software, choose a unique business address customers can find, and bring your customers, bookings, services, team, and daily operations together in one professional place built around your brand."
         secondary={{ label: "How It Works", to: "/how-it-works" }}
       />
