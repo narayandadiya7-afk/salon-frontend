@@ -19,8 +19,19 @@ const PROTECTED_PATTERNS = [
   /^\/salon\/[^/]+\/marketing(\/|$)/,
 ];
 
-// Auth routes — redirect to dashboard if already logged in
-const AUTH_ROUTES = ['/login', '/register', '/forgot-password'];
+// Auth routes — redirect to dashboard if already logged in.
+// The main website has no login page; login lives on each owner subdomain.
+const AUTH_ROUTES = ['/register'];
+
+function loginPathFor(pathname: string) {
+  const ownerMatch = pathname.match(/^\/([^/]+)\/owner(?:\/|$)/);
+  if (ownerMatch) return `/${ownerMatch[1]}/login`;
+
+  const salonMatch = pathname.match(/^\/salon\/([^/]+)(?:\/|$)/);
+  if (salonMatch) return `/${salonMatch[1]}/login`;
+
+  return '/register';
+}
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
@@ -43,7 +54,7 @@ export function proxy(request: NextRequest) {
   // Owner setup page is accessible after registration (token exists)
   // Unauthenticated user trying to access protected routes → redirect to login
   if ((isProtectedRoute || isTenantAccountRoute || isPortalDashboardRoute) && !isAuthenticated) {
-    const loginUrl = new URL('/login', request.url);
+    const loginUrl = new URL(loginPathFor(pathname), request.url);
     loginUrl.searchParams.set('redirect', pathname);
     return NextResponse.redirect(loginUrl);
   }

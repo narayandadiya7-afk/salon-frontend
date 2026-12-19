@@ -54,7 +54,7 @@ export default function WelcomePage() {
       <p className="mt-8 text-sm text-muted-foreground">
         You can manage everything from your salon dashboard.
       </p>
-      <Button variant="gold" className="mt-4" onClick={() => router.push(`/${slug}/owner/login`)}>
+      <Button variant="gold" className="mt-4" onClick={() => router.push(`/${slug}/login`)}>
         Go to Dashboard
       </Button>
     </div>

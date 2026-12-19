@@ -163,12 +163,6 @@ export function SiteHeader() {
 
           <div className="flex items-center gap-4">
             <Link
-              href="/login"
-              className={"hidden text-sm text-muted-foreground transition-colors hover:text-foreground sm:inline" + (isActive(pathname, "/login") ? " active" : "")}
-            >
-              Log in
-            </Link>
-            <Link
               href="/register"
               className={"hidden whitespace-nowrap rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-brass-soft hover:shadow-card sm:inline-flex" + (isActive(pathname, "/register") ? " active" : "")}
             >
@@ -281,15 +275,8 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex shrink-0 flex-col gap-3 border-t border-line px-6 pt-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] min-[1200px]:hidden">
-          {/* Below 640px the header CTAs are hidden, so they live here instead. */}
+          {/* Below 640px the header CTA is hidden, so it lives here instead. */}
           <div className="flex flex-col gap-3 sm:hidden">
-            <Link
-              href="/login"
-              onClick={() => setOpen(false)}
-              className="block rounded-full px-5 py-2.5 text-center text-sm font-semibold text-foreground ring-1 ring-line transition-colors hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brass"
-            >
-              Log in
-            </Link>
             <Link
               href="/register"
               onClick={() => setOpen(false)}

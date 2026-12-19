@@ -47,9 +47,6 @@ export default function Navbar() {
 
         <div className={styles.actions}>
           <LanguageSwitcher />
-          <Link href="/login">
-            <Button variant="outlined" className={styles.loginBtn}>Sign In</Button>
-          </Link>
           <Link href="/register">
             <Button type="primary" className={styles.ctaBtn}>Get Started Free</Button>
           </Link>
@@ -80,9 +77,6 @@ export default function Navbar() {
             <div className={styles.mobileLangRow}>
               <LanguageSwitcher />
             </div>
-            <Link href="/login" onClick={() => setMenuOpen(false)}>
-              <Button variant="outlined" block>Sign In</Button>
-            </Link>
             <Link href="/register" onClick={() => setMenuOpen(false)}>
               <Button type="primary" block>Get Started Free</Button>
             </Link>

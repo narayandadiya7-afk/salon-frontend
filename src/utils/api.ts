@@ -84,7 +84,7 @@ class ApiUtil {
         StoreUtil.removeCookie(REFRESH_TOKEN_KEY);
         StoreUtil.removeAll();
         await Utils.sleep(1500);
-        Utils.redirectUrl('/login');
+        Utils.redirectUrl(AuthUtil.getLoginPath());
         return;
       }
 

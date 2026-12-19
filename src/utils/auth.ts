@@ -44,6 +44,23 @@ class AuthUtil {
   }
 
   /**
+   * Login destination: the owner portal on a salon path, and the register
+   * page on the main Fyncho website (which does not offer a login page).
+   */
+  static getLoginPath(): string {
+    if (typeof window === 'undefined') return '/register';
+
+    const pathname = window.location.pathname;
+    const ownerMatch = pathname.match(/^\/([^/]+)\/owner(?:\/|$)/);
+    if (ownerMatch) return `/${ownerMatch[1]}/login`;
+
+    const salonMatch = pathname.match(/^\/salon\/([^/]+)(?:\/|$)/);
+    if (salonMatch) return `/${salonMatch[1]}/login`;
+
+    return '/register';
+  }
+
+  /**
    * Logout the user — clears all tokens and cookies, redirects to login.
    */
   static async logout(locally = false): Promise<boolean> {
@@ -60,7 +77,7 @@ class AuthUtil {
       if (typeof window !== 'undefined') {
         window.dispatchEvent(new CustomEvent('auth:token-changed', { detail: { hasToken: false } }));
       }
-      Utils.redirectUrl('/login');
+      Utils.redirectUrl(AuthUtil.getLoginPath());
     }
     return true;
   }

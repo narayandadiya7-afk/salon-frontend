@@ -354,7 +354,7 @@ export default function ContactPage() {
         title="Ready to get started?"
         description="Create your Fyncho business software, choose your unique business address, and start building a professional online presence where customers can discover your services and book with confidence."
         primary={{ label: "Get Your Business Software", to: "/register" }}
-        secondary={{ label: "Log in", to: "/login" }}
+        secondary={{ label: "View Pricing", to: "/pricing" }}
       />
     </SiteShell>
   );

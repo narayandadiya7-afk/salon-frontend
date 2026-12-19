@@ -54,7 +54,6 @@ const columns = [
       { label: "About", to: "/about" },
       { label: "Contact", to: "/contact" },
       { label: "Customer stories", to: "/customers" },
-      { label: "Log in", to: "/login" },
     ],
   },
 ] as const;

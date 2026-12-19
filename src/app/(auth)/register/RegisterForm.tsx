@@ -336,9 +336,9 @@ export function RegisterForm() {
       )}
 
       <p className="mt-8 text-sm text-muted-foreground">
-        Already have an account?{' '}
-        <Link href="/login" className="text-brass-soft hover:text-brass">
-          Log in
+        Need help getting started?{' '}
+        <Link href="/contact" className="text-brass-soft hover:text-brass">
+          Talk to our team
         </Link>
       </p>
     </section>
