@@ -236,8 +236,8 @@ export default function AboutPage() {
       />
 
       {/* ── OUR POINT OF VIEW ────────────────────────────────────────── */}
-      <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="mx-auto max-w-7xl px-6">
+      <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
+        <div>
           <SectionIntro
             eyebrow="Our point of view"
             title="Your business should remain at the center of the experience."
@@ -251,7 +251,7 @@ export default function AboutPage() {
               return (
                 <article
                   key={value.title}
-                  className="scroll-reveal group relative flex min-h-0 flex-col overflow-hidden rounded-xl border border-line bg-background p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:min-h-64 sm:p-8"
+                  className="scroll-reveal group relative flex min-h-0 flex-col overflow-hidden rounded-xl border border-line bg-surface p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:min-h-64 sm:p-8"
                 >
                   <div className="flex items-start justify-between gap-4 border-b border-line pb-5">
                     <span className="flex size-11 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground">
@@ -282,32 +282,34 @@ export default function AboutPage() {
       </section>
 
       {/* ── WHAT WE ARE BUILDING ─────────────────────────────────────── */}
-      <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className={`${splitGrid} items-center`}>
-          <div className="scroll-reveal min-[1201px]:col-span-5">
-            <SectionIntro
-              eyebrow="What we are building"
-              title="One platform, built around your business."
-              description="One platform, many businesses — each with its own identity, its own customers, and its own place online. Whether you run a salon, barbershop, spa, nail studio, massage practice, wellness business, beauty studio, or another service-based business, Fyncho gives you the tools to manage the business while keeping your brand at the center. We are building Fyncho to make running a service business simpler — from services and bookings to customers, payments, memberships, loyalty, team management, and everyday operations."
-            />
+      <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className={`${splitGrid} items-center`}>
+            <div className="scroll-reveal min-[1201px]:col-span-5">
+              <SectionIntro
+                eyebrow="What we are building"
+                title="One platform, built around your business."
+                description="One platform, many businesses — each with its own identity, its own customers, and its own place online. Whether you run a salon, barbershop, spa, nail studio, massage practice, wellness business, beauty studio, or another service-based business, Fyncho gives you the tools to manage the business while keeping your brand at the center. We are building Fyncho to make running a service business simpler — from services and bookings to customers, payments, memberships, loyalty, team management, and everyday operations."
+              />
 
-            <ul className="mt-6 space-y-3">
-              {buildingPoints.map((item) => (
-                <li
-                  key={item}
-                  className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
-                >
-                  <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
-                    <Check size={12} strokeWidth={3} aria-hidden="true" />
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
+              <ul className="mt-6 space-y-3">
+                {buildingPoints.map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0"
+                  >
+                    <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass">
+                      <Check size={12} strokeWidth={3} aria-hidden="true" />
+                    </span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
 
-          <div className="scroll-reveal min-[1201px]:col-span-7">
-            <SectionImageCard image={aboutImages.mission} surface />
+            <div className="scroll-reveal min-[1201px]:col-span-7">
+              <SectionImageCard image={aboutImages.mission} />
+            </div>
           </div>
         </div>
       </section>
@@ -338,7 +340,7 @@ export default function AboutPage() {
           </div>
 
           <div className="scroll-reveal min-[1201px]:order-1 min-[1201px]:col-span-7">
-            <SectionImageCard image={aboutImages.growth} />
+            <SectionImageCard image={aboutImages.growth} surface />
           </div>
         </div>
       </section>

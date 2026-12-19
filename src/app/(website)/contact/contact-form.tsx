@@ -37,7 +37,7 @@ const schema = z.object({
 });
 
 const FIELD_CLASS =
-  "mt-2 w-full rounded-xl bg-surface px-4 py-3 text-sm outline-none ring-1 ring-line transition-shadow focus:ring-2 focus:ring-brass";
+  "mt-2 w-full rounded-xl bg-background px-4 py-3 text-sm outline-none ring-1 ring-line transition-shadow focus:ring-2 focus:ring-brass";
 
 const LABEL_CLASS =
   "font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground";
@@ -139,7 +139,7 @@ export function ContactForm() {
 
   if (result) {
     return (
-      <div className="rounded-2xl border border-line bg-surface p-6 sm:p-8">
+      <div className="rounded-xl border border-line bg-surface p-6 shadow-card sm:p-8">
         <span className="rule-brass" />
 
         <h2 className="mt-6 font-display text-2xl leading-tight sm:text-3xl">
@@ -208,7 +208,7 @@ export function ContactForm() {
     <form
       onSubmit={onSubmit}
       noValidate
-      className="card-lux relative bg-background p-6 sm:p-8"
+      className="relative rounded-xl border border-line bg-surface p-6 shadow-card sm:p-8"
     >
       <span className="rule-brass" />
 
@@ -325,7 +325,7 @@ export function ContactForm() {
       />
 
       {notice && (
-        <p className="mt-6 rounded-xl bg-surface p-4 text-sm leading-relaxed text-muted-foreground ring-1 ring-line">
+        <p className="mt-6 rounded-xl bg-background p-4 text-sm leading-relaxed text-muted-foreground ring-1 ring-line">
           {notice}
         </p>
       )}
