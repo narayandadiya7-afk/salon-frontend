@@ -214,7 +214,7 @@ export default function AboutPage() {
         image={aboutBanner.src}
         imageAlt={aboutBanner.alt}
         imagePrompt={aboutBanner.generated ? undefined : aboutBanner.prompt}
-        secondaryCta={{ label: "Explore features", to: "/features" }}
+        secondaryCta={{ label: "Talk to us", to: "/contact" }}
         panel={{
           title: "Fyncho at a glance",
           badge: "About Fyncho",
@@ -348,7 +348,7 @@ export default function AboutPage() {
       <ClosingCta
         title="Run your business from one place customers trust."
         description="Create your business software, choose a unique business address customers can find, and bring your customers, bookings, services, team, and daily operations together in one professional place built around your brand."
-        secondary={{ label: "How It Works", to: "/how-it-works" }}
+        secondary={{ label: "Talk to us", to: "/contact" }}
       />
     </SiteShell>
   );

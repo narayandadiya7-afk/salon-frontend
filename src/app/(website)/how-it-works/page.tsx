@@ -211,7 +211,7 @@ export default function HowItWorksPage() {
         image={howItWorksBanner.src}
         imageAlt={howItWorksBanner.alt}
         imagePrompt={howItWorksBanner.generated ? undefined : howItWorksBanner.prompt}
-        secondaryCta={{ label: "Explore features", to: "/features" }}
+        secondaryCta={{ label: "Customer stories", to: "/customers" }}
         panel={{
           title: "Your setup path",
           badge: "4 steps",
@@ -406,7 +406,7 @@ export default function HowItWorksPage() {
       <ClosingCta
         title="Give your business a place of its own."
         description="Create your account, choose your unique business address, add your services, pricing and team, then bring your customers, bookings and payments together in one place with Fyncho."
-        secondary={{ label: "View Pricing", to: "/pricing" }}
+        secondary={{ label: "Customer stories", to: "/customers" }}
       />
     </SiteShell>
   );

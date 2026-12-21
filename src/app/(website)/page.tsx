@@ -361,7 +361,7 @@ export default function HomePage() {
         videoSrc="/assets/admin-website/home-banner.mp4"
         poster="/assets/admin-website/home-banner.png"
         imageAlt="Premium modern salon interior with warm light and brass details"
-        secondaryCta={{ label: "See how it works", to: "/how-it-works" }}
+        secondaryCta={{ label: "Explore all features", to: "/features" }}
         panel={{
           title: "Everything included",
           badge: "One login",
@@ -1184,7 +1184,7 @@ export default function HomePage() {
       <ClosingCta
         title="Ready to give your business its own software?"
         description="Create your account, choose your unique business address, and start building your professional business presence today. Services, bookings, customers and payments stay connected in one place."
-        secondary={{ label: "View Pricing", to: "/pricing" }}
+        secondary={{ label: "Explore all features", to: "/features" }}
       />
     </SiteShell>
   );

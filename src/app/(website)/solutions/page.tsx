@@ -317,7 +317,7 @@ export default function SolutionsPage() {
         intro="Fyncho adapts the same connected platform to every service business — from an independent professional to a growing team or multi-location business. Set up your services, availability and bookings your way."
         image="/assets/admin-website/solution-banner.png"
         imageAlt="Beauty professional styling a customer in a premium studio"
-        secondaryCta={{ label: "Explore features", to: "/features" }}
+        secondaryCta={{ label: "View Pricing", to: "/pricing" }}
         panel={{
           title: "Made to fit",
           badge: "14 solutions",
@@ -483,7 +483,7 @@ export default function SolutionsPage() {
       <ClosingCta
         title="Choose a platform that fits the business you are building."
         description="Launch your business software with the tools you need today and grow with Fyncho as your business evolves. Services, team schedules, bookings, customers and payments stay connected in one place."
-        secondary={{ label: "Explore Features", to: "/features" }}
+        secondary={{ label: "View Pricing", to: "/pricing" }}
       />
     </SiteShell>
   );

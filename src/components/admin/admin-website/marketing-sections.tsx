@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 
 /** Internal destinations the marketing site can link a call to action to. */
 type MarketingRoute =
+  | "/"
   | "/pricing"
   | "/features"
   | "/how-it-works"

@@ -3,7 +3,6 @@ import Image from "next/image";
 import {
   CalendarCheck2,
   Check,
-  CreditCard,
   Crown,
   Flower2,
   Globe2,
@@ -145,39 +144,6 @@ const stories = [
       "Fyncho gave my studio a professional home. Customers see my services and availability, and I manage everything from one dashboard.",
     result: "A studio that feels established",
     icon: User,
-  },
-];
-
-const tools = [
-  {
-    title: "Services",
-    copy: "Manage service descriptions, durations, and the services customers can book. Customers see clear options and accurate times.",
-    icon: Sparkles,
-  },
-  {
-    title: "Team",
-    copy: "Manage team members, availability, schedules, services, and appointments in one place. Every booking goes to the right person.",
-    icon: Users,
-  },
-  {
-    title: "Customers",
-    copy: "Keep customer profiles and appointment history organized for a consistent experience. Your team sees the context before every visit.",
-    icon: Heart,
-  },
-  {
-    title: "Bookings",
-    copy: "Give customers a direct way to explore services and book appointments online. Confirmed bookings go straight to your dashboard.",
-    icon: CalendarCheck2,
-  },
-  {
-    title: "Payments",
-    copy: "Accept deposits and online payments while keeping business revenue information organized. Each payment stays linked to its booking.",
-    icon: CreditCard,
-  },
-  {
-    title: "Memberships & Loyalty",
-    copy: "Offer memberships and loyalty programs that encourage customers to return regularly. Reward the visits that keep them coming back.",
-    icon: Crown,
   },
 ];
 
@@ -329,7 +295,7 @@ export default function CustomersPage() {
         image={storiesBanner.src}
         imageAlt={storiesBanner.alt}
         imagePrompt={storiesBanner.generated ? undefined : storiesBanner.prompt}
-        secondaryCta={{ label: "Explore solutions", to: "/solutions" }}
+        secondaryCta={{ label: "About Fyncho", to: "/about" }}
         panel={{
           title: "Featured businesses",
           badge: "Customer stories",
@@ -481,41 +447,6 @@ export default function CustomersPage() {
             <SectionImageCard image={storiesImages.platform} surface />
           </div>
         </div>
-
-        <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 wide:grid-cols-3">
-          {tools.map((tool, index) => {
-            const Icon = tool.icon;
-
-            return (
-              <article
-                key={tool.title}
-                className="scroll-reveal group relative flex min-h-0 flex-col overflow-hidden rounded-xl border border-line bg-surface p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:min-h-64 sm:p-8"
-              >
-                <div className="flex items-start justify-between gap-4 border-b border-line pb-5">
-                  <span className="flex size-11 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground">
-                    <Icon size={18} strokeWidth={1.75} aria-hidden="true" />
-                  </span>
-                  <span className="numeral">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                </div>
-
-                <h3 className="mt-6 font-display text-xl leading-tight sm:text-2xl">
-                  {tool.title}
-                </h3>
-
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  {tool.copy}
-                </p>
-
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 rounded-xl border-b-4 border-brass [clip-path:inset(0_100%_0_0)] transition-[clip-path] duration-400 group-hover:[clip-path:inset(0)]"
-                />
-              </article>
-            );
-          })}
-        </div>
       </section>
 
       {/* ── FROM INDEPENDENT TO GROWING ──────────────────────────────── */}
@@ -603,7 +534,7 @@ export default function CustomersPage() {
         title="Your business could be the next story."
         description="Give customers one clear place to find you, explore your services, book with you and come back — while the services, team, schedules and payments behind every visit stay connected."
         primary={{ label: "Get Your Business Software", to: "/register" }}
-        secondary={{ label: "How It Works", to: "/how-it-works" }}
+        secondary={{ label: "About Fyncho", to: "/about" }}
       />
     </SiteShell>
   );
