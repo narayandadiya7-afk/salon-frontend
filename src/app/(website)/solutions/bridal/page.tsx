@@ -92,6 +92,11 @@ export default function BridalPage() {
         "Manage bridal services, customers, appointments, and payments from one platform",
         "Deposits and reminders help keep important appointments organized",
         "A professional business presence helps customers explore your work and book with confidence",
+        "Clear service descriptions, durations, and pricing set expectations before booking",
+        "Your gallery lets prospective brides review your work before they book",
+        "Customer profiles and appointment history keep every detail ready for the next visit",
+        "Online payments and deposits help confirm high-value bookings in advance",
+        "Revenue by service and team member stays visible in the business dashboard",
       ]}
       relatedSolutions={[
         { label: "Makeup Artists", to: "/solutions/makeup-artist" },

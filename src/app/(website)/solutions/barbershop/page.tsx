@@ -90,6 +90,11 @@ export default function BarbershopPage() {
         "Customers can book services online whenever they need to",
         "Deposits and reminders help keep appointments organized",
         "Manage services, barbers, customers, bookings, and revenue from one place",
+        "Per-barber availability keeps every chair and schedule clear",
+        "Loyalty rewards give returning customers a reason to come back",
+        "Customer profiles and appointment history make repeat visits easier to handle",
+        "Deposits and online payments reduce paperwork at the counter",
+        "Revenue by service and barber is visible from the business dashboard",
       ]}
       relatedSolutions={[
         { label: "Hair Salons", to: "/solutions/hair-salon" },

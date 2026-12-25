@@ -92,6 +92,11 @@ export default function WaxingPage() {
         "Manage waxing services, team schedules, customers, bookings, and payments from one place",
         "Customers can book their preferred service and team member online",
         "Deposits and reminders help keep a busy appointment schedule organized",
+        "Clear service descriptions, durations, and pricing set expectations before arrival",
+        "Customer profiles and appointment history make repeat visits easy to manage",
+        "Team availability stays organized across short and full-body appointments",
+        "Online payments at checkout reduce time spent at the desk",
+        "Track revenue by service and team member from the business dashboard",
       ]}
       relatedSolutions={[
         { label: "Beauty Salons", to: "/solutions/beauty-salon" },

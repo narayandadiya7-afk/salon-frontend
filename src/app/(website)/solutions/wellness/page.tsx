@@ -92,6 +92,11 @@ export default function WellnessPage() {
         "Customers can explore your services and book directly with your wellness center",
         "Manage services, team schedules, customers, bookings, memberships, and payments from one place",
         "Customer profiles and appointment history help your team provide a consistent experience",
+        "Clear descriptions, durations, and pricing make every discipline easy to book",
+        "Memberships and loyalty programs encourage regular, lasting relationships",
+        "Multi-practitioner availability stays coordinated across different wellness services",
+        "Deposits and online payments make appointment confirmations and checkout simpler",
+        "Revenue by service and team member stays visible in the business dashboard",
       ]}
       relatedSolutions={[
         { label: "Spa", to: "/solutions/spa" },

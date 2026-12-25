@@ -92,6 +92,11 @@ export default function MakeupArtistPage() {
         "Manage your makeup services, customers, bookings, and payments from one place",
         "Customers can explore your work and book directly with your business",
         "Deposits and reminders help keep important appointments organized",
+        "Clear descriptions, durations, and pricing remove back-and-forth before booking",
+        "Your portfolio gallery showcases your work to prospective clients",
+        "Customer profiles and appointment history support a consistent experience at every event",
+        "Deposits and online payments help confirm bookings ahead of the day",
+        "Track revenue by service and time period from the business dashboard",
       ]}
       relatedSolutions={[
         { label: "Bridal Services", to: "/solutions/bridal" },

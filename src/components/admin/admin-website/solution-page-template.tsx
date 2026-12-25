@@ -1,9 +1,21 @@
 import type { ReactNode } from "react";
-import Image from "next/image";
 import Link from "next/link";
-import { BarChart3, Bell, CalendarCheck2, CreditCard, Globe2, Users } from "lucide-react";
+import {
+  BarChart3,
+  Bell,
+  CalendarCheck2,
+  Check,
+  Clock3,
+  CreditCard,
+  Crown,
+  Globe2,
+  Image as ImageIcon,
+  Sparkles,
+  UserCog,
+  Users,
+} from "lucide-react";
 import { SiteShell, PageHero } from "@/components/admin/admin-website/site-shell";
-import { ClosingCta, SectionHeading } from "@/components/admin/admin-website/marketing-sections";
+import { ClosingCta } from "@/components/admin/admin-website/marketing-sections";
 
 export interface SolutionFeature {
   title: string;
@@ -36,6 +48,77 @@ export interface SolutionPageProps {
   benefits: string[];
   /** Internal links to related solution pages */
   relatedSolutions: RelatedSolution[];
+}
+
+/** Shared card and checklist styles used across the marketing pages. */
+const cardClass =
+  "scroll-reveal group relative flex min-h-0 flex-col overflow-hidden rounded-xl border border-line p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brass/40 hover:shadow-lift sm:min-h-72 sm:p-8";
+
+const cardHeaderClass = "flex items-start justify-between gap-4 border-b border-line pb-5";
+
+const cardBadgeClass =
+  "flex size-11 items-center justify-center rounded-full border border-brass/30 bg-brass/10 text-brass transition-all duration-300 group-hover:border-brass group-hover:bg-brass group-hover:text-accent-foreground";
+
+const cardNumeralClass = "font-mono text-xs tracking-[0.18em] text-muted-foreground/70";
+
+const cardTitleClass = "mt-6 font-display text-xl leading-tight sm:text-2xl";
+
+const cardCopyClass = "mt-3 text-sm leading-relaxed text-muted-foreground";
+
+const cardUnderlineClass =
+  "pointer-events-none absolute inset-0 rounded-xl border-b-4 border-brass [clip-path:inset(0_100%_0_0)] transition-[clip-path] duration-400 group-hover:[clip-path:inset(0)]";
+
+const checklistItemClass =
+  "flex items-start gap-3 border-b border-line pb-3 text-sm last:border-b-0";
+
+const checkBadgeClass =
+  "mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brass/15 text-brass";
+
+const challengeIcons = [
+  Sparkles,
+  CalendarCheck2,
+  Users,
+  CreditCard,
+  BarChart3,
+] as const;
+
+/** Pick a feature icon from the item title so each card reads clearly. */
+function helpIconFor(title: string) {
+  const t = title.toLowerCase();
+  if (t.includes("gallery")) return ImageIcon;
+  if (t.includes("loyalty") || t.includes("membership")) return Crown;
+  if (t.includes("payment") || t.includes("deposit") && !t.includes("reminder")) return CreditCard;
+  if (t.includes("reminder") || t.includes("notification") || t.includes("deposit")) return Bell;
+  if (t.includes("team") || t.includes("staff")) return UserCog;
+  if (t.includes("customer")) return Users;
+  if (t.includes("booking")) return CalendarCheck2;
+  if (t.includes("service") || t.includes("duration")) return Clock3;
+  if (t.includes("presence")) return Globe2;
+  return Sparkles;
+}
+
+/** Plain section heading matching About, Features and How It Works. */
+function SectionIntro({
+  eyebrow,
+  title,
+  description,
+}: {
+  eyebrow: string;
+  title: string;
+  description?: string;
+}) {
+  return (
+    <div className="min-[1201px]:max-w-2xl">
+      <span className="rule-brass mb-5" />
+      <p className="eyebrow">{eyebrow}</p>
+      <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">{title}</h2>
+      {description && (
+        <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">
+          {description}
+        </p>
+      )}
+    </div>
+  );
 }
 
 export function SolutionPageTemplate({
@@ -84,22 +167,33 @@ export function SolutionPageTemplate({
       {/* CHALLENGES */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="scroll-reveal">
-          <SectionHeading
-            natural
+          <SectionIntro
             eyebrow="The challenges"
             title="Running this type of business has its own complexity."
           />
         </div>
-        <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
-          {challenges.map((c, i) => (
-            <div key={c.title} className="card-lux min-h-0 p-6 sm:p-8">
-              <span className="numeral">{String(i + 1).padStart(2, "0")}</span>
-              <h3 className="mt-4 font-display text-xl leading-tight sm:text-2xl">{c.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                {c.description}
-              </p>
-            </div>
-          ))}
+        <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 wide:grid-cols-3">
+          {challenges.map((c, i) => {
+            const Icon = challengeIcons[i % challengeIcons.length];
+
+            return (
+              <article key={c.title} className={`${cardClass} bg-surface`}>
+                <div className={cardHeaderClass}>
+                  <span className={cardBadgeClass}>
+                    <Icon size={18} strokeWidth={1.75} aria-hidden="true" />
+                  </span>
+                  <span className={cardNumeralClass}>
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                </div>
+
+                <h3 className={cardTitleClass}>{c.title}</h3>
+                <p className={cardCopyClass}>{c.description}</p>
+
+                <span aria-hidden="true" className={cardUnderlineClass} />
+              </article>
+            );
+          })}
         </div>
       </section>
 
@@ -107,90 +201,91 @@ export function SolutionPageTemplate({
       <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="scroll-reveal">
-            <SectionHeading
-              natural
+            <SectionIntro
               eyebrow="How Fyncho helps"
               title="One platform covering every part of the operation."
             />
           </div>
-          <div className="mt-10 divide-y divide-line border-y border-line sm:mt-12">
-            {howFynchoHelps.map((item, index) => (
-              <div
-                key={item.title}
-                className="scroll-reveal grid gap-4 py-6 min-[640px]:gap-8 min-[1201px]:grid-cols-12 min-[1201px]:gap-12 sm:py-7"
-              >
-                <span className="font-mono text-xs text-brass min-[1201px]:col-span-1">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <h3 className="font-display text-xl leading-tight min-[1201px]:col-span-3 sm:text-2xl">
-                  {item.title}
-                </h3>
-                <p className="min-[1201px]:col-span-8 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                  {item.description}
-                </p>
-              </div>
-            ))}
+          <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 wide:grid-cols-3">
+            {howFynchoHelps.map((item, i) => {
+              const Icon = helpIconFor(item.title);
+
+              return (
+                <article key={item.title} className={`${cardClass} bg-background`}>
+                  <div className={cardHeaderClass}>
+                    <span className={cardBadgeClass}>
+                      <Icon size={18} strokeWidth={1.75} aria-hidden="true" />
+                    </span>
+                    <span className={cardNumeralClass}>
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                  </div>
+
+                  <h3 className={cardTitleClass}>{item.title}</h3>
+                  <p className={cardCopyClass}>{item.description}</p>
+
+                  <span aria-hidden="true" className={cardUnderlineClass} />
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>
 
       {/* USE CASES */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="grid gap-6 min-[640px]:gap-8 min-[1201px]:grid-cols-12 min-[1201px]:gap-12 min-[1201px]:gap-16">
-          <div className="scroll-reveal min-[1201px]:col-span-5">
-            <SectionHeading
-              natural
-              eyebrow="Use cases"
-              title="Typical services and scenarios Fyncho handles."
-            />
-          </div>
-          <ul className="scroll-reveal min-[1201px]:col-span-7 space-y-3">
-            {useCases.map((uc) => (
-              <li
-                key={uc}
-                className="flex items-start gap-3 border-b border-line pb-3 text-sm leading-relaxed last:border-b-0 sm:text-base"
-              >
-                <span className="mt-0.5 text-brass">✓</span>
-                <span>{uc}</span>
-              </li>
-            ))}
-          </ul>
+        <div className="scroll-reveal">
+          <SectionIntro
+            eyebrow="Use cases"
+            title="Typical services and scenarios Fyncho handles."
+          />
         </div>
+        <ul className="mt-10 grid gap-x-10 gap-y-3 sm:mt-12 sm:grid-cols-2">
+          {useCases.map((uc) => (
+            <li key={uc} className={checklistItemClass}>
+              <span className={checkBadgeClass}>
+                <Check size={12} strokeWidth={3} aria-hidden="true" />
+              </span>
+              <span>{uc}</span>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {/* BENEFITS */}
       <section className="border-y border-line bg-surface py-12 sm:py-16 lg:py-20 xl:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="scroll-reveal">
-            <SectionHeading natural eyebrow="Benefits" title="What changes when you run on Fyncho." />
+            <SectionIntro
+              eyebrow="Benefits"
+              title="What changes when you run on Fyncho."
+            />
           </div>
-          <div className="mt-10 grid gap-5 sm:mt-12 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
-            {benefits.map((b, i) => (
-              <article key={b} className="scroll-reveal border-t border-brass pt-6">
-                <span className="font-mono text-xs text-brass">0{i + 1}</span>
-                <p className="mt-4 font-display text-xl leading-snug sm:text-2xl">{b}</p>
-              </article>
+          <ul className="mt-10 grid gap-x-10 gap-y-3 sm:mt-12 sm:grid-cols-2">
+            {benefits.map((b) => (
+              <li key={b} className={checklistItemClass}>
+                <span className={checkBadgeClass}>
+                  <Check size={12} strokeWidth={3} aria-hidden="true" />
+                </span>
+                <span>{b}</span>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
-      {/* DASHBOARD PREVIEW */}
+      {/* BUSINESS DASHBOARD */}
       <section className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20 xl:py-24">
-        <div className="grid gap-6 min-[640px]:gap-8 min-[1201px]:grid-cols-12 min-[1201px]:gap-12 min-[1201px]:gap-16">
-          <div className="scroll-reveal min-[1201px]:col-span-5">
-            <span className="rule-brass mb-5" />
-            <p className="eyebrow">Business dashboard</p>
-            <h2 className="mt-4 text-4xl leading-tight text-wrap min-[1201px]:text-balance sm:text-5xl">
-              One view of your whole operation.
-            </h2>
-            <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
-              Appointments, revenue, customers, staff, services and reports — accessible from the
-              moment your business goes live on Fyncho.
-            </p>
+        <div className="scroll-reveal rounded-xl border border-line bg-surface p-6 shadow-card sm:p-10">
+          <div className="flex flex-col gap-6 min-[1201px]:flex-row min-[1201px]:items-end min-[1201px]:justify-between">
+            <SectionIntro
+              eyebrow="Business dashboard"
+              title="One view of your whole operation."
+              description="Appointments, revenue, customers, staff, services and reports — accessible from the moment your business goes live on Fyncho."
+            />
             <Link
               href="/features"
-              className="group mt-8 inline-flex items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
+              className="group inline-flex shrink-0 items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
             >
               Explore all features
               <span className="transition-transform duration-300 group-hover:translate-x-1">
@@ -198,17 +293,6 @@ export function SolutionPageTemplate({
               </span>
             </Link>
           </div>
-          <figure className="scroll-reveal overflow-hidden rounded-xl border border-line bg-background shadow-lift">
-            <Image
-              src="/assets/admin-website/dashboard-preview.jpg"
-              alt="Fyncho business dashboard"
-              width={1408}
-              height={912}
-              sizes="(min-width: 1025px) 58vw, 92vw"
-              className="aspect-[16/10] w-full object-cover"
-              unoptimized
-            />
-          </figure>
         </div>
       </section>
 

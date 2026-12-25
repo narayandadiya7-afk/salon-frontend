@@ -92,6 +92,11 @@ export default function LashBrowPage() {
         "Manage lash and brow services, team schedules, customers, and bookings from one place",
         "Clear service durations help customers choose the right appointment",
         "Deposits and reminders help keep your schedule organized",
+        "Customers can explore treatments and book online at their convenience",
+        "A gallery of your work helps new clients book with confidence",
+        "Team availability stays coordinated across fills and new sets",
+        "Customer profiles and appointment history make repeat visits easier to manage",
+        "Online payments and dashboard reporting keep revenue easy to follow",
       ]}
       relatedSolutions={[
         { label: "Beauty Salons", to: "/solutions/beauty-salon" },

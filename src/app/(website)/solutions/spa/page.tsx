@@ -90,6 +90,11 @@ export default function SpaPage() {
         "Customers can explore services and book directly with your spa",
         "Manage services, team schedules, customers, bookings, memberships, and payments from one place",
         "Customer profiles and appointment history help your team provide a consistent experience",
+        "A clear treatment menu with durations and pricing makes booking effortless",
+        "Memberships and loyalty programs encourage guests to return regularly",
+        "Team availability stays coordinated across treatments and shared experiences",
+        "Deposits and online payments make earlier checkouts simple",
+        "Revenue by treatment and team member is visible in the business dashboard",
       ]}
       relatedSolutions={[
         { label: "Massage Therapy", to: "/solutions/massage-therapy" },

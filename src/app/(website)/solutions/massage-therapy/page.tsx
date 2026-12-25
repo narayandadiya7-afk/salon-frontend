@@ -92,6 +92,11 @@ export default function MassageTherapyPage() {
         "Customers can book without interrupting your treatment schedule",
         "Manage services, practitioners, customers, appointments, and payments from one place",
         "Deposits and reminders help keep your appointment schedule organized",
+        "Clear durations and pricing help clients choose the right treatment",
+        "Practitioner availability stays coordinated across solo and team schedules",
+        "Customer profiles and session history support a consistent experience for returning clients",
+        "Online payments and deposits reduce admin between sessions",
+        "Track revenue by treatment, practitioner, and time period in one dashboard",
       ]}
       relatedSolutions={[
         { label: "Spa", to: "/solutions/spa" },

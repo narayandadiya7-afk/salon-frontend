@@ -111,40 +111,45 @@ export function SiteHeader() {
                   </Link>
 
                   {solutionsOpen && (
-                    <div className="absolute left-1/2 top-full z-50 mt-3 w-[580px] -translate-x-1/2 rounded-2xl border border-line bg-background p-6 shadow-lift">
-                      <div className="grid grid-cols-3 gap-6">
-                        {solutionsGroups.map((group) => (
-                          <div key={group.title}>
-                            <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.18em] text-brass">
-                              {group.title}
-                            </p>
-                            <ul className="space-y-1.5">
-                              {group.links.map((link) => (
-                                <li key={link.to}>
-                                  <Link
-                                    href={link.to}
-                                    className="block text-xs text-muted-foreground transition-colors hover:text-foreground"
-                                    onClick={() => setSolutionsOpen(false)}
-                                  >
-                                    {link.label}
-                                  </Link>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                        ))}
-                      </div>
-                      <div className="mt-5 border-t border-line pt-4">
-                        <Link
-                          href="/solutions"
-                          className="group inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-brass-soft transition-colors hover:text-brass"
-                          onClick={() => setSolutionsOpen(false)}
-                        >
-                          View all solutions
-                          <span className="transition-transform duration-300 group-hover:translate-x-1">
-                            &rarr;
-                          </span>
-                        </Link>
+                    <div
+                      className="absolute left-1/2 top-full z-50 w-[580px] -translate-x-1/2 pt-3"
+                      onMouseEnter={() => setSolutionsOpen(true)}
+                    >
+                      <div className="rounded-2xl border border-line bg-background p-6 shadow-lift">
+                        <div className="grid grid-cols-3 gap-6">
+                          {solutionsGroups.map((group) => (
+                            <div key={group.title}>
+                              <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.18em] text-brass">
+                                {group.title}
+                              </p>
+                              <ul className="space-y-1.5">
+                                {group.links.map((link) => (
+                                  <li key={link.to}>
+                                    <Link
+                                      href={link.to}
+                                      className="block text-xs text-muted-foreground transition-colors hover:text-foreground"
+                                      onClick={() => setSolutionsOpen(false)}
+                                    >
+                                      {link.label}
+                                    </Link>
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
+                          ))}
+                        </div>
+                        <div className="mt-5 border-t border-line pt-4">
+                          <Link
+                            href="/solutions"
+                            className="group inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-brass-soft transition-colors hover:text-brass"
+                            onClick={() => setSolutionsOpen(false)}
+                          >
+                            View all solutions
+                            <span className="transition-transform duration-300 group-hover:translate-x-1">
+                              &rarr;
+                            </span>
+                          </Link>
+                        </div>
                       </div>
                     </div>
                   )}

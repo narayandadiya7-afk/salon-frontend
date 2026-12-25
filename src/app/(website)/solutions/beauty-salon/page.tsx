@@ -92,6 +92,11 @@ export default function BeautySalonPage() {
         "Manage your services, team, customers, bookings, and payments from one platform",
         "Customers can discover your services and book directly with your business",
         "Memberships and loyalty programs help encourage customers to return",
+        "Clear durations and pricing help customers choose the right service",
+        "Team availability stays aligned with every appointment on the schedule",
+        "Customer profiles and appointment history support a consistent experience",
+        "Deposits and online payments make checkout quicker and more reliable",
+        "Track revenue by service and team member from the business dashboard",
       ]}
       relatedSolutions={[
         { label: "Hair Salons", to: "/solutions/hair-salon" },

@@ -92,6 +92,11 @@ export default function FreelancersPage() {
         "Manage your services, customers, bookings, payments, and daily operations from one place",
         "Customers can book directly with your business without relying on messages or calls",
         "Deposits and reminders help keep your schedule organized",
+        "Your own business address, gallery, and service details present a professional presence",
+        "Automatic confirmations and reminders keep customers informed without manual follow-up",
+        "Customer profiles and appointment history make every return visit easier",
+        "Online payments at checkout remove the need to chase transfers or cash",
+        "Track revenue by service and time period from one simple dashboard",
       ]}
       relatedSolutions={[
         { label: "Makeup Artists", to: "/solutions/makeup-artist" },

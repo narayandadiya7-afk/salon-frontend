@@ -90,6 +90,11 @@ export default function SkincareePage() {
         "Customer profiles and appointment history stay organized in one place",
         "Manage services, durations, team availability, customers, and bookings together",
         "A professional business presence helps customers understand your services and book with confidence",
+        "Clear descriptions, durations, and pricing make every facial easy to choose",
+        "Memberships encourage regular visits and lasting customer relationships",
+        "Practitioner availability stays aligned with every appointment",
+        "Deposits and online payments simplify checkout",
+        "Track revenue by service, practitioner, and time period from the business dashboard",
       ]}
       relatedSolutions={[
         { label: "Spa", to: "/solutions/spa" },
