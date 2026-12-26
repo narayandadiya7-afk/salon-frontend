@@ -21,61 +21,71 @@ export default function NailSalonPage() {
       heroTitle={
         <>Nail salon management as polished as the results you deliver.</>
       }
-      heroIntro="Fyncho gives nail salons professional business software, online booking, and the tools to manage services, team schedules, customers, and appointments — all in one place."
+      heroIntro="Fyncho gives nail salons professional business software, online booking, and the tools to manage services, team schedules, customers, and appointments — all in one place, with clear service durations, preferred-technician bookings, and a gallery of your nail work."
       heroImage="/assets/admin-website/nail-salon-banner.png"
       heroImageAlt="Nail professional working at a modern nail studio"
       challenges={[
         {
-          title: "Busy appointment schedules",
+          title: "High-volume daily scheduling",
           description:
-            "Nail salons often manage many appointments throughout the day. Keeping services, durations, team availability, and bookings organized can become difficult to manage manually.",
+            "Manicures, pedicures, and extensions often run back-to-back across several technicians, leaving little room for timing errors. One late start can push every following appointment off schedule.",
         },
         {
-          title: "Managing different services",
+          title: "Pricing a detailed service menu",
           description:
-            "Manicures, pedicures, gel services, extensions, and nail art can all have different durations and pricing. Keeping the service menu organized helps create a smoother booking experience.",
+            "Gel, acrylic, Russian manicure, and custom nail art each require different durations and prices that must stay consistent at booking. Inconsistent details lead to quoted prices that do not match the work.",
         },
         {
-          title: "Presenting your work",
+          title: "Booking a preferred technician",
           description:
-            "Nail services are highly visual. New customers often want to see your work before booking, making a professional business gallery an important part of your online presence.",
+            "Regular clients frequently ask for the same nail artist, so availability and service skills need to be visible at the time of booking. Showing each technician's real schedule prevents disappointments at check-in.",
         },
         {
-          title: "Repeat customer bookings",
+          title: "Showcasing visual work",
           description:
-            "Regular customers often return for their favourite services and team members. Keeping customer profiles and appointment history organized makes repeat bookings easier to manage.",
+            "Nail design is a visual service, and customers often want to see examples of styles and finishes before choosing an appointment. A gallery of finished sets makes those choices much easier.",
+        },
+        {
+          title: "Managing repeat visits",
+          description:
+            "Maintenance appointments and favourite services are easy to lose track of when bookings are spread across calls and messages. A single customer record keeps repeat visits running smoothly.",
+        },
+        {
+          title: "Reducing no-shows on long appointments",
+          description:
+            "Full set and luxury pedicure bookings take a significant slice of the day, and a missed appointment is hard to fill once that time has passed without disrupting other clients.",
         },
       ]}
       howFynchoHelps={[
         {
           title: "Online booking",
           description:
-            "Customers can explore your services and book directly with your nail salon, making it easy to schedule appointments whenever they need to.",
+            "Customers choose a service, technician, and time that fits their day without calling the salon or waiting for a reply. Available slots reflect the real capacity of your team.",
         },
         {
           title: "Service management",
           description:
-            "Define your nail services with clear descriptions, durations, and pricing so customers know what they are booking.",
+            "Define descriptions, durations, and pricing for every manicure, pedicure, extension, and nail art service on one menu. Clients know what to expect before arriving at the salon.",
         },
         {
           title: "Team management",
           description:
-            "Manage your team members, availability, schedules, and services in one place to keep appointments organized.",
+            "Keep each technician's availability, schedules, and services aligned so back-to-back appointments do not overlap. The calendar stays accurate as the team and service list grow.",
         },
         {
           title: "Gallery",
           description:
-            "Showcase your nail work through your business gallery so potential customers can explore your services and see your work before booking.",
+            "Showcase your finished sets and designs so new customers can explore your style before they book. Real examples of nail art, extensions, and finishes help clients choose confidently.",
         },
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
+            "Store profiles and appointment history together, making it easier to handle repeat visits and preferred services. Your team can see previous sets and favourite technicians at a glance.",
         },
         {
-          title: "Payments",
+          title: "Payments & reporting",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Collect deposits and online payments at checkout and track revenue by service and technician from the business dashboard. That makes busy periods and popular services easy to spot.",
         },
       ]}
       useCases={[

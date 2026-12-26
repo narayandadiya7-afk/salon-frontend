@@ -19,61 +19,71 @@ export default function SkincareePage() {
     <SolutionPageTemplate
       eyebrow="Skin Care & Facials"
       heroTitle={<>Skin care management as considered as the treatments you offer.</>}
-      heroIntro="Fyncho gives skin care businesses professional business software, online booking, and the tools to manage services, team schedules, customers, and appointments — all in one place."
+      heroIntro="Fyncho gives skin care businesses professional business software, online booking, and the tools to manage services, team schedules, customers, and appointments — all in one place, with clear facial durations, practitioner availability, and memberships that bring clients back."
       heroImage="/assets/admin-website/skincare-banner.png"
       heroImageAlt="Skin care treatment room with professional equipment and soft lighting"
       challenges={[
         {
-          title: "Different service durations",
+          title: "Varying treatment lengths",
           description:
-            "Skin care and facial services can vary significantly in duration. Keeping services, durations, team availability, and appointments organized helps create a smoother booking experience.",
+            "A classic cleansing facial and a resurfacing peel with LED therapy take very different amounts of time, which complicates back-to-back bookings.",
         },
         {
-          title: "Customer and appointment history",
+          title: "Explaining treatment options",
           description:
-            "Building strong customer relationships requires easy access to customer information and past appointments. Keeping this information organized helps businesses provide a more consistent experience.",
+            "Clients need to understand what each facial includes, how long it takes, and what it costs before committing to an appointment. Clear details help them choose a treatment that suits their skin goals.",
         },
         {
-          title: "Repeat treatment bookings",
+          title: "Maintaining treatment history",
           description:
-            "Many skin care customers return regularly for different services. Making it easy to book again helps create a smoother experience and encourages repeat visits.",
+            "Skin concerns, previous peels, and recommended follow-ups are easy to misplace when notes are kept in separate places. That makes it harder to give consistent advice on later visits.",
         },
         {
-          title: "Presenting services clearly",
+          title: "Encouraging a regular routine",
           description:
-            "Customers want to understand what a skin care service includes before booking. Clear service descriptions, durations, and pricing make the booking experience easier.",
+            "Results depend on consistent visits, so turning one-off appointments into an ongoing plan takes more than manual follow-up. Memberships and timely reminders give clients a reason to return at the right interval.",
+        },
+        {
+          title: "Coordinating practitioners",
+          description:
+            "When several estheticians share a calendar, matching the right practitioner, room, and treatment length requires one accurate view. Without it, appointments can clash or run beyond the treatment room's availability.",
+        },
+        {
+          title: "Protecting longer treatment slots",
+          description:
+            "Advanced facials and resurfacing treatments require uninterrupted time, and late cancellations leave gaps that are difficult to fill with a shorter service.",
         },
       ]}
       howFynchoHelps={[
         {
           title: "Online booking",
           description:
-            "Customers can explore your services and book directly with your business, with clear descriptions, durations, and pricing for each service.",
+            "Customers review your facial menu and reserve a suitable time directly, with each service showing its description, duration, and price. They can book at their convenience without calling the clinic.",
         },
         {
           title: "Service management",
           description:
-            "Define your skin care and facial services with clear descriptions, durations, and pricing so customers know what they are booking.",
+            "Define facials, peels, LED sessions, and specialist treatments with clear details so clients choose with confidence. Accurate durations keep the treatment day running to time.",
         },
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
+            "Keep profiles and appointment history together so your team can follow each client's treatment journey across visits. Past services and recommendations stay available whenever they return.",
         },
         {
-          title: "Team management",
+          title: "Practitioner availability",
           description:
-            "Manage your practitioners, availability, schedules, and services in one place to keep appointments organized.",
-        },
-        {
-          title: "Payments",
-          description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Manage each esthetician's hours, services, and schedule in one place to keep the treatment calendar accurate. Bookings only appear when the right practitioner and room are free.",
         },
         {
           title: "Memberships",
           description:
-            "Offer memberships that encourage customers to return regularly and build lasting relationships with your business.",
+            "Offer membership plans that make regular facials easier to book and give clients a reason to stay consistent. Ongoing care becomes simpler to plan for both the client and your team.",
+        },
+        {
+          title: "Payments & reporting",
+          description:
+            "Accept deposits and online payments at checkout and follow revenue by facial, practitioner, and time period in the dashboard. That helps you see which treatments clients value most.",
         },
       ]}
       useCases={[

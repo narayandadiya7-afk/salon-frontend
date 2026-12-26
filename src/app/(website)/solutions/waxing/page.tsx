@@ -21,61 +21,71 @@ export default function WaxingPage() {
       heroTitle={
         <>Waxing and hair removal management built for high-frequency, returning customers.</>
       }
-      heroIntro="Fyncho gives waxing and hair removal businesses professional business software, online booking, and the tools to manage services, team schedules, customers, appointments, and payments — all in one place."
+      heroIntro="Fyncho gives waxing and hair removal businesses professional business software, online booking, and the tools to manage services, team schedules, customers, appointments, and payments — all in one place, with clear treatment durations, preferred-technician bookings, and reminders for regular visits."
       heroImage="/assets/admin-website/waxing-banner.png"
       heroImageAlt="Waxing treatment room set up for a professional appointment"
       challenges={[
         {
-          title: "Frequent repeat visits",
+          title: "Short, tightly packed appointments",
           description:
-            "Waxing customers often return regularly for maintenance. Making it easy to book again and keeping appointment reminders organized can help create a smoother experience.",
+            "Waxing appointments often run back-to-back in small time slots, so a single overrun or late arrival can disrupt the whole afternoon. Accurate durations keep the schedule realistic from the first booking.",
         },
         {
-          title: "Managing different services",
+          title: "A long list of treatment areas",
           description:
-            "Waxing businesses can offer many services with different durations and pricing. Keeping the service menu organized helps customers understand what they are booking.",
+            "Legs, brows, underarms, and full-body services each carry their own duration and price, which is easy to misquote manually. Clear menu details prevent confusion over what each area includes.",
         },
         {
-          title: "Managing team availability",
+          title: "Booking a preferred specialist",
           description:
-            "Customers may prefer to book with a particular team member. Keeping team availability, services, and appointments organized can become difficult to manage manually.",
+            "Clients often return to the same technician, so availability and service lists must be accurate when they book online. Showing real availability avoids double bookings with preferred staff.",
+        },
+        {
+          title: "Regular maintenance cycles",
+          description:
+            "Repeat visits follow a steady rhythm, and without reminders clients can miss the window and book late or elsewhere. Automated prompts help keep regular maintenance on schedule.",
         },
         {
           title: "No-shows and cancellations",
           description:
-            "Short, frequently scheduled appointments can be affected by missed bookings. Deposits and reminders help businesses keep their schedules organized.",
+            "A missed short appointment is difficult to replace at short notice, leaving gaps that affect the day's earnings. Deposits and reminders give clients a clear reason to honour their slot.",
+        },
+        {
+          title: "Presenting clear treatment information",
+          description:
+            "Clients often have questions about preparation, duration, and suitable areas before booking, and repeating those answers by message slows down the day.",
         },
       ]}
       howFynchoHelps={[
         {
           title: "Online booking",
           description:
-            "Customers can explore your services and book directly with your business, with clear service descriptions, durations, and pricing.",
+            "Clients choose a treatment area, technician, and time online, with only genuinely available slots shown on your calendar. They can book outside business hours without calling the salon.",
         },
         {
           title: "Service management",
           description:
-            "Define your waxing services with clear descriptions, durations, and pricing so customers know what they are booking.",
+            "Set clear descriptions, durations, and pricing for each waxing service so customers know what to expect before arriving. Accurate timing keeps short, back-to-back appointments on track.",
         },
         {
           title: "Team management",
           description:
-            "Manage your team members, availability, schedules, and services in one place to keep appointments organized.",
+            "Manage each technician's availability and booked appointments in one place to keep busy days running on time. Everyone can see which specialist is free for each treatment area.",
         },
         {
           title: "Deposits & reminders",
           description:
-            "Require deposits as part of the booking process and send automatic reminders to help reduce unnecessary cancellations and missed appointments.",
+            "Collect deposits at checkout and send automatic reminders to reduce missed appointments and protect tight schedules. Fewer empty slots means a more predictable day for your team.",
         },
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
+            "Keep customer profiles and appointment history together so repeat visits and preferred services are easy to handle. Previous treatments and technician choices stay ready at each booking.",
         },
         {
-          title: "Payments",
+          title: "Payments & reporting",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Accept deposits and online payments at checkout and see revenue by service and technician in the dashboard. That makes it easy to spot your busiest services and team members.",
         },
       ]}
       useCases={[

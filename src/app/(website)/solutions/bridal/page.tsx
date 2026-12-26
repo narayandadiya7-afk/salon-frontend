@@ -21,61 +21,71 @@ export default function BridalPage() {
       heroTitle={
         <>Bridal beauty management built for the detail that weddings demand.</>
       }
-      heroIntro="Fyncho gives bridal beauty professionals professional business software, online booking, and the tools to manage services, customers, appointments, and payments in one place."
+      heroIntro="Fyncho gives bridal beauty professionals professional business software, online booking, and the tools to manage services, customers, appointments, and payments in one place, with clear bridal packages, deposit collection, and a gallery that shows your work before booking."
       heroImage="/assets/admin-website/bridal-banner.png"
       heroImageAlt="Bridal beauty preparation with professional hair and makeup setup"
       challenges={[
         {
-          title: "Managing important appointments",
+          title: "High-stakes appointment planning",
           description:
-            "Bridal services often involve appointments that need careful planning. Keeping services, durations, team availability, and bookings organized helps create a smoother experience.",
+            "Bridal appointments are booked far ahead and cannot easily be moved. Service details, timings, and team availability all need to stay accurate months later.",
         },
         {
-          title: "Deposits for important bookings",
+          title: "Confirming valuable bookings",
           description:
-            "High-value appointments can benefit from payment requirements at booking. Managing deposits manually can create unnecessary administrative work.",
+            "A cancelled wedding date leaves a significant gap in the calendar. Collecting deposits upfront is essential, but chasing them manually adds admin.",
         },
         {
-          title: "Customer information",
+          title: "Trials and wedding-day timelines",
           description:
-            "Bridal customers need a smooth and consistent experience throughout their appointments. Keeping customer profiles and appointment history organized helps your team stay informed.",
+            "Trials, pre-wedding appointments, and the day-of schedule often involve several separate bookings that need to stay linked to the same customer.",
         },
         {
-          title: "Professional presentation",
+          title: "Presenting your portfolio",
           description:
-            "Brides often explore a business before deciding to book. A professional online presence with clear services, team information, and a gallery helps customers understand what you offer.",
+            "Brides research styles carefully before enquiring, so a clear gallery and service information are needed to build confidence early. Without examples of finished work, it is harder to turn interest into a booking.",
+        },
+        {
+          title: "Keeping client details straight",
+          description:
+            "Preferences, party sizes, and trial notes matter on the day itself, yet they are easy to lose across messages and notebooks. Keeping those details connected to each bride avoids last-minute confusion.",
+        },
+        {
+          title: "Coordinating the wedding party",
+          description:
+            "Bridal bookings often extend beyond one person to include trials, bridesmaids, and multiple team members, all of which need to fit around a fixed event date.",
         },
       ]}
       howFynchoHelps={[
         {
           title: "Online booking",
           description:
-            "Customers can explore your services and book appointments directly with your business, making it easy to schedule bridal beauty services.",
+            "Let brides reserve trials and wedding-day services online, with available times drawn from your own calendar. Each booking confirms the service, duration, and date without a string of messages.",
         },
         {
-          title: "Service management",
+          title: "Bridal service management",
           description:
-            "Define your bridal beauty services with clear descriptions, durations, and pricing so customers know what they are booking.",
+            "Define packages and add-on services with clear descriptions, durations, and pricing so expectations are set from the first booking. Brides can see exactly what each package covers before they commit.",
         },
         {
           title: "Deposits",
           description:
-            "Require deposits as part of your booking process to help confirm important appointments and reduce unnecessary cancellations.",
+            "Require a deposit at booking to confirm important dates and reduce the impact of last-minute cancellations. Payments are collected upfront instead of chased by hand closer to the event.",
         },
         {
-          title: "Customer management",
+          title: "Customer records",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
+            "Keep each bride's profile, trial history, and upcoming appointments in one place so your team stays prepared for every stage. Notes from earlier appointments remain available right through to the wedding day.",
         },
         {
           title: "Gallery",
           description:
-            "Showcase your bridal work through your business gallery so potential customers can explore your services and see your work before booking.",
+            "Showcase bridal hair and makeup work in a professional gallery that customers can explore before they commit. Real examples of your style help brides decide whether you are the right fit.",
         },
         {
-          title: "Payments",
+          title: "Payments & reporting",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Accept deposits and online payments at checkout and review revenue by service and team member from the business dashboard. You can see which bridal packages bring in the most revenue each season.",
         },
       ]}
       useCases={[

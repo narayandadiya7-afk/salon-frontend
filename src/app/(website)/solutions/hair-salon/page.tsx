@@ -21,7 +21,7 @@ export default function HairSalonPage() {
       heroTitle={
         <>Hair salon management built around the chair, not the spreadsheet.</>
       }
-      heroIntro="Fyncho gives hair salons professional business software, online booking, and the tools to manage services, stylists, customers, and daily operations — all in one place."
+      heroIntro="Fyncho gives hair salons professional business software, online booking, and the tools to manage services, stylists, customers, and daily operations — all in one place, with clear service durations, individual stylist availability, and payments connected to every booking."
       heroImage="/assets/admin-website/hair-salon-banner.png"
       heroImageAlt="Hair stylist working with a customer in a modern salon"
       challenges={[
@@ -49,6 +49,11 @@ export default function HairSalonPage() {
           title: "Managing a growing team",
           description:
             "As the team grows, keeping track of staff information, availability, services, and appointments becomes more difficult without a central system.",
+        },
+        {
+          title: "Managing repeat colour and treatment bookings",
+          description:
+            "Colour and treatment clients return on a cycle, and keeping those follow-up appointments, preferences, and stylist choices organised manually is easy to lose track of.",
         },
       ]}
       howFynchoHelps={[
@@ -65,7 +70,7 @@ export default function HairSalonPage() {
         {
           title: "Team management",
           description:
-            "Manage your stylists, their availability, schedules, and services in one place to keep appointments organized.",
+            "Manage your stylists, their availability, schedules, and services in one place to keep appointments organized and avoid overlapping bookings.",
         },
         {
           title: "Customer management",
@@ -75,12 +80,12 @@ export default function HairSalonPage() {
         {
           title: "Deposits & reminders",
           description:
-            "Collect deposits at checkout to help reduce no-shows. Automated reminders keep customers informed and your schedule running smoothly.",
+            "Collect deposits at checkout to help reduce no-shows. Automated reminders keep customers informed and your schedule running smoothly. Fewer empty slots means a steadier day for every stylist.",
         },
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard. Clear figures make it easier to plan staffing and pricing.",
         },
       ]}
       useCases={[

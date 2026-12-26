@@ -21,61 +21,71 @@ export default function MassageTherapyPage() {
       heroTitle={
         <>Massage therapy management that keeps you focused on the treatment, not the admin.</>
       }
-      heroIntro="Fyncho gives massage therapists professional business software, online booking, and the tools to manage services, appointments, customers, payments, and team schedules — whether you practice solo or with a team."
+      heroIntro="Fyncho gives massage therapists professional business software, online booking, and the tools to manage services, appointments, customers, payments, and team schedules — whether you practice solo or with a team, with clear session lengths, practitioner availability, and reminders between bookings."
       heroImage="/assets/admin-website/massage-therapy-banner.png"
       heroImageAlt="Massage therapy treatment room with soft lighting and professional equipment"
       challenges={[
         {
-          title: "Booking coordination between sessions",
+          title: "Booking around hands-on sessions",
           description:
-            "Managing enquiries, confirmations, and appointment changes between treatments can be disruptive. Online booking gives customers a simpler way to schedule their appointments.",
+            "Answering calls and messages during a treatment interrupts the session, while returning to a full inbox afterwards eats into your break. Online booking keeps enquiries out of your treatment room.",
         },
         {
-          title: "Managing therapist availability",
+          title: "Managing session lengths",
           description:
-            "Coordinating team schedules, service durations, and customer bookings manually can create unnecessary administrative work and make busy schedules harder to manage.",
+            "A 30-minute remedial session and a 90-minute hot stone treatment affect the schedule differently, especially when several practitioners share rooms.",
         },
         {
-          title: "Managing different massage services",
+          title: "Coordinating practitioner availability",
           description:
-            "Massage businesses often offer services with different durations and pricing. Keeping the service menu and appointment information organized can become difficult to manage manually.",
+            "Solo and multi-practitioner practices both need accurate working hours and service lists so clients do not book the wrong therapist. Clear availability prevents clashes across shared treatment spaces.",
         },
         {
-          title: "Professional business presence",
+          title: "Reducing missed appointments",
           description:
-            "Independent therapists and growing practices need a professional way to present their services, information, and booking options to potential customers.",
+            "An unfilled treatment slot cannot be recovered later in the day, so confirmations and deposits matter more than in other businesses. Automatic reminders give clients time to confirm or reschedule.",
+        },
+        {
+          title: "Tracking client care history",
+          description:
+            "Returning clients expect continuity around pressure, focus areas, and previous treatments, which is hard to maintain from memory alone. Organised visit notes help every practitioner pick up where the last session ended.",
+        },
+        {
+          title: "Presenting a trustworthy practice",
+          description:
+            "New clients look for clear treatment descriptions, practitioner information, and an easy way to book before trusting you with their care, especially when choosing a therapist for the first time.",
         },
       ]}
       howFynchoHelps={[
         {
           title: "Online booking",
           description:
-            "Customers can explore your services and book directly with your business, making it easier to schedule appointments without interrupting your sessions.",
+            "Clients select a treatment and available time without disturbing your session, and each booking appears on the calendar immediately. They can book between appointments or outside your working hours.",
         },
         {
           title: "Service management",
           description:
-            "Define your massage services — such as Swedish, deep tissue, sports, hot stone, and aromatherapy — with clear durations and pricing.",
+            "Set durations and pricing for Swedish, deep tissue, sports, hot stone, and aromatherapy treatments so sessions fit the day cleanly. Clients understand how much time each treatment needs before they reserve.",
+        },
+        {
+          title: "Practitioner availability",
+          description:
+            "Manage each therapist's hours, schedules, and services in one place to keep shared calendars accurate. Everyone can see which practitioner is available for each session.",
         },
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving you the information you need for a consistent customer experience.",
-        },
-        {
-          title: "Team management",
-          description:
-            "Manage your practitioners, their availability, schedules, and services in one place to keep appointments organized.",
+            "Keep client profiles and appointment history together so returning visitors receive consistent care across sessions. Previous treatments and preferences stay close at hand for the next visit.",
         },
         {
           title: "Deposits & reminders",
           description:
-            "Require deposits as part of the booking process and send automatic reminders to help reduce unnecessary cancellations and missed appointments.",
+            "Collect deposits at checkout and send automatic reminders to reduce cancellations and protect treatment time. Clients arrive prepared and your schedule stays predictable.",
         },
         {
-          title: "Payments",
+          title: "Payments & reporting",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Accept online payments at checkout and review revenue by treatment, practitioner, and time period from the dashboard. Clear reporting shows which treatments and practitioners are busiest.",
         },
       ]}
       useCases={[

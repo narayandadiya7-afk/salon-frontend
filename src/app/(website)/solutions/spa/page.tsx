@@ -19,61 +19,71 @@ export default function SpaPage() {
     <SolutionPageTemplate
       eyebrow="Spa"
       heroTitle={<>Spa management as serene as the experience you deliver.</>}
-      heroIntro="Fyncho gives spas professional business software, online booking, and the tools to manage services, team schedules, customers, appointments, and payments — all in one place."
+      heroIntro="Fyncho gives spas professional business software, online booking, and the tools to manage services, team schedules, customers, appointments, and payments — all in one place, with a clear treatment menu, coordinated therapist availability, and memberships for returning guests."
       heroImage="/assets/admin-website/spa-banner.png"
       heroImageAlt="Serene spa treatment room with soft lighting and premium linens"
       challenges={[
         {
-          title: "Service and staff scheduling",
+          title: "Coordinating treatments and therapists",
           description:
-            "Different treatments require specific team members and durations. Keeping services, staff schedules, and appointment times organized helps create a smoother booking experience.",
+            "Massages, wraps, and ritual experiences often require specific therapists and rooms, making manual scheduling prone to clashes. One overlapping booking can affect several parts of the guest's visit.",
         },
         {
-          title: "Managing a wide treatment menu",
+          title: "Managing a broad treatment menu",
           description:
-            "Spas often offer a broad range of treatments with different durations and pricing. Keeping service and booking information organized can become difficult to manage manually.",
+            "With body, facial, and couples treatments at different durations and price points, keeping booking information accurate takes constant upkeep.",
         },
         {
-          title: "Customer experience consistency",
+          title: "Scheduling shared experiences",
           description:
-            "Returning customers expect a smooth experience each time they book. Keeping customer profiles and appointment history organized helps your team provide a more consistent experience.",
+            "Couples treatments and multi-step rituals need more than one availability check, which adds complexity to phone bookings. Reception must confirm every practitioner and room before offering a time.",
         },
         {
-          title: "Memberships and customer loyalty",
+          title: "Delivering a consistent guest experience",
           description:
-            "Memberships and loyalty programs can encourage customers to return regularly. Managing these alongside bookings and customer information should not add unnecessary administrative work.",
+            "Returning guests expect their preferences and past visits to be remembered across reception and treatment teams. Scattered notes make a personal, consistent welcome harder to deliver.",
+        },
+        {
+          title: "Building repeat visits",
+          description:
+            "Spa visits are often tied to memberships and loyalty, and tracking those alongside daily bookings can create extra administrative work. Benefits are easy to overlook when they live outside the booking system.",
+        },
+        {
+          title: "Handling peak-time demand",
+          description:
+            "Weekends and holiday periods bring a rush of bookings across massages, facials, and rituals, and managing that demand by phone alone soon becomes unworkable.",
         },
       ]}
       howFynchoHelps={[
         {
           title: "Online booking",
           description:
-            "Customers can explore your services and book directly with your business whenever they need to, making it easier to schedule appointments without calls or messages.",
-        },
-        {
-          title: "Team management",
-          description:
-            "Manage your team members, availability, schedules, and services in one place to keep appointments organized.",
+            "Guests browse the treatment menu and book directly at any hour, without waiting for reception to answer the phone. Every reservation lands on the same schedule your team works from.",
         },
         {
           title: "Service management",
           description:
-            "Build your treatment menu with clear descriptions, durations, and pricing so customers know what they are booking.",
+            "Build a structured treatment menu with descriptions, durations, and pricing so every experience is presented clearly. Guests know what each treatment includes before they arrive.",
+        },
+        {
+          title: "Team management",
+          description:
+            "Manage therapist availability, services, and schedules together so treatments and shared appointments stay conflict-free. Rooms and practitioners remain aligned across the whole day.",
         },
         {
           title: "Memberships & loyalty",
           description:
-            "Offer memberships and loyalty programs that encourage customers to return regularly and build lasting relationships with your spa.",
+            "Offer memberships and loyalty programs that encourage regular visits and keep guest benefits tied to their profile. Your team can see each guest's benefits when they book or check in.",
         },
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
+            "Keep guest profiles and visit history in one place so your team can deliver a consistent experience on every visit. Preferences, previous treatments, and notes follow the guest from visit to visit.",
         },
         {
-          title: "Payments",
+          title: "Payments & reporting",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Take deposits and online payments at checkout and review revenue by treatment and therapist from the business dashboard. Clear reporting helps you plan staffing around your busiest treatment times.",
         },
       ]}
       useCases={[
