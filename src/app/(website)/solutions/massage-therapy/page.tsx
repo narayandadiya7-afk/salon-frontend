@@ -21,7 +21,7 @@ export default function MassageTherapyPage() {
       heroTitle={
         <>Massage therapy management that keeps you focused on the treatment, not the admin.</>
       }
-      heroIntro="Fyncho gives massage therapists professional business software, online booking, and the tools to manage services, appointments, customers, payments, and team schedules — whether you practice solo or with a team."
+      heroIntro="Fyncho gives massage therapists professional business software, online booking, and the tools to manage services, appointments, customers, payments, and team schedules — whether you practice solo or with a team, with clear service durations for every treatment."
       heroImage="/assets/admin-website/massage-therapy-banner.png"
       heroImageAlt="Massage therapy treatment room with soft lighting and professional equipment"
       challenges={[
@@ -45,6 +45,16 @@ export default function MassageTherapyPage() {
           description:
             "Independent therapists and growing practices need a professional way to present their services, information, and booking options to potential customers.",
         },
+        {
+          title: "Treatment duration planning",
+          description:
+            "Swedish, deep tissue, sports, and hot stone massages all require different durations. Clear service times help clients choose the right treatment.",
+        },
+        {
+          title: "Practitioner-specific bookings",
+          description:
+            "Clients often prefer a particular therapist. Coordinating bookings with individual practitioner availability keeps appointments consistent and customers returning.",
+        },
       ]}
       howFynchoHelps={[
         {
@@ -65,7 +75,7 @@ export default function MassageTherapyPage() {
         {
           title: "Team management",
           description:
-            "Manage your practitioners, their availability, schedules, and services in one place to keep appointments organized.",
+            "Manage your practitioners, their availability, schedules, and services in one place. Coordinating bookings keeps appointments organized and your schedule balanced.",
         },
         {
           title: "Deposits & reminders",

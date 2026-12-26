@@ -21,7 +21,7 @@ export default function BridalPage() {
       heroTitle={
         <>Bridal beauty management built for the detail that weddings demand.</>
       }
-      heroIntro="Fyncho gives bridal beauty professionals professional business software, online booking, and the tools to manage services, customers, appointments, and payments in one place."
+      heroIntro="Fyncho gives bridal beauty professionals professional business software, online booking, and the tools to manage services, customers, appointments, and payments in one place — built for the detail and planning that weddings demand."
       heroImage="/assets/admin-website/bridal-banner.png"
       heroImageAlt="Bridal beauty preparation with professional hair and makeup setup"
       challenges={[
@@ -45,6 +45,16 @@ export default function BridalPage() {
           description:
             "Brides often explore a business before deciding to book. A professional online presence with clear services, team information, and a gallery helps customers understand what you offer.",
         },
+        {
+          title: "Wedding day scheduling",
+          description:
+            "Bridal appointments often cluster around specific wedding dates. Coordinating multiple bookings and team availability keeps every detail on track for the big day.",
+        },
+        {
+          title: "Portfolio and gallery presentation",
+          description:
+            "Prospective brides review your work before deciding. Showcasing your bridal services and past work through a gallery helps customers book with confidence.",
+        },
       ]}
       howFynchoHelps={[
         {
@@ -55,12 +65,12 @@ export default function BridalPage() {
         {
           title: "Service management",
           description:
-            "Define your bridal beauty services with clear descriptions, durations, and pricing so customers know what they are booking.",
+            "Define your bridal beauty services with clear descriptions, durations, and pricing so customers know what they are booking. A clear menu removes guesswork before they commit.",
         },
         {
           title: "Deposits",
           description:
-            "Require deposits as part of your booking process to help confirm important appointments and reduce unnecessary cancellations.",
+            "Require deposits as part of your booking process to help confirm important appointments. Deposits reduce unnecessary cancellations and protect your time.",
         },
         {
           title: "Customer management",

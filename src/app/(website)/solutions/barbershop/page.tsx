@@ -19,41 +19,51 @@ export default function BarbershopPage() {
     <SolutionPageTemplate
       eyebrow="Barbershops"
       heroTitle={<>Barbershop management as sharp as the work behind the chair.</>}
-      heroIntro="Fyncho gives barbershops professional business software with online booking and the tools to manage services, barbers, customers, and daily operations — built around the fast-paced rhythm of a busy shop."
+      heroIntro="Fyncho gives barbershops professional business software, online booking, and the tools to manage services, barbers, customers, and daily operations — built around the fast-paced rhythm of a busy shop, with clear service durations, per-barber availability, and payments connected to every appointment."
       heroImage="/assets/admin-website/barbershop-banner.png"
       heroImageAlt="Barber working with a customer in a modern barbershop"
       challenges={[
         {
-          title: "Service and staff scheduling",
+          title: "Service and barber scheduling",
           description:
-            "Different grooming services require specific team members and durations. Fyncho helps align services, staff schedules, and appointment times to create a smoother booking experience.",
+            "Different grooming services need specific barbers and durations. Keeping availability and appointments organized avoids double-booking chairs and keeps the shop moving.",
         },
         {
           title: "Frequent repeat visits",
           description:
-            "Barbershop customers often return regularly. Making it easy to book services again helps create a smoother experience for both customers and the business.",
+            "Barbershop customers return regularly for trims and shaves. Easy rebooking creates a smoother experience and keeps the chair schedule full throughout the week.",
         },
         {
           title: "Managing busy appointment schedules",
           description:
-            "Busy barbershops need to keep services, team availability, and appointments organized. Managing everything manually can lead to scheduling conflicts and unnecessary administrative work.",
+            "Busy barbershops need services, barber availability, and appointments organized in one place. Manual scheduling leads to conflicts and unnecessary administrative work.",
         },
         {
           title: "Customer loyalty",
           description:
-            "Regular customers are important to a barbershop's growth. Memberships and loyalty programs help businesses encourage repeat visits and build lasting customer relationships.",
+            "Regular customers drive barbershop growth. Memberships and loyalty programs encourage repeat visits and build lasting customer relationships over time.",
+        },
+        {
+          title: "Chair and station management",
+          description:
+            "Each barber works at their own station with individual availability. Coordinating bookings across chairs keeps the shop running efficiently even during peak hours.",
+        },
+        {
+          title: "Payments and deposits",
+          description:
+            "Deposits for appointments and online payments at checkout reduce no-shows and keep the front desk moving smoothly during busy periods.",
         },
       ]}
       howFynchoHelps={[
         {
           title: "Online booking",
           description:
-            "Customers can book services directly with your business, whenever they need to. Fyncho keeps the booking experience simple and convenient.",
+            "Customers can book services directly with your business whenever they need to. Fyncho keeps the booking experience simple and convenient.",
         },
         {
           title: "Team management",
           description:
-            "Manage your barbers, their availability, services, and schedules in one place so appointments stay organized.",
+            "Manage your barbers, their availability, services, and schedules in one place. Coordinating bookings keeps every chair busy and appointments organized.",
         },
         {
           title: "Deposits & reminders",
@@ -63,7 +73,7 @@ export default function BarbershopPage() {
         {
           title: "Loyalty",
           description:
-            "Use loyalty features to reward returning customers and encourage them to keep coming back.",
+            "Loyalty features reward returning customers and encourage them to keep coming back. Points and perks build lasting relationships with regulars.",
         },
         {
           title: "Customer management",

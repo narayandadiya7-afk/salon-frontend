@@ -21,19 +21,19 @@ export default function WellnessPage() {
       heroTitle={
         <>Wellness center management designed for a smooth customer experience.</>
       }
-      heroIntro="Fyncho gives wellness centers professional business software, online booking, and the tools to manage services, team schedules, customers, memberships, and payments — all in one place."
+      heroIntro="Fyncho gives wellness centers professional business software, online booking, and the tools to manage services, team schedules, customers, memberships, and payments — all in one place, with clear service durations and multi-practitioner availability."
       heroImage="/assets/admin-website/wellness-banner.png"
       heroImageAlt="Wellness center with calm treatment space and natural light"
       challenges={[
         {
           title: "Managing multiple team members",
           description:
-            "Wellness centers may have team members offering different services and working at different times. Keeping availability, services, and appointments organized can become difficult to manage manually.",
+            "Wellness centers may have team members offering different services at different times. Keeping availability and appointments organized is difficult without a central system.",
         },
         {
           title: "Managing diverse services",
           description:
-            "Wellness businesses can offer a range of services with different durations and pricing. Keeping the service menu and booking information organized helps create a smoother customer experience.",
+            "Wellness businesses offer services with different durations and pricing. Keeping the service menu organized helps create a smoother customer experience.",
         },
         {
           title: "Customer retention and regular visits",
@@ -43,7 +43,17 @@ export default function WellnessPage() {
         {
           title: "Professional online presence",
           description:
-            "Customers often explore a wellness business before booking. A professional online presence with clear services, business information, and booking options makes it easier to understand what you offer.",
+            "Customers explore a wellness business before booking. A professional online presence with clear services and booking options makes it easier to understand what you offer.",
+        },
+        {
+          title: "Multi-practitioner scheduling",
+          description:
+            "Different wellness disciplines require different practitioners and rooms. Coordinating availability across multiple practitioners keeps appointments organized.",
+        },
+        {
+          title: "Memberships for ongoing care",
+          description:
+            "Wellness customers benefit from regular sessions. Memberships encourage ongoing care and build lasting relationships with your wellness center.",
         },
       ]}
       howFynchoHelps={[
@@ -55,12 +65,12 @@ export default function WellnessPage() {
         {
           title: "Team management",
           description:
-            "Manage your team members, availability, schedules, and services in one place to keep appointments organized.",
+            "Manage your team members, availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings and keeps appointments organized.",
         },
         {
           title: "Service management",
           description:
-            "Define your services across different wellness disciplines with clear descriptions, durations, and pricing.",
+            "Define your services across different wellness disciplines with clear descriptions, durations, and pricing. Customers know exactly what they are booking.",
         },
         {
           title: "Memberships & loyalty",

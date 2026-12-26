@@ -50,6 +50,11 @@ export default function HairSalonPage() {
           description:
             "As the team grows, keeping track of staff information, availability, services, and appointments becomes more difficult without a central system.",
         },
+        {
+          title: "Online presence and service showcase",
+          description:
+            "Customers explore hair salons online before deciding to book. A professional presence with clear services, stylist information, and a portfolio helps new customers discover and book your work.",
+        },
       ]}
       howFynchoHelps={[
         {

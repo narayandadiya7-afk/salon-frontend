@@ -28,7 +28,7 @@ export default function BeautySalonPage() {
         {
           title: "A wide service menu to manage",
           description:
-            "Beauty salons often offer services across hair, skin, nails, and more. Keeping services, durations, pricing, and booking information organized can become difficult to manage manually.",
+            "Beauty salons offer services across hair, skin, nails, and more. Keeping durations, pricing, and bookings organized can be difficult to manage manually.",
         },
         {
           title: "Managing busy schedules",
@@ -38,12 +38,22 @@ export default function BeautySalonPage() {
         {
           title: "Growing team operations",
           description:
-            "As your team grows, managing staff information, availability, services, and appointments can become more complex without a central system.",
+            "As your team grows, managing staff information, availability, services, and appointments can become more complex without a central system to rely on.",
         },
         {
           title: "Customer retention",
           description:
-            "Beauty salon customers often return regularly for different services. Memberships and loyalty programs can help encourage repeat visits and build lasting customer relationships.",
+            "Beauty salon customers return regularly for different services. Memberships and loyalty programs encourage repeat visits and build lasting relationships.",
+        },
+        {
+          title: "Team member-specific bookings",
+          description:
+            "Customers often prefer a particular stylist or therapist. Coordinating bookings with individual team availability keeps the schedule balanced and customers happy.",
+        },
+        {
+          title: "Presenting your services visually",
+          description:
+            "New customers want to see your work before booking. A professional business gallery helps customers explore your services and book with confidence.",
         },
       ]}
       howFynchoHelps={[
@@ -55,12 +65,12 @@ export default function BeautySalonPage() {
         {
           title: "Service management",
           description:
-            "Organize your services with individual durations and pricing so customers have clear information when choosing what to book.",
+            "Organize your services with individual durations and pricing so customers have clear information when choosing what to book. A clean service menu helps customers book with confidence.",
         },
         {
           title: "Team management",
           description:
-            "Manage your team members, availability, schedules, and services in one place to keep appointments organized.",
+            "Manage your team members, availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings and keeps appointments organized.",
         },
         {
           title: "Customer management",
@@ -70,7 +80,7 @@ export default function BeautySalonPage() {
         {
           title: "Memberships & loyalty",
           description:
-            "Offer memberships and loyalty programs that reward returning customers and encourage them to keep coming back.",
+            "Offer memberships and loyalty programs that reward returning customers. Perks and points encourage them to keep coming back regularly.",
         },
         {
           title: "Payments",

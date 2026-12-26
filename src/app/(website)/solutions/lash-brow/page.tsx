@@ -21,7 +21,7 @@ export default function LashBrowPage() {
       heroTitle={
         <>Lash and brow studio management built around precision and repeat customers.</>
       }
-      heroIntro="Fyncho gives lash and brow studios professional business software, online booking, and the tools to manage services, team schedules, customers, and appointments — all in one place."
+      heroIntro="Fyncho gives lash and brow studios professional business software, online booking, and the tools to manage services, team schedules, customers, and appointments — all in one place, with clear service durations and individual availability for every treatment."
       heroImage="/assets/admin-website/lash-brow-banner.png"
       heroImageAlt="Lash professional performing a lash extension treatment"
       challenges={[
@@ -45,6 +45,16 @@ export default function LashBrowPage() {
           description:
             "New customers often want to see your work before booking. A professional business gallery gives them an easy way to explore your services and work.",
         },
+        {
+          title: "Fill appointments and maintenance",
+          description:
+            "Lash fills and brow touch-ups happen on regular cycles. Coordinating these recurring appointments keeps your schedule full and customers looking their best.",
+        },
+        {
+          title: "Deposits and reminders",
+          description:
+            "Requiring deposits and sending automatic reminders reduces unnecessary cancellations and missed appointments, protecting your time.",
+        },
       ]}
       howFynchoHelps={[
         {
@@ -55,12 +65,12 @@ export default function LashBrowPage() {
         {
           title: "Service management",
           description:
-            "Define treatments such as classic lashes, volume, hybrid, brow lamination, and tinting with clear durations and pricing.",
+            "Define treatments such as classic lashes, volume, hybrid, brow lamination, and tinting with clear durations and pricing. Customers know exactly what they are booking.",
         },
         {
           title: "Team management",
           description:
-            "Manage your team members, availability, schedules, and services in one place to keep appointments organized.",
+            "Manage your team members, availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings and keeps appointments organized.",
         },
         {
           title: "Customer management",

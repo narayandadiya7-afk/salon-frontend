@@ -21,7 +21,7 @@ export default function FreelancersPage() {
       heroTitle={
         <>Professional business software built for independent professionals.</>
       }
-      heroIntro="Fyncho gives independent beauty and wellness professionals online booking and the tools to manage services, customers, appointments, payments, and daily business operations — without needing a team."
+      heroIntro="Fyncho gives independent beauty and wellness professionals online booking and the tools to manage services, customers, appointments, payments, and daily business operations — without needing a team, with clear service durations and individual availability."
       heroImage="/assets/admin-website/freelancer-banner.png"
       heroImageAlt="Independent beauty professional preparing for a customer appointment"
       challenges={[
@@ -43,7 +43,17 @@ export default function FreelancersPage() {
         {
           title: "Building lasting customer relationships",
           description:
-            "Independent professionals often rely on returning customers. Keeping customer information and appointment history organized helps create a consistent experience and encourages customers to return.",
+            "Independent professionals rely on returning customers. Keeping customer information and appointment history organized creates a consistent experience and encourages customers to return.",
+        },
+        {
+          title: "Setting clear service durations",
+          description:
+            "Each service needs its own duration and pricing so customers know exactly what they are booking before they commit to an appointment.",
+        },
+        {
+          title: "Professional online presence",
+          description:
+            "Your business address, services, gallery, and contact details presented professionally help new customers find and trust you more easily.",
         },
       ]}
       howFynchoHelps={[
@@ -60,7 +70,7 @@ export default function FreelancersPage() {
         {
           title: "Deposits",
           description:
-            "Require deposits as part of the booking process to help confirm appointments and reduce unnecessary cancellations.",
+            "Require deposits as part of the booking process to help confirm appointments. Deposits reduce unnecessary cancellations and protect your time.",
         },
         {
           title: "Customer management",
@@ -70,12 +80,12 @@ export default function FreelancersPage() {
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service and time period from your business dashboard.",
+            "Accept deposits and online payments at checkout. Track revenue by service and time period from your business dashboard for clear financial oversight.",
         },
         {
           title: "Notifications & reminders",
           description:
-            "Automatic booking confirmations and reminders keep customers informed without requiring you to follow up manually.",
+            "Automatic booking confirmations and reminders keep customers informed. You no longer need to follow up manually on every appointment.",
         },
       ]}
       useCases={[

@@ -21,7 +21,7 @@ export default function MakeupArtistPage() {
       heroTitle={
         <>Booking and customer management for makeup artists who want to stay focused on the work.</>
       }
-      heroIntro="Fyncho gives makeup artists professional business software, direct customer bookings, and the tools to manage services, appointments, customers, and payments — without the back-and-forth."
+      heroIntro="Fyncho gives makeup artists professional business software, direct customer bookings, and the tools to manage services, appointments, customers, and payments — without the back-and-forth, with clear service durations and pricing for every look."
       heroImage="/assets/admin-website/makeup-artist-banner.png"
       heroImageAlt="Makeup artist working with a customer in a professional studio"
       challenges={[
@@ -45,6 +45,16 @@ export default function MakeupArtistPage() {
           description:
             "Makeup artists may offer bridal, event, party, editorial, and other services with different durations and pricing. Keeping everything organized can become difficult to manage manually.",
         },
+        {
+          title: "Event day scheduling",
+          description:
+            "Wedding day and event makeup appointments often cluster on specific dates. Coordinating multiple bookings and availability keeps every detail on track.",
+        },
+        {
+          title: "Portfolio presentation",
+          description:
+            "Prospective clients review your makeup work before deciding to book. Showcasing your portfolio with clear examples helps customers book with confidence.",
+        },
       ]}
       howFynchoHelps={[
         {
@@ -55,12 +65,12 @@ export default function MakeupArtistPage() {
         {
           title: "Service management",
           description:
-            "Define your makeup services with clear descriptions, durations, and pricing so customers know what they are booking.",
+            "Define your makeup services with clear descriptions, durations, and pricing so customers know what they are booking. A clear menu removes guesswork before they commit.",
         },
         {
           title: "Deposits",
           description:
-            "Require deposits as part of the booking process to help confirm important appointments and reduce unnecessary cancellations.",
+            "Require deposits as part of the booking process to help confirm important appointments. Deposits reduce unnecessary cancellations and protect your time.",
         },
         {
           title: "Customer management",
@@ -70,12 +80,12 @@ export default function MakeupArtistPage() {
         {
           title: "Gallery",
           description:
-            "Showcase your makeup work through your business gallery so potential customers can explore your work before booking.",
+            "Showcase your makeup work through your business gallery so potential customers can explore your work before booking. A portfolio builds trust with new clients.",
         },
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service and time period from your business dashboard.",
+            "Accept deposits and online payments at checkout. Track revenue by service and time period from your business dashboard for clear oversight.",
         },
       ]}
       useCases={[

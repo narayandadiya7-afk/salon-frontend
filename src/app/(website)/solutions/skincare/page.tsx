@@ -19,7 +19,7 @@ export default function SkincareePage() {
     <SolutionPageTemplate
       eyebrow="Skin Care & Facials"
       heroTitle={<>Skin care management as considered as the treatments you offer.</>}
-      heroIntro="Fyncho gives skin care businesses professional business software, online booking, and the tools to manage services, team schedules, customers, and appointments — all in one place."
+      heroIntro="Fyncho gives skin care businesses professional business software, online booking, and the tools to manage services, team schedules, customers, and appointments — all in one place, with clear service durations and practitioner availability."
       heroImage="/assets/admin-website/skincare-banner.png"
       heroImageAlt="Skin care treatment room with professional equipment and soft lighting"
       challenges={[
@@ -31,7 +31,7 @@ export default function SkincareePage() {
         {
           title: "Customer and appointment history",
           description:
-            "Building strong customer relationships requires easy access to customer information and past appointments. Keeping this information organized helps businesses provide a more consistent experience.",
+            "Strong customer relationships need easy access to customer information and past appointments. Keeping this organized helps businesses provide a more consistent experience.",
         },
         {
           title: "Repeat treatment bookings",
@@ -42,6 +42,16 @@ export default function SkincareePage() {
           title: "Presenting services clearly",
           description:
             "Customers want to understand what a skin care service includes before booking. Clear service descriptions, durations, and pricing make the booking experience easier.",
+        },
+        {
+          title: "Practitioner-specific bookings",
+          description:
+            "Clients often prefer a particular aesthetician or practitioner. Coordinating bookings with individual availability keeps treatments consistent.",
+        },
+        {
+          title: "Memberships for regular visits",
+          description:
+            "Skin care customers benefit from regular treatments. Memberships encourage repeat visits and build lasting relationships with your business.",
         },
       ]}
       howFynchoHelps={[
@@ -63,7 +73,7 @@ export default function SkincareePage() {
         {
           title: "Team management",
           description:
-            "Manage your practitioners, availability, schedules, and services in one place to keep appointments organized.",
+            "Manage your practitioners, availability, schedules, and services in one place. Coordinating bookings keeps appointments organized and your schedule balanced.",
         },
         {
           title: "Payments",
@@ -73,7 +83,7 @@ export default function SkincareePage() {
         {
           title: "Memberships",
           description:
-            "Offer memberships that encourage customers to return regularly and build lasting relationships with your business.",
+            "Offer memberships that encourage customers to return regularly. Members build lasting relationships with your business through ongoing care.",
         },
       ]}
       useCases={[

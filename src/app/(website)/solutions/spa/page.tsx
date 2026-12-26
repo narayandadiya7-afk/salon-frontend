@@ -19,7 +19,7 @@ export default function SpaPage() {
     <SolutionPageTemplate
       eyebrow="Spa"
       heroTitle={<>Spa management as serene as the experience you deliver.</>}
-      heroIntro="Fyncho gives spas professional business software, online booking, and the tools to manage services, team schedules, customers, appointments, and payments — all in one place."
+      heroIntro="Fyncho gives spas professional business software, online booking, and the tools to manage services, team schedules, customers, appointments, and payments — all in one place, with clear service durations and individual team availability."
       heroImage="/assets/admin-website/spa-banner.png"
       heroImageAlt="Serene spa treatment room with soft lighting and premium linens"
       challenges={[
@@ -43,6 +43,16 @@ export default function SpaPage() {
           description:
             "Memberships and loyalty programs can encourage customers to return regularly. Managing these alongside bookings and customer information should not add unnecessary administrative work.",
         },
+        {
+          title: "Couples and shared experiences",
+          description:
+            "Spa treatments for couples require coordinated scheduling across team members and rooms. Keeping shared bookings organized makes these experiences seamless.",
+        },
+        {
+          title: "Presenting your treatment menu",
+          description:
+            "Customers want to explore spa services before booking. Clear service descriptions, durations, and pricing help guests choose the right treatment.",
+        },
       ]}
       howFynchoHelps={[
         {
@@ -53,12 +63,12 @@ export default function SpaPage() {
         {
           title: "Team management",
           description:
-            "Manage your team members, availability, schedules, and services in one place to keep appointments organized.",
+            "Manage your team members, availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings and keeps appointments organized.",
         },
         {
           title: "Service management",
           description:
-            "Build your treatment menu with clear descriptions, durations, and pricing so customers know what they are booking.",
+            "Build your treatment menu with clear descriptions, durations, and pricing so customers know what they are booking. A clear menu helps guests choose the right treatment.",
         },
         {
           title: "Memberships & loyalty",

@@ -21,7 +21,7 @@ export default function WaxingPage() {
       heroTitle={
         <>Waxing and hair removal management built for high-frequency, returning customers.</>
       }
-      heroIntro="Fyncho gives waxing and hair removal businesses professional business software, online booking, and the tools to manage services, team schedules, customers, appointments, and payments — all in one place."
+      heroIntro="Fyncho gives waxing and hair removal businesses professional business software, online booking, and the tools to manage services, team schedules, customers, appointments, and payments — all in one place, with clear service durations and individual team availability."
       heroImage="/assets/admin-website/waxing-banner.png"
       heroImageAlt="Waxing treatment room set up for a professional appointment"
       challenges={[
@@ -45,6 +45,16 @@ export default function WaxingPage() {
           description:
             "Short, frequently scheduled appointments can be affected by missed bookings. Deposits and reminders help businesses keep their schedules organized.",
         },
+        {
+          title: "Team member-specific bookings",
+          description:
+            "Customers often prefer a particular waxing specialist. Coordinating bookings with individual availability keeps appointments consistent.",
+        },
+        {
+          title: "High-frequency scheduling",
+          description:
+            "Waxing appointments happen on regular maintenance cycles. Coordinating recurring bookings keeps your schedule full and customers on track.",
+        },
       ]}
       howFynchoHelps={[
         {
@@ -55,12 +65,12 @@ export default function WaxingPage() {
         {
           title: "Service management",
           description:
-            "Define your waxing services with clear descriptions, durations, and pricing so customers know what they are booking.",
+            "Define your waxing services with clear descriptions, durations, and pricing so customers know what they are booking. A clear menu removes guesswork before they arrive.",
         },
         {
           title: "Team management",
           description:
-            "Manage your team members, availability, schedules, and services in one place to keep appointments organized.",
+            "Manage your team members, availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings and keeps appointments organized.",
         },
         {
           title: "Deposits & reminders",

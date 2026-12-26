@@ -21,7 +21,7 @@ export default function NailSalonPage() {
       heroTitle={
         <>Nail salon management as polished as the results you deliver.</>
       }
-      heroIntro="Fyncho gives nail salons professional business software, online booking, and the tools to manage services, team schedules, customers, and appointments — all in one place."
+      heroIntro="Fyncho gives nail salons professional business software, online booking, and the tools to manage services, team schedules, customers, and appointments — all in one place, with clear service durations and individual team availability."
       heroImage="/assets/admin-website/nail-salon-banner.png"
       heroImageAlt="Nail professional working at a modern nail studio"
       challenges={[
@@ -45,6 +45,16 @@ export default function NailSalonPage() {
           description:
             "Regular customers often return for their favourite services and team members. Keeping customer profiles and appointment history organized makes repeat bookings easier to manage.",
         },
+        {
+          title: "Team member-specific bookings",
+          description:
+            "Customers often prefer a particular nail technician. Coordinating bookings with individual team availability keeps the schedule balanced.",
+        },
+        {
+          title: "Deposits and online payments",
+          description:
+            "Accepting deposits and online payments at checkout reduces time at the desk and keeps checkout simple and dependable for every customer.",
+        },
       ]}
       howFynchoHelps={[
         {
@@ -55,12 +65,12 @@ export default function NailSalonPage() {
         {
           title: "Service management",
           description:
-            "Define your nail services with clear descriptions, durations, and pricing so customers know what they are booking.",
+            "Define your nail services with clear descriptions, durations, and pricing so customers know what they are booking. A clear menu removes guesswork before they commit.",
         },
         {
           title: "Team management",
           description:
-            "Manage your team members, availability, schedules, and services in one place to keep appointments organized.",
+            "Manage your team members, availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings and keeps appointments organized.",
         },
         {
           title: "Gallery",
