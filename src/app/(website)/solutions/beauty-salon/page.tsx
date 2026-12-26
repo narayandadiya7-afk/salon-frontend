@@ -28,64 +28,54 @@ export default function BeautySalonPage() {
         {
           title: "A wide service menu to manage",
           description:
-            "Beauty salons span hair, skin, nails, and treatments, each with its own duration and price. Keeping that menu accurate across every booking channel is hard to do by hand.",
+            "Beauty salons often offer services across hair, skin, nails, and more. Keeping services, durations, pricing, and booking information organized can become difficult to manage manually.",
         },
         {
-          title: "Coordinating multi-service visits",
+          title: "Managing busy schedules",
           description:
-            "Customers often book several treatments in one visit, which means matching the right specialist, room, and time slot for each step. A gap in any one of those details can hold up the entire appointment.",
+            "With multiple services and team members, keeping appointments and staff availability organized is essential. Fyncho brings services, schedules, and bookings together in one place.",
         },
         {
-          title: "Growing team schedules",
+          title: "Growing team operations",
           description:
-            "As the team expands, availability, preferred services, and day-off patterns become harder to track in a shared diary or chat. Without one central schedule, gaps and double bookings start to appear.",
+            "As your team grows, managing staff information, availability, services, and appointments can become more complex without a central system.",
         },
         {
-          title: "No-shows on busy days",
+          title: "Customer retention",
           description:
-            "Last-minute cancellations leave gaps that are difficult to fill quickly, especially for longer treatments reserved in advance. Deposits and advance reminders help protect that reserved treatment time.",
-        },
-        {
-          title: "Keeping customers coming back",
-          description:
-            "Clients return for different services over time, so remembering their history and rewarding loyalty takes more than memory alone. Profiles keep past visits and preferences ready for the next booking.",
-        },
-        {
-          title: "Keeping a consistent client experience",
-          description:
-            "With several specialists serving the same customers, preferences and past treatments need to be shared across the team so every visit feels informed and personal.",
+            "Beauty salon customers often return regularly for different services. Memberships and loyalty programs can help encourage repeat visits and build lasting customer relationships.",
         },
       ]}
       howFynchoHelps={[
         {
           title: "Online booking",
           description:
-            "Customers browse the full service menu and reserve directly, with available times reflecting each team member's actual schedule. They can book outside salon hours without waiting for a reply.",
+            "Customers can browse your services and book directly with your business whenever they need to, making the booking experience simple and convenient.",
         },
         {
-          title: "Service & duration management",
+          title: "Service management",
           description:
-            "Set descriptions, durations, and pricing for every treatment so multi-service visits are scheduled with realistic time between appointments.",
+            "Organize your services with individual durations and pricing so customers have clear information when choosing what to book.",
         },
         {
           title: "Team management",
           description:
-            "Manage each specialist's availability, services, and schedule in one place to keep overlapping bookings off the calendar. Everyone can see who is free, which treatments they offer, and when.",
+            "Manage your team members, availability, schedules, and services in one place to keep appointments organized.",
         },
         {
           title: "Customer management",
           description:
-            "Store customer profiles and appointment history together so your team can see past visits and tailor every return appointment. Preferences remain ready whenever a client books a different service.",
+            "Keep customer profiles and appointment history organized in one place, giving your team the information they need to provide a consistent experience.",
         },
         {
           title: "Memberships & loyalty",
           description:
-            "Offer memberships and loyalty rewards that encourage regular visits across different services. Benefits stay attached to each customer's profile so your team can recognise returning clients at every visit.",
+            "Offer memberships and loyalty programs that reward returning customers and encourage them to keep coming back.",
         },
         {
-          title: "Payments & reporting",
+          title: "Payments",
           description:
-            "Take deposits and online payments at checkout, then track revenue by service and team member from the dashboard. Clear reporting makes it easier to plan staffing and promote your most popular treatments.",
+            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from the business dashboard.",
         },
       ]}
       useCases={[

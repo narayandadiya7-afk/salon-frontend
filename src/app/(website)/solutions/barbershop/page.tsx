@@ -19,71 +19,61 @@ export default function BarbershopPage() {
     <SolutionPageTemplate
       eyebrow="Barbershops"
       heroTitle={<>Barbershop management as sharp as the work behind the chair.</>}
-      heroIntro="Fyncho gives barbershops professional business software with online booking and the tools to manage services, barbers, customers, and daily operations — built around the fast-paced rhythm of a busy shop, with per-barber availability, clear service durations, and deposits that protect every chair."
+      heroIntro="Fyncho gives barbershops professional business software with online booking and the tools to manage services, barbers, customers, and daily operations — built around the fast-paced rhythm of a busy shop."
       heroImage="/assets/admin-website/barbershop-banner.png"
       heroImageAlt="Barber working with a customer in a modern barbershop"
       challenges={[
         {
-          title: "Bookings across multiple barbers",
+          title: "Service and staff scheduling",
           description:
-            "Walk-ins, regulars, and scheduled cuts can overlap when each barber keeps a separate schedule. Keeping availability and appointment times aligned prevents double bookings and long waits.",
+            "Different grooming services require specific team members and durations. Fyncho helps align services, staff schedules, and appointment times to create a smoother booking experience.",
         },
         {
-          title: "Services with very different durations",
+          title: "Frequent repeat visits",
           description:
-            "A quick beard trim and a full hot towel shave take very different amounts of time. Inaccurate durations throw off the rest of the day's schedule.",
+            "Barbershop customers often return regularly. Making it easy to book services again helps create a smoother experience for both customers and the business.",
         },
         {
-          title: "No-shows and late cancellations",
+          title: "Managing busy appointment schedules",
           description:
-            "An empty chair during a busy period means lost revenue for the barber and the shop. Deposits and timely reminders help keep commitments on track.",
+            "Busy barbershops need to keep services, team availability, and appointments organized. Managing everything manually can lead to scheduling conflicts and unnecessary administrative work.",
         },
         {
-          title: "Keeping track of regular customers",
+          title: "Customer loyalty",
           description:
-            "Barbers often build long-term relationships with clients who prefer the same cut and the same chair. Written notes and scattered messages make that history hard to recall.",
-        },
-        {
-          title: "Encouraging repeat visits",
-          description:
-            "Regular clients are the backbone of a barbershop, yet loyalty is easy to overlook when the day is busy. Tracking visits manually makes it difficult to reward returning customers.",
-        },
-        {
-          title: "Tracking daily takings by barber",
-          description:
-            "Cash, card, and deposit payments add up quickly across a busy shop, and working out what each barber earned at the end of the day takes time better spent with customers.",
+            "Regular customers are important to a barbershop's growth. Memberships and loyalty programs help businesses encourage repeat visits and build lasting customer relationships.",
         },
       ]}
       howFynchoHelps={[
         {
           title: "Online booking",
           description:
-            "Customers choose a service, barber, and time that suits them without calling the shop, and every confirmed appointment lands directly on the shared schedule.",
+            "Customers can book services directly with your business, whenever they need to. Fyncho keeps the booking experience simple and convenient.",
         },
         {
-          title: "Barber availability",
+          title: "Team management",
           description:
-            "Set each barber's working hours, breaks, and supported services so bookings only appear when the right person is available. This keeps the chair calendar realistic throughout the day.",
+            "Manage your barbers, their availability, services, and schedules in one place so appointments stay organized.",
         },
         {
           title: "Deposits & reminders",
           description:
-            "Collect a deposit at checkout and send automatic appointment reminders to cut down on missed bookings during peak hours. Your team spends less time calling clients to reconfirm.",
+            "Require deposits as part of the booking process and send automatic reminders to help reduce unnecessary cancellations and missed appointments.",
         },
         {
           title: "Loyalty",
           description:
-            "Reward repeat visits with loyalty benefits that give regular customers a reason to keep booking with your shop. Visit history makes it easy to recognise your most loyal clients.",
+            "Use loyalty features to reward returning customers and encourage them to keep coming back.",
         },
         {
-          title: "Customer history",
+          title: "Customer management",
           description:
-            "Keep customer profiles and past visits together so barbers can pick up where they left off on every return appointment. Preferred cuts and styling notes stay ready before the client sits down.",
+            "Keep customer profiles and appointment history organized in one place, giving your team the information they need to provide a consistent experience.",
         },
         {
-          title: "Payments & reporting",
+          title: "Payments",
           description:
-            "Accept deposits and online payments at checkout, then review revenue by service and barber from the business dashboard. That gives you a clear picture of busy times and top earners.",
+            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from the business dashboard.",
         },
       ]}
       useCases={[

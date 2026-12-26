@@ -49,11 +49,6 @@ export default function HairSalonPage() {
           title: "Managing a growing team",
           description:
             "As the team grows, keeping track of staff information, availability, services, and appointments becomes more difficult without a central system.",
-        },
-        {
-          title: "Managing repeat colour and treatment bookings",
-          description:
-            "Colour and treatment clients return on a cycle, and keeping those follow-up appointments, preferences, and stylist choices organised manually is easy to lose track of.",
         },
       ]}
       howFynchoHelps={[
@@ -80,12 +75,12 @@ export default function HairSalonPage() {
         {
           title: "Deposits & reminders",
           description:
-            "Collect deposits at checkout to help reduce no-shows. Automated reminders keep customers informed and your schedule running smoothly. Fewer empty slots means a steadier day for every stylist.",
+            "Collect deposits at checkout to help reduce no-shows. Automated reminders keep customers informed and your schedule running smoothly.",
         },
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard. Clear figures make it easier to plan staffing and pricing.",
+            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
         },
       ]}
       useCases={[

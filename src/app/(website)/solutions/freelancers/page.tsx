@@ -21,71 +21,61 @@ export default function FreelancersPage() {
       heroTitle={
         <>Professional business software built for independent professionals.</>
       }
-      heroIntro="Fyncho gives independent beauty and wellness professionals online booking and the tools to manage services, customers, appointments, payments, and daily business operations — without needing a team, with your own business address, automated reminders, and online checkout in one place."
+      heroIntro="Fyncho gives independent beauty and wellness professionals online booking and the tools to manage services, customers, appointments, payments, and daily business operations — without needing a team."
       heroImage="/assets/admin-website/freelancer-banner.png"
       heroImageAlt="Independent beauty professional preparing for a customer appointment"
       challenges={[
         {
-          title: "Running every part alone",
+          title: "Managing bookings alone",
           description:
-            "Without a team to share the load, juggling enquiries, calendars, customer notes, and payments around actual sessions quickly consumes your day.",
+            "When you manage your business yourself, keeping track of appointments, services, availability, and customer information can quickly become time-consuming.",
         },
         {
-          title: "Booking through calls and messages",
+          title: "Booking through messages and calls",
           description:
-            "Negotiating times over chat leads to back-and-forth and missed messages, especially when you are with a customer and cannot answer. Clear online availability lets clients pick a slot without waiting.",
+            "Handling every booking and appointment change manually takes time away from your work. A simple online booking experience gives customers a more convenient way to schedule.",
         },
         {
-          title: "Protecting limited hours",
+          title: "Protecting your time",
           description:
-            "With only one calendar to fill, a late cancellation or no-show has an immediate effect on your income for the day. Deposits and timely reminders help protect the hours you have set aside.",
+            "Late cancellations and missed appointments can have a significant impact when you work independently. Deposits and reminders can help keep your schedule more organized.",
         },
         {
-          title: "Looking established online",
+          title: "Building lasting customer relationships",
           description:
-            "Independent professionals need a clear place to show their services, portfolio, and booking link rather than relying on social profiles alone.",
-        },
-        {
-          title: "Remembering returning clients",
-          description:
-            "Personal details and past treatments make repeat visits smoother, but they are easy to lose when notes live in different apps. One organised record keeps every returning client's history close at hand.",
-        },
-        {
-          title: "Separating work and admin time",
-          description:
-            "Handling bookings, payment reminders, and customer follow-ups around client sessions blurs the line between paid work and office tasks, leaving less room to rest or grow.",
+            "Independent professionals often rely on returning customers. Keeping customer information and appointment history organized helps create a consistent experience and encourages customers to return.",
         },
       ]}
       howFynchoHelps={[
         {
           title: "Professional business presence",
           description:
-            "Publish your own business address, service menu, gallery, and contact details so customers have one reliable place to find you. It presents your independent practice with the clarity of an established business.",
+            "Give your business a professional online presence with your own business address, services, team information, gallery, and contact details.",
         },
         {
           title: "Online booking",
           description:
-            "Customers reserve available slots directly while you control your services, hours, and booked appointments from one calendar. You approve how your time is offered without answering every enquiry yourself.",
+            "Customers can book directly with your business whenever they need to, while you manage your services, availability, and appointments in one place.",
         },
         {
           title: "Deposits",
           description:
-            "Require a deposit at checkout to confirm appointments and discourage last-minute cancellations of your limited slots. Automatic confirmations keep the details clear for both you and the customer.",
+            "Require deposits as part of the booking process to help confirm appointments and reduce unnecessary cancellations.",
         },
         {
           title: "Customer management",
           description:
-            "Keep profiles and appointment history together so you can pick up each returning customer's preferences without searching old messages. Past services and notes stay ready whenever they book again.",
+            "Keep customer profiles and appointment history organized in one place, giving you the information you need for a consistent experience.",
         },
         {
-          title: "Payments & reporting",
+          title: "Payments",
           description:
-            "Accept online payments at checkout and follow revenue by service and time period from your business dashboard. That makes it easier to see which services support your business month to month.",
+            "Accept deposits and online payments at checkout. Track revenue by service and time period from your business dashboard.",
         },
         {
           title: "Notifications & reminders",
           description:
-            "Automatic confirmations and reminders keep customers informed and reduce the follow-up messages you would otherwise send by hand. Clients arrive prepared while you stay focused on the work itself.",
+            "Automatic booking confirmations and reminders keep customers informed without requiring you to follow up manually.",
         },
       ]}
       useCases={[

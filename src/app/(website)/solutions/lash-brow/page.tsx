@@ -21,71 +21,61 @@ export default function LashBrowPage() {
       heroTitle={
         <>Lash and brow studio management built around precision and repeat customers.</>
       }
-      heroIntro="Fyncho gives lash and brow studios professional business software, online booking, and the tools to manage services, team schedules, customers, and appointments — all in one place, with precise treatment durations, fill-visit scheduling, and a gallery for your work."
+      heroIntro="Fyncho gives lash and brow studios professional business software, online booking, and the tools to manage services, team schedules, customers, and appointments — all in one place."
       heroImage="/assets/admin-website/lash-brow-banner.png"
       heroImageAlt="Lash professional performing a lash extension treatment"
       challenges={[
         {
-          title: "Timing fills and full sets",
+          title: "Precise service durations",
           description:
-            "A full lash set and a two-week fill take very different lengths of time, so inaccurate durations quickly disrupt the rest of the day. Accurate timing keeps every client booked with enough room for the work.",
+            "Lash and brow services can have different durations depending on the treatment. Keeping service durations and appointments organized helps create a smoother booking experience.",
         },
         {
-          title: "Frequent repeat appointments",
+          title: "Frequent repeat visits",
           description:
-            "Lash and brow clients book on a regular cycle, and relying on manual reminders makes it easy for maintenance visits to slip. Without a steady rhythm of fills, clients may leave it too late and book elsewhere.",
+            "Many lash and brow customers return regularly for maintenance and new treatments. Making it easy to book again helps create a smoother experience and encourages repeat visits.",
         },
         {
-          title: "Matching clients to the right artist",
+          title: "Managing a busy schedule",
           description:
-            "Customers often return to the same artist, so team availability and service skills need to stay aligned on the calendar. Showing who is free for each treatment avoids disappointing regular clients.",
+            "With multiple services and appointments throughout the day, keeping team availability and bookings organized can become difficult to manage manually.",
         },
         {
-          title: "Showing detail and precision",
+          title: "Presenting your work visually",
           description:
-            "Clients want to see examples of symmetry, curl, and brow shape before choosing a treatment, which a text list of services cannot show. A visual portfolio helps them choose the right style with confidence.",
-        },
-        {
-          title: "Protecting booked slots",
-          description:
-            "Short, back-to-back appointments leave little room to absorb a no-show without affecting every client that follows. Deposits and reminders help keep those tightly packed slots filled.",
-        },
-        {
-          title: "Keeping aesthetic work consistent",
-          description:
-            "Clients return for the same lash curl or brow shape, and without clear notes from previous visits, each artist may have to guess at the details they liked.",
+            "New customers often want to see your work before booking. A professional business gallery gives them an easy way to explore your services and work.",
         },
       ]}
       howFynchoHelps={[
         {
           title: "Online booking",
           description:
-            "Customers pick their treatment, artist, and time online, with bookings appearing on your studio schedule straight away. They can book a fill or a new set without messaging the studio first.",
+            "Customers can explore your services and book directly with your business, making it easy to schedule appointments whenever they need to.",
         },
         {
           title: "Service management",
           description:
-            "Set exact durations and pricing for classic, hybrid, volume, lifts, tinting, and brow lamination so every slot is realistic. Clients see what each treatment involves before they choose a time.",
+            "Define treatments such as classic lashes, volume, hybrid, brow lamination, and tinting with clear durations and pricing.",
         },
         {
           title: "Team management",
           description:
-            "Manage each artist's availability and assigned services in one place to keep concurrent appointments organized. The calendar reflects who is qualified and free for each lash or brow service.",
+            "Manage your team members, availability, schedules, and services in one place to keep appointments organized.",
         },
         {
           title: "Customer management",
           description:
-            "Keep profiles and visit history together so returning clients can book their usual set and artist with less back and forth. Notes on previous sets make each fill appointment easier to prepare for.",
+            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
         },
         {
           title: "Gallery",
           description:
-            "Display finished sets and before-and-after work in your business gallery to help new customers choose with confidence. Prospective clients can browse styles before deciding which treatment to reserve.",
+            "Showcase your work through your business gallery so potential customers can explore your services and see your work before booking.",
         },
         {
           title: "Deposits & reminders",
           description:
-            "Collect deposits and send automatic reminders to keep fill appointments on time and reduce missed visits. That protects the short slots set aside for regular maintenance work.",
+            "Require deposits as part of the booking process and send automatic reminders to help reduce unnecessary cancellations and missed appointments.",
         },
       ]}
       useCases={[

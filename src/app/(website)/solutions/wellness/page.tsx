@@ -21,71 +21,61 @@ export default function WellnessPage() {
       heroTitle={
         <>Wellness center management designed for a smooth customer experience.</>
       }
-      heroIntro="Fyncho gives wellness centers professional business software, online booking, and the tools to manage services, team schedules, customers, memberships, and payments — all in one place, with clear session lengths, multi-practitioner availability, and memberships that support ongoing visits."
+      heroIntro="Fyncho gives wellness centers professional business software, online booking, and the tools to manage services, team schedules, customers, memberships, and payments — all in one place."
       heroImage="/assets/admin-website/wellness-banner.png"
       heroImageAlt="Wellness center with calm treatment space and natural light"
       challenges={[
         {
-          title: "Coordinating different disciplines",
+          title: "Managing multiple team members",
           description:
-            "Therapists, nutritionists, and mindfulness practitioners each keep their own hours and service types, making one shared schedule essential.",
+            "Wellness centers may have team members offering different services and working at different times. Keeping availability, services, and appointments organized can become difficult to manage manually.",
         },
         {
-          title: "Explaining diverse services",
+          title: "Managing diverse services",
           description:
-            "Consultations, sessions, and classes vary in length and format, so clients need clear details before choosing what to book. Vague descriptions make it harder for newcomers to pick the right starting point.",
+            "Wellness businesses can offer a range of services with different durations and pricing. Keeping the service menu and booking information organized helps create a smoother customer experience.",
         },
         {
-          title: "Supporting ongoing programmes",
+          title: "Customer retention and regular visits",
           description:
-            "Wellness visits often form part of a longer plan, and keeping memberships, sessions, and visit history connected takes more than a diary. Missing that context makes it harder to guide a customer's progress.",
+            "Wellness customers often return regularly. Memberships and loyalty programs can encourage repeat visits while keeping customer and booking information organized.",
         },
         {
-          title: "Encouraging regular engagement",
+          title: "Professional online presence",
           description:
-            "Consistency matters for wellness outcomes, yet manual follow-up makes it hard to bring clients back at the right interval. Reminders and membership plans help turn a first visit into an ongoing routine.",
-        },
-        {
-          title: "Presenting a trustworthy presence",
-          description:
-            "Customers research a center's services and practitioners before booking, so a clear, professional online presence helps build confidence. Clear information makes the first step feel welcoming.",
-        },
-        {
-          title: "Keeping group and one-to-one bookings separate",
-          description:
-            "Classes, workshops, and private sessions often follow different capacity rules, and mixing them in one diary makes availability hard to communicate clearly.",
+            "Customers often explore a wellness business before booking. A professional online presence with clear services, business information, and booking options makes it easier to understand what you offer.",
         },
       ]}
       howFynchoHelps={[
         {
           title: "Online booking",
           description:
-            "Customers explore your disciplines and reserve a suitable session directly, without calling to check who is available. Bookings reflect each practitioner's real hours and services.",
-        },
-        {
-          title: "Service management",
-          description:
-            "Define each consultation, therapy, and class with descriptions, durations, and pricing so the programme is easy to navigate. Clients can compare options and choose what fits their goals.",
+            "Customers can explore your services and book directly with your wellness center, making it easy to schedule appointments whenever they need to.",
         },
         {
           title: "Team management",
           description:
-            "Manage every practitioner's availability, services, and schedule in one place to keep multi-discipline bookings accurate. Coordinators can see at a glance who is free for each type of session.",
+            "Manage your team members, availability, schedules, and services in one place to keep appointments organized.",
+        },
+        {
+          title: "Service management",
+          description:
+            "Define your services across different wellness disciplines with clear descriptions, durations, and pricing.",
         },
         {
           title: "Memberships & loyalty",
           description:
-            "Offer memberships and loyalty programs that support regular attendance and keep benefits attached to each customer profile. Your team can see a customer's plan whenever they book or check in.",
+            "Offer memberships and loyalty programs that encourage customers to return regularly and build lasting relationships with your wellness center.",
         },
         {
           title: "Customer management",
           description:
-            "Keep profiles and appointment history together so your team can follow each customer's progress across visits. Previous consultations and session notes stay connected to future bookings.",
+            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
         },
         {
-          title: "Payments & reporting",
+          title: "Payments",
           description:
-            "Collect online payments at checkout and follow revenue by discipline, practitioner, and time period from the dashboard. That gives you a clear view of which programmes clients return for.",
+            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
         },
       ]}
       useCases={[
