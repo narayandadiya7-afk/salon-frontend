@@ -70,22 +70,22 @@ export default function WaxingPage() {
         {
           title: "Team management",
           description:
-            "Manage your team members, availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings and keeps appointments organized.",
+            "Manage your waxing specialists, their availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings.",
         },
         {
           title: "Deposits & reminders",
           description:
-            "Require deposits as part of the booking process and send automatic reminders to help reduce unnecessary cancellations and missed appointments.",
+            "Require deposits as part of the booking process and send automatic reminders. This keeps your waxing schedule full and organized.",
         },
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
+            "Keep customer profiles and appointment history organized in one place. Your team can track each customer's waxing schedule for a consistent maintenance experience.",
         },
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Accept deposits and online payments at checkout. Track revenue by waxing service, specialist, and time period from the business dashboard.",
         },
       ]}
       useCases={[

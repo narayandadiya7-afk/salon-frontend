@@ -75,7 +75,7 @@ export default function MakeupArtistPage() {
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving you the information you need for a consistent experience.",
+            "Keep customer profiles and appointment history organized in one place. You'll know each customer's preferred looks for a consistent experience at every event.",
         },
         {
           title: "Gallery",
@@ -85,7 +85,7 @@ export default function MakeupArtistPage() {
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service and time period from your business dashboard for clear oversight.",
+            "Accept deposits and online payments at checkout. Track revenue by makeup service and time period from your business dashboard for clear oversight.",
         },
       ]}
       useCases={[

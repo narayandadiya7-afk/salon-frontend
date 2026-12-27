@@ -70,12 +70,12 @@ export default function FreelancersPage() {
         {
           title: "Deposits",
           description:
-            "Require deposits as part of the booking process to help confirm appointments. Deposits reduce unnecessary cancellations and protect your time.",
+            "Require deposits as part of the booking process to help confirm appointments. Deposits reduce unnecessary cancellations and protect your independent schedule.",
         },
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving you the information you need for a consistent experience.",
+            "Keep customer profiles and appointment history organized in one place. You'll have the information you need for a consistent experience with every returning customer.",
         },
         {
           title: "Payments",

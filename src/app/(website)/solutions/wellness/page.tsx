@@ -65,7 +65,7 @@ export default function WellnessPage() {
         {
           title: "Team management",
           description:
-            "Manage your team members, availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings and keeps appointments organized.",
+            "Manage your wellness practitioners, their availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings.",
         },
         {
           title: "Service management",
@@ -80,12 +80,12 @@ export default function WellnessPage() {
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
+            "Keep customer profiles and appointment history organized in one place. Your practitioners can see each customer's wellness history for a consistent session experience.",
         },
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Accept deposits and online payments at checkout. Track revenue by wellness service, practitioner, and time period from the business dashboard.",
         },
       ]}
       useCases={[

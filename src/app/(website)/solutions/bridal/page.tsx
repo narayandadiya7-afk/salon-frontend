@@ -75,7 +75,7 @@ export default function BridalPage() {
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
+            "Keep customer profiles and appointment history organized in one place. Your team can track each bride's appointments and preferences for a consistent wedding-day experience.",
         },
         {
           title: "Gallery",
@@ -85,7 +85,7 @@ export default function BridalPage() {
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Accept deposits and online payments at checkout. Track revenue by bridal service, team member, and time period from the business dashboard.",
         },
       ]}
       useCases={[

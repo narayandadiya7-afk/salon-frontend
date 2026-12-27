@@ -68,17 +68,17 @@ export default function SkincareePage() {
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
+            "Keep customer profiles and appointment history organized in one place. Your practitioners can track each customer's skin journey for a consistent facial experience.",
         },
         {
           title: "Team management",
           description:
-            "Manage your practitioners, availability, schedules, and services in one place. Coordinating bookings keeps appointments organized and your schedule balanced.",
+            "Manage your skincare practitioners, availability, schedules, and services in one place. Coordinating bookings keeps appointments organized and your schedule balanced.",
         },
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Accept deposits and online payments at checkout. Track revenue by facial service, practitioner, and time period from the business dashboard.",
         },
         {
           title: "Memberships",

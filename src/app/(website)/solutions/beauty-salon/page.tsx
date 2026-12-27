@@ -70,12 +70,12 @@ export default function BeautySalonPage() {
         {
           title: "Team management",
           description:
-            "Manage your team members, availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings and keeps appointments organized.",
+            "Manage your stylists and therapists, their availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings.",
         },
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need to provide a consistent experience.",
+            "Keep customer profiles and appointment history organized in one place. Your team can see each customer's favorite services for a consistent beauty experience.",
         },
         {
           title: "Memberships & loyalty",
@@ -85,7 +85,7 @@ export default function BeautySalonPage() {
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from the business dashboard.",
+            "Accept deposits and online payments at checkout. Track revenue by service, therapist, and time period from the business dashboard.",
         },
       ]}
       useCases={[

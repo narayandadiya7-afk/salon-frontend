@@ -75,7 +75,7 @@ export default function HairSalonPage() {
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
+            "Keep customer profiles and appointment history organized in one place. Your stylists can see each customer's hair history for a consistent cut and colour experience.",
         },
         {
           title: "Deposits & reminders",
@@ -85,7 +85,7 @@ export default function HairSalonPage() {
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Accept deposits and online payments at checkout. Track revenue by service, stylist, and time period from the business dashboard.",
         },
       ]}
       useCases={[

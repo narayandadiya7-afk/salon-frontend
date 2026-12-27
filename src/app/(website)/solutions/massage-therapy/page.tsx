@@ -70,22 +70,22 @@ export default function MassageTherapyPage() {
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving you the information you need for a consistent customer experience.",
+            "Keep customer profiles and appointment history organized in one place. Your practitioners can see each customer's session history for a consistent treatment experience.",
         },
         {
           title: "Team management",
           description:
-            "Manage your practitioners, their availability, schedules, and services in one place. Coordinating bookings keeps appointments organized and your schedule balanced.",
+            "Manage your massage practitioners, their availability, schedules, and services in one place. Coordinating bookings keeps appointments organized and your schedule balanced.",
         },
         {
           title: "Deposits & reminders",
           description:
-            "Require deposits as part of the booking process and send automatic reminders to help reduce unnecessary cancellations and missed appointments.",
+            "Require deposits as part of the booking process and send automatic reminders. This reduces no-shows and keeps your massage schedule organized.",
         },
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Accept deposits and online payments at checkout. Track revenue by treatment, practitioner, and time period from your business dashboard.",
         },
       ]}
       useCases={[

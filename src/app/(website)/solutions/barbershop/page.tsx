@@ -68,7 +68,7 @@ export default function BarbershopPage() {
         {
           title: "Deposits & reminders",
           description:
-            "Require deposits as part of the booking process and send automatic reminders to help reduce unnecessary cancellations and missed appointments.",
+            "Require deposits as part of the booking process and send automatic reminders. This reduces no-shows and keeps your barbershop schedule full.",
         },
         {
           title: "Loyalty",
@@ -78,12 +78,12 @@ export default function BarbershopPage() {
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need to provide a consistent experience.",
+            "Keep customer profiles and appointment history organized in one place. Your barbers can see each regular's preferences and past visits for a consistent chair experience.",
         },
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from the business dashboard.",
+            "Accept deposits and online payments at checkout. Track revenue by service, barber, and time period from the business dashboard.",
         },
       ]}
       useCases={[

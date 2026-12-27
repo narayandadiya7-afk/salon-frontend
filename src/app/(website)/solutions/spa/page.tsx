@@ -63,7 +63,7 @@ export default function SpaPage() {
         {
           title: "Team management",
           description:
-            "Manage your team members, availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings and keeps appointments organized.",
+            "Manage your spa therapists, their availability, schedules, and services in one place. Keeping everything coordinated avoids double-bookings.",
         },
         {
           title: "Service management",
@@ -78,12 +78,12 @@ export default function SpaPage() {
         {
           title: "Customer management",
           description:
-            "Keep customer profiles and appointment history organized in one place, giving your team the information they need for a consistent experience.",
+            "Keep customer profiles and appointment history organized in one place. Your team can track each guest's treatments for a consistent spa experience.",
         },
         {
           title: "Payments",
           description:
-            "Accept deposits and online payments at checkout. Track revenue by service, team member, and time period from your business dashboard.",
+            "Accept deposits and online payments at checkout. Track revenue by spa treatment, therapist, and time period from the business dashboard.",
         },
       ]}
       useCases={[
