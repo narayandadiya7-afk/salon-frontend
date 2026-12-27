@@ -46,7 +46,7 @@ export default function SkincareePage() {
         {
           title: "Practitioner-specific bookings",
           description:
-            "Clients often prefer a particular aesthetician or practitioner. Coordinating bookings with individual availability keeps treatments consistent.",
+            "Customers often prefer a particular aesthetician or practitioner. Coordinating bookings with individual availability keeps treatments consistent.",
         },
         {
           title: "Memberships for regular visits",

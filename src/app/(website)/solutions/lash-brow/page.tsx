@@ -103,7 +103,7 @@ export default function LashBrowPage() {
         "Clear service durations help customers choose the right appointment",
         "Deposits and reminders help keep your schedule organized",
         "Customers can explore treatments and book online at their convenience",
-        "A gallery of your work helps new clients book with confidence",
+        "A gallery of your work helps new customers book with confidence",
         "Team availability stays coordinated across fills and new sets",
         "Customer profiles and appointment history make repeat visits easier to manage",
         "Online payments and dashboard reporting keep revenue easy to follow",

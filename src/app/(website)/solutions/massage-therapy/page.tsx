@@ -48,12 +48,12 @@ export default function MassageTherapyPage() {
         {
           title: "Treatment duration planning",
           description:
-            "Swedish, deep tissue, sports, and hot stone massages all require different durations. Clear service times help clients choose the right treatment.",
+            "Swedish, deep tissue, sports, and hot stone massages all require different durations. Clear service times help customers choose the right treatment.",
         },
         {
           title: "Practitioner-specific bookings",
           description:
-            "Clients often prefer a particular therapist. Coordinating bookings with individual practitioner availability keeps appointments consistent and customers returning.",
+            "Customers often prefer a particular therapist. Coordinating bookings with individual practitioner availability keeps appointments consistent and customers returning.",
         },
       ]}
       howFynchoHelps={[
@@ -102,9 +102,9 @@ export default function MassageTherapyPage() {
         "Customers can book without interrupting your treatment schedule",
         "Manage services, practitioners, customers, appointments, and payments from one place",
         "Deposits and reminders help keep your appointment schedule organized",
-        "Clear durations and pricing help clients choose the right treatment",
+        "Clear durations and pricing help customers choose the right treatment",
         "Practitioner availability stays coordinated across solo and team schedules",
-        "Customer profiles and session history support a consistent experience for returning clients",
+        "Customer profiles and session history support a consistent experience for returning customers",
         "Online payments and deposits reduce admin between sessions",
         "Track revenue by treatment, practitioner, and time period in one dashboard",
       ]}

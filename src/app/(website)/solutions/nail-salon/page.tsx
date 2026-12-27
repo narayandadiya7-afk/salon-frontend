@@ -102,7 +102,7 @@ export default function NailSalonPage() {
         "Manage nail services, team schedules, customers, bookings, and payments from one place",
         "Customers can explore your work and book directly with your business",
         "Customer profiles and appointment history make repeat bookings easier to manage",
-        "Clear descriptions and durations help clients choose the right service",
+        "Clear descriptions and durations help customers choose the right service",
         "Team member-specific bookings keep the salon schedule balanced",
         "A gallery of your nail work helps new customers discover your style",
         "Deposits and online payments make checkout simple and dependable",

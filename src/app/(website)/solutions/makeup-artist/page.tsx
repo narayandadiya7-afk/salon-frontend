@@ -53,7 +53,7 @@ export default function MakeupArtistPage() {
         {
           title: "Portfolio presentation",
           description:
-            "Prospective clients review your makeup work before deciding to book. Showcasing your portfolio with clear examples helps customers book with confidence.",
+            "Prospective customers review your makeup work before deciding to book. Showcasing your portfolio with clear examples helps customers book with confidence.",
         },
       ]}
       howFynchoHelps={[
@@ -80,7 +80,7 @@ export default function MakeupArtistPage() {
         {
           title: "Gallery",
           description:
-            "Showcase your makeup work through your business gallery so potential customers can explore your work before booking. A portfolio builds trust with new clients.",
+            "Showcase your makeup work through your business gallery so potential customers can explore your work before booking. A portfolio builds trust with new customers.",
         },
         {
           title: "Payments",
@@ -103,7 +103,7 @@ export default function MakeupArtistPage() {
         "Customers can explore your work and book directly with your business",
         "Deposits and reminders help keep important appointments organized",
         "Clear descriptions, durations, and pricing remove back-and-forth before booking",
-        "Your portfolio gallery showcases your work to prospective clients",
+        "Your portfolio gallery showcases your work to prospective customers",
         "Customer profiles and appointment history support a consistent experience at every event",
         "Deposits and online payments help confirm bookings ahead of the day",
         "Track revenue by service and time period from the business dashboard",

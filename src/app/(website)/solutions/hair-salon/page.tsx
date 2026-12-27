@@ -102,7 +102,7 @@ export default function HairSalonPage() {
         "Customers can book services online while your team stays focused on their work",
         "Manage services, durations, stylists, customers, and appointments from one place",
         "Customer information and appointment history stay organized for returning customers",
-        "Clear durations and pricing help clients choose the right cut, colour, or treatment",
+        "Clear durations and pricing help customers choose the right cut, colour, or treatment",
         "Individual stylist availability keeps multi-stylist scheduling accurate",
         "Deposits and automated reminders help reduce no-shows on busy days",
         "Online payments at checkout keep the front desk moving smoothly",
