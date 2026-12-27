@@ -327,7 +327,7 @@ export function SolutionPageTemplate({
 
       <ClosingCta
         title="Ready to take your business online?"
-        description="Create your account, choose your unique business address, and manage bookings, customers, and daily operations from one connected platform."
+        description="Create your account, choose your unique business address, add your services and team, then bring your customers, bookings, appointments, and payments together in one connected platform."
         secondary={{ label: "View Pricing", to: "/pricing" }}
       />
     </SiteShell>

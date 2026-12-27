@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Menu, X, ChevronDown } from "lucide-react";
 
 const nav = [
@@ -55,7 +55,23 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [solutionsOpen, setSolutionsOpen] = useState(false);
   const [mobileSolutionsOpen, setMobileSolutionsOpen] = useState(false);
+  const [mobileNavInset, setMobileNavInset] = useState<number>();
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
+
+  useEffect(() => {
+    const updateMobileNavInset = () => {
+      const button = menuButtonRef.current;
+      if (!button) return;
+
+      const { left } = button.getBoundingClientRect();
+      setMobileNavInset(left);
+    };
+
+    updateMobileNavInset();
+    window.addEventListener("resize", updateMobileNavInset);
+    return () => window.removeEventListener("resize", updateMobileNavInset);
+  }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -77,6 +93,7 @@ export function SiteHeader() {
         <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-6">
           <div className="flex items-center gap-3">
             <button
+              ref={menuButtonRef}
               type="button"
               aria-label={open ? "Close navigation" : "Open navigation"}
               aria-expanded={open}
@@ -177,11 +194,20 @@ export function SiteHeader() {
         </div>
       </header>
 
-      {/* Full-screen mobile navigation overlay (slides in from the left) */}
+      {/* Backdrop dims the page behind the mobile drawer */ } 
+      {open && (
+        <div
+          className="fixed inset-0 z-40 bg-black/50 transition-opacity duration-300 min-[1200px]:hidden"
+          onClick={() => setOpen(false)}
+          aria-hidden="true"
+        />
+      )}
+
+      {/* Professional side drawer — slides in from the left */ }
       <div
         id="mobile-nav-overlay"
         className={
-          "fixed bottom-0 left-0 right-0 top-16 z-40 flex flex-col overflow-hidden overscroll-contain bg-background transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform min-[1200px]:hidden " +
+          "fixed top-16 left-0 bottom-0 z-50 flex flex-col overflow-hidden overscroll-contain bg-background border-r border-line shadow-card transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform w-[280px] sm:w-[320px] min-[1200px]:hidden " +
           (open ? "translate-x-0" : "-translate-x-full")
         }
         role="dialog"
@@ -189,7 +215,10 @@ export function SiteHeader() {
         aria-label="Navigation menu"
         aria-hidden={!open}
       >
-        <nav className="flex min-h-0 flex-1 flex-col justify-start overflow-y-auto overscroll-contain px-6 py-6 sm:py-8">
+        <nav
+          className="flex min-h-0 flex-1 flex-col justify-start overflow-y-auto overscroll-contain py-6 sm:py-8"
+          style={mobileNavInset === undefined ? undefined : { paddingInline: mobileNavInset }}
+        >
           <ul className="flex flex-col gap-2 sm:gap-3">
             {nav.map((item, index) => {
               if (item.to === "/solutions") {
