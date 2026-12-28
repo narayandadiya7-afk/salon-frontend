@@ -111,7 +111,7 @@ function SectionIntro({
     <div className="min-[1201px]:max-w-2xl">
       <span className="rule-brass mb-5" />
       <p className="eyebrow">{eyebrow}</p>
-      <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">{title}</h2>
+      <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">{title}</h2>
       {description && (
         <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">
           {description}
@@ -285,7 +285,7 @@ export function SolutionPageTemplate({
             />
             <Link
               href="/features"
-              className="group inline-flex shrink-0 items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
+              className="group inline-flex shrink-0 items-center gap-2 whitespace-nowrap text-xs font-semibold uppercase tracking-[0.14em] text-brass-soft transition-colors hover:text-brass"
             >
               Explore all features
               <span className="transition-transform duration-300 group-hover:translate-x-1">

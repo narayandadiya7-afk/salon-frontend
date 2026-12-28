@@ -132,7 +132,7 @@ function SectionIntro({
       <span className="rule-brass mb-5" />
       <p className="eyebrow">{eyebrow}</p>
 
-      <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">{title}</h2>
+      <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">{title}</h2>
 
       {description && (
         <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">
@@ -220,7 +220,7 @@ export default function ContactPage() {
                               {channel.value}
                             </span>
 
-                            <span className="mt-2 block font-mono text-[10px] uppercase tracking-[0.2em] text-primary-foreground/45">
+                            <span className="mt-2 block text-[11px] font-semibold uppercase tracking-[0.16em] text-primary-foreground/55">
                               {channel.action}
                             </span>
                           </span>
@@ -236,7 +236,7 @@ export default function ContactPage() {
                 )}
 
                 {CONTACT.responseTime && (
-                  <p className="mt-5 font-mono text-[11px] leading-relaxed text-primary-foreground/50">
+                  <p className="mt-5 text-xs leading-relaxed text-primary-foreground/60">
                     {CONTACT.responseTime}
                   </p>
                 )}
@@ -257,7 +257,7 @@ export default function ContactPage() {
                         </span>
 
                         <span className="min-w-0 flex-1">
-                          <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
+                          <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
                             {channel.label}
                           </span>
 

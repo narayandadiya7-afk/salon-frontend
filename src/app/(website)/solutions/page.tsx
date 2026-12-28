@@ -253,7 +253,7 @@ function SectionImageCard({
         <figcaption className="flex min-h-24 items-end gap-4 border-t border-line bg-primary px-5 py-4 text-primary-foreground sm:px-7">
           <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
           <div className="min-w-0 flex-1">
-            <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
               {label}
             </p>
             <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">
@@ -285,7 +285,7 @@ function SolutionCard({ item, group }: { item: Solution; group: string }) {
 
       <div className="flex items-start justify-between gap-3 border-t border-primary-foreground/10 px-5 py-5">
         <div className="min-w-0">
-          <p className="font-mono text-[9px] uppercase tracking-[0.16em] text-brass">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-brass">
             {group}
           </p>
           <h3 className="mt-1 font-display text-xl leading-tight text-primary-foreground">

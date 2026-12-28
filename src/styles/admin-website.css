@@ -1,7 +1,9 @@
 /*
- * Avivane design system — warm cream, ink, brass.
- * Ported from the admin-website reference project.
- * Display: Cormorant Garamond. Sans: Manrope. Mono: JetBrains Mono.
+ * Avivane design system — calm matte stone, soft graphite, muted bronze.
+ * Display / Headings: Plus Jakarta Sans (clean, sharp geometric sans).
+ * Body / UI / Nav / Descriptions: Inter (maximum cross-OS legibility).
+ * Mono (URLs & step numerals only): JetBrains Mono.
+ * Fonts are loaded via next/font/google in src/app/layout.tsx.
  *
  * NOTE: this file is its own Tailwind entry (like the reference styles.css),
  * so its @theme / @utility / @custom-variant directives actually compile.
@@ -30,9 +32,9 @@
 }
 
 @theme inline {
-  --font-display: "Cormorant Garamond", Georgia, serif;
-  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-display: var(--font-plus-jakarta, "Plus Jakarta Sans"), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter, "Inter"), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono, "JetBrains Mono"), ui-monospace, monospace;
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -65,8 +67,8 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --shadow-lift: 0 30px 60px -30px oklch(0.24 0.012 60 / 0.35);
-  --shadow-card: 0 24px 48px -28px oklch(0.24 0.012 60 / 0.4);
+  --shadow-lift: 0 24px 48px -24px rgb(17 19 24 / 0.14);
+  --shadow-card: 0 8px 24px -12px rgb(17 19 24 / 0.08);
 }
 
 /* Card grids switch to two columns at 1200px and below, keeping their
@@ -76,6 +78,12 @@
 }
 
 html .avivane-site {
+  /* Explicit runtime font variables scoped to the marketing site so they are
+     never clobbered by globals.css chunk order or Tailwind @layer theme. */
+  --font-display: var(--font-plus-jakarta, "Plus Jakarta Sans"), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter, "Inter"), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono, "JetBrains Mono"), ui-monospace, monospace;
+
   --radius: 0.75rem;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -83,30 +91,46 @@ html .avivane-site {
   --radius-xl: calc(var(--radius) + 4px);
   --radius-2xl: calc(var(--radius) + 8px);
   --radius-3xl: calc(var(--radius) + 12px);
-  --background: oklch(0.968 0.014 85);
-  --foreground: oklch(0.245 0.012 62);
-  --surface: oklch(0.99 0.007 88);
-  --card: oklch(0.99 0.007 88);
-  --card-foreground: oklch(0.245 0.012 62);
-  --popover: oklch(0.99 0.007 88);
-  --popover-foreground: oklch(0.245 0.012 62);
-  --primary: oklch(0.245 0.012 62);
-  --primary-foreground: oklch(0.968 0.014 85);
-  --secondary: oklch(0.94 0.014 84);
-  --secondary-foreground: oklch(0.245 0.012 62);
-  --muted: oklch(0.94 0.014 84);
-  --muted-foreground: oklch(0.5 0.017 66);
-  --accent: oklch(0.6 0.093 72);
-  --accent-foreground: oklch(0.99 0.007 88);
-  --brass: oklch(0.6 0.093 72);
-  --brass-soft: oklch(0.42 0.065 68);
-  --line: oklch(0.245 0.012 62 / 0.1);
-  --border: oklch(0.245 0.012 62 / 0.1);
-  --input: oklch(0.245 0.012 62 / 0.14);
-  --ring: oklch(0.6 0.093 72);
-  --destructive: oklch(0.55 0.19 27);
-  --destructive-foreground: oklch(0.99 0.007 88);
-  --success: oklch(0.58 0.12 155);
+  /* Calm matte stone palette — eliminates bright white glare & jet-black
+     halation while harmonizing with warm salon photography. */
+  --background: #EAE8E4;
+  --foreground: #2A2927;
+  --surface: #F3F2EF;
+  --card: #F3F2EF;
+  --card-foreground: #2A2927;
+  --popover: #F3F2EF;
+  --popover-foreground: #2A2927;
+  --primary: #2A2927;
+  --primary-foreground: #F3F2EF;
+  --secondary: #E2DFDA;
+  --secondary-foreground: #2A2927;
+  --muted: #E2DFDA;
+  --muted-foreground: #5A5854;
+  --accent: #856038;
+  --accent-foreground: #F3F2EF;
+  --brass: #856038;
+  --brass-soft: #664728;
+  --line: rgb(42 41 39 / 0.11);
+  --border: rgb(42 41 39 / 0.11);
+  --input: rgb(42 41 39 / 0.16);
+  --ring: #856038;
+  --destructive: #C53030;
+  --destructive-foreground: #F3F2EF;
+  --success: #2F6F4E;
+}
+
+/* Soft muted champagne accent on dark graphite surfaces (.bg-primary) for
+   comfortable AAA contrast (7.37:1). Reset back inside nested light surfaces. */
+.avivane-site .bg-primary {
+  --brass: #D4B483;
+  --accent-foreground: #2A2927;
+}
+
+.avivane-site .bg-primary .bg-background,
+.avivane-site .bg-primary .bg-surface,
+.avivane-site .bg-primary .bg-card {
+  --brass: #856038;
+  --accent-foreground: #F3F2EF;
 }
 
 @keyframes rise {
@@ -131,8 +155,8 @@ html .avivane-site {
 }
 
 @keyframes image-settle {
-  from { transform: scale(1.06); filter: saturate(0.72); }
-  to { transform: scale(1); filter: saturate(0.92); }
+  from { transform: scale(1.03); }
+  to { transform: scale(1); }
 }
 
 @keyframes marquee {
@@ -197,10 +221,11 @@ html .avivane-site {
 }
 
 @utility eyebrow {
-  font-family: var(--font-mono);
-  font-size: 11px;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.16em;
   color: var(--brass);
 }
 
@@ -227,7 +252,7 @@ html .avivane-site {
   &:hover {
     transform: translateY(-4px);
     border-color: color-mix(in oklab, var(--brass) 42%, transparent);
-    box-shadow: 0 28px 54px -34px oklch(0.24 0.012 60 / 0.5);
+    box-shadow: 0 24px 48px -28px rgb(17 19 24 / 0.22);
   }
 
   &:hover::before {
@@ -262,15 +287,19 @@ html .avivane-site {
 }
 
 @utility banner-image {
-  animation: image-settle 1.8s cubic-bezier(0.22, 1, 0.36, 1) both;
-  filter: saturate(0.9) contrast(1.03);
+  animation: image-settle 1.4s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 @utility banner-shade {
   background:
-    linear-gradient(90deg, color-mix(in oklab, var(--foreground) 82%, transparent) 0%, color-mix(in oklab, var(--foreground) 68%, transparent) 55%, color-mix(in oklab, var(--foreground) 64%, transparent) 100%),
-    linear-gradient(0deg, color-mix(in oklab, var(--foreground) 60%, transparent) 0%, transparent 55%),
-    linear-gradient(180deg, color-mix(in oklab, var(--foreground) 38%, transparent) 0%, transparent 30%);
+    linear-gradient(
+      90deg,
+      rgb(15 14 13 / 0.80) 0%,
+      rgb(15 14 13 / 0.56) 48%,
+      rgb(15 14 13 / 0.22) 100%
+    ),
+    linear-gradient(0deg, rgb(15 14 13 / 0.55) 0%, transparent 45%),
+    linear-gradient(180deg, rgb(15 14 13 / 0.32) 0%, transparent 28%);
 }
 
 /* ── Motion layer ───────────────────────────────────────────────────── */
@@ -355,8 +384,8 @@ html .avivane-site {
 @media (max-width: 639px) {
   .banner-shade {
     background:
-      linear-gradient(90deg, color-mix(in oklab, var(--foreground) 78%, transparent), color-mix(in oklab, var(--foreground) 68%, transparent)),
-      linear-gradient(0deg, color-mix(in oklab, var(--foreground) 70%, transparent) 0%, transparent 70%);
+      linear-gradient(90deg, rgb(15 14 13 / 0.78), rgb(15 14 13 / 0.52)),
+      linear-gradient(0deg, rgb(15 14 13 / 0.65) 0%, transparent 65%);
   }
 
   .btn-shine::after {
@@ -403,27 +432,70 @@ html .avivane-site {
   }
 }
 
+/* ── Unlayered typography & Ant Design cascade overrides ─────────────
+   ThemeContext wraps marketing routes in Ant Design <App> (.ant-app), whose
+   UNLAYERED CSS injects `font-family: "LexendRegular"` and `font-size: 13px`.
+   Declaring the site's fonts unlayered + scoped to .avivane-site ensures
+   EVERY header link, heading, card, description, button, input, and footer
+   element renders with Plus Jakarta Sans + Inter cleanly and sharply.
+   Native font smoothing (`auto`) preserves crisp Windows ClearType rendering.
+   ──────────────────────────────────────────────────────────────────── */
+.avivane-site {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: auto;
+  -moz-osx-font-smoothing: auto;
+}
+
+.avivane-site button,
+.avivane-site input,
+.avivane-site select,
+.avivane-site textarea {
+  font-family: inherit;
+}
+
+.avivane-site .font-sans {
+  font-family: var(--font-sans);
+}
+
+.avivane-site .font-display {
+  font-family: var(--font-display);
+}
+
+.avivane-site .font-mono {
+  font-family: var(--font-mono);
+}
+
+.avivane-site h1:not(.font-sans):not(.font-mono),
+.avivane-site h2:not(.font-sans):not(.font-mono) {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-variation-settings: normal;
+}
+
+.avivane-site h3:not(.font-sans):not(.font-mono) {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  font-variation-settings: normal;
+}
+
+/* Keep display accent words sharp & upright (avoid faux-italic blur). */
+.avivane-site h1 em,
+.avivane-site h2 em,
+.avivane-site .font-display em {
+  font-style: normal;
+  font-variation-settings: normal;
+}
+
 /* ── Scoped base styles (Avivane site only) ─────────────────────────── */
 @layer base {
-  .avivane-site {
-    background-color: var(--background);
-    color: var(--foreground);
-    font-family: var(--font-sans);
-    font-size: 1rem;
-    line-height: 1.5;
-    -webkit-font-smoothing: antialiased;
-  }
-
   .avivane-site * {
     border-color: var(--line);
-  }
-
-  .avivane-site h1,
-  .avivane-site h2,
-  .avivane-site h3 {
-    font-family: var(--font-display);
-    font-weight: 500;
-    letter-spacing: -0.015em;
   }
 }
 

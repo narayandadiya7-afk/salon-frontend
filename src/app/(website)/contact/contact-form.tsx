@@ -40,7 +40,7 @@ const FIELD_CLASS =
   "mt-2 w-full rounded-xl bg-background px-4 py-3 text-sm outline-none ring-1 ring-line transition-shadow focus:ring-2 focus:ring-brass";
 
 const LABEL_CLASS =
-  "font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground";
+  "text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground";
 
 const WHATSAPP_MESSAGE = "Hello Fyncho, I would like to know more.";
 
@@ -345,7 +345,7 @@ export function ContactForm() {
         )}
       </button>
 
-      <p className="mt-4 text-center font-mono text-[11px] leading-relaxed text-muted-foreground">
+      <p className="mt-4 text-center text-xs leading-relaxed text-muted-foreground">
         No account needed. We only use your details to reply to you.
       </p>
     </form>

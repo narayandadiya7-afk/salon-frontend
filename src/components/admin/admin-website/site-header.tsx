@@ -3,7 +3,29 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
-import { Menu, X, ChevronDown } from "lucide-react";
+import {
+  Menu,
+  X,
+  ChevronDown,
+  ChevronRight,
+  Sparkles,
+  LayoutGrid,
+  CreditCard,
+  ListChecks,
+  MessageSquareQuote,
+  Info,
+  Mail,
+} from "lucide-react";
+
+const navIcons: Record<string, typeof Sparkles> = {
+  "/features": Sparkles,
+  "/solutions": LayoutGrid,
+  "/pricing": CreditCard,
+  "/how-it-works": ListChecks,
+  "/customers": MessageSquareQuote,
+  "/about": Info,
+  "/contact": Mail,
+};
 
 const nav = [
   { to: "/features", label: "Features" },
@@ -89,7 +111,7 @@ export function SiteHeader() {
 
   return (
     <>
-      <header className="sticky top-0 left-0 right-0 z-50 h-16 border-b border-line bg-background shadow-card">
+      <header className="sticky top-0 left-0 right-0 z-50 h-16 border-b border-line bg-surface shadow-[0_4px_20px_-14px_rgb(17_19_24/0.12)]">
         <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-6">
           <div className="flex items-center gap-3">
             <button
@@ -104,14 +126,14 @@ export function SiteHeader() {
               {open ? <X className="size-4 sm:size-4" /> : <Menu className="size-4 sm:size-4" />}
             </button>
             <Link href="/" className={"flex items-baseline gap-3" + (isActive(pathname, "/") ? " active" : "")}>
-              <span className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">Fyncho</span>
-              <span className="hidden font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground md:inline">
+              <span className="font-display text-2xl font-semibold tracking-tight sm:text-[1.75rem]">Fyncho</span>
+              <span className="hidden text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground md:inline">
                 beauty &amp; wellness
               </span>
             </Link>
           </div>
 
-          <nav className="hidden items-center gap-7 text-sm text-muted-foreground min-[1200px]:flex">
+          <nav className="hidden items-center gap-7 text-sm font-medium text-foreground/75 min-[1200px]:flex">
             {nav.map((item) =>
               item.to === "/solutions" ? (
                 <div
@@ -129,22 +151,22 @@ export function SiteHeader() {
 
                   {solutionsOpen && (
                     <div
-                      className="absolute left-1/2 top-full z-50 w-[580px] -translate-x-1/2 pt-3"
+                      className="absolute left-1/2 top-full z-50 w-[680px] -translate-x-1/2 pt-3"
                       onMouseEnter={() => setSolutionsOpen(true)}
                     >
-                      <div className="rounded-2xl border border-line bg-background p-6 shadow-lift">
-                        <div className="grid grid-cols-3 gap-6">
+                      <div className="rounded-2xl border border-line bg-surface p-6 shadow-lift">
+                        <div className="grid grid-cols-3 gap-7">
                           {solutionsGroups.map((group) => (
                             <div key={group.title}>
-                              <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.18em] text-brass">
+                              <p className="mb-3 whitespace-nowrap text-[11px] font-semibold uppercase tracking-[0.16em] text-brass">
                                 {group.title}
                               </p>
-                              <ul className="space-y-1.5">
+                              <ul className="space-y-2">
                                 {group.links.map((link) => (
                                   <li key={link.to}>
                                     <Link
                                       href={link.to}
-                                      className="block text-xs text-muted-foreground transition-colors hover:text-foreground"
+                                      className="block text-sm font-normal text-foreground/80 transition-colors hover:text-foreground"
                                       onClick={() => setSolutionsOpen(false)}
                                     >
                                       {link.label}
@@ -158,7 +180,7 @@ export function SiteHeader() {
                         <div className="mt-5 border-t border-line pt-4">
                           <Link
                             href="/solutions"
-                            className="group inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-brass-soft transition-colors hover:text-brass"
+                            className="group inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-brass-soft transition-colors hover:text-brass"
                             onClick={() => setSolutionsOpen(false)}
                           >
                             View all solutions
@@ -203,11 +225,11 @@ export function SiteHeader() {
         />
       )}
 
-      {/* Professional side drawer — slides in from the left */ }
+      {/* Professional side drawer — slides in from the left */}
       <div
         id="mobile-nav-overlay"
         className={
-          "fixed top-16 left-0 bottom-0 z-50 flex flex-col overflow-hidden overscroll-contain bg-background border-r border-line shadow-card transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform w-[280px] sm:w-[320px] min-[1200px]:hidden " +
+          "fixed top-16 left-0 bottom-0 z-50 flex w-[300px] flex-col overflow-hidden overscroll-contain border-r border-line bg-surface shadow-[12px_0_40px_-16px_rgb(17_19_24/0.22)] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform sm:w-[340px] min-[1200px]:hidden " +
           (open ? "translate-x-0" : "-translate-x-full")
         }
         role="dialog"
@@ -215,66 +237,115 @@ export function SiteHeader() {
         aria-label="Navigation menu"
         aria-hidden={!open}
       >
-        <nav
-          className="flex min-h-0 flex-1 flex-col justify-start overflow-y-auto overscroll-contain py-6 sm:py-8"
-          style={mobileNavInset === undefined ? undefined : { paddingInline: mobileNavInset }}
+        <div
+          className="flex shrink-0 items-center justify-between border-b border-line py-3.5"
+          style={mobileNavInset === undefined ? { paddingInline: "1.25rem" } : { paddingInline: mobileNavInset }}
         >
-          <ul className="flex flex-col gap-2 sm:gap-3">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+            Menu
+          </p>
+          <span className="rounded-full bg-brass/10 px-2.5 py-0.5 text-[11px] font-semibold text-brass">
+            Fyncho
+          </span>
+        </div>
+
+        <nav
+          className="flex min-h-0 flex-1 flex-col justify-start overflow-y-auto overscroll-contain py-4"
+          style={mobileNavInset === undefined ? { paddingInline: "1.25rem" } : { paddingInline: mobileNavInset }}
+        >
+          <ul className="-mx-2.5 flex flex-col gap-1">
             {nav.map((item, index) => {
+              const Icon = navIcons[item.to] ?? Sparkles;
+              const active = isActive(pathname, item.to);
+
               if (item.to === "/solutions") {
                 return (
                   <li
                     key={item.to}
                     className={
-                      "transition-all duration-600 ease-out " +
-                      (open ? "translate-x-0 opacity-100" : "-translate-x-4 opacity-0")
+                      "transition-all duration-300 ease-out " +
+                      (open ? "translate-x-0 opacity-100" : "-translate-x-3 opacity-0")
                     }
-                    style={{ transitionDelay: open ? `${index * 60 + 80}ms` : "0ms" }}
+                    style={{ transitionDelay: open ? `${index * 30 + 40}ms` : "0ms" }}
                   >
                     <button
                       type="button"
                       onClick={() => setMobileSolutionsOpen((v) => !v)}
                       aria-expanded={mobileSolutionsOpen}
-                      className="flex w-full items-center justify-between rounded-2xl py-2 text-left font-display text-2xl font-medium tracking-tight text-foreground transition-colors hover:text-brass sm:py-2.5 sm:text-3xl"
+                      className={
+                        "group flex w-full items-center justify-between rounded-xl px-2.5 py-2.5 text-left text-[15px] font-medium transition-colors " +
+                        (active || mobileSolutionsOpen
+                          ? "bg-background text-foreground"
+                          : "text-foreground/85 hover:bg-background hover:text-foreground")
+                      }
                     >
-                      <span>{item.label}</span>
+                      <span className="flex items-center gap-3">
+                        <span
+                          className={
+                            "flex size-8 shrink-0 items-center justify-center rounded-lg border transition-colors " +
+                            (active || mobileSolutionsOpen
+                              ? "border-brass/30 bg-brass/10 text-brass"
+                              : "border-line bg-surface text-muted-foreground group-hover:text-foreground")
+                          }
+                        >
+                          <Icon className="size-4" strokeWidth={1.75} aria-hidden="true" />
+                        </span>
+                        <span>{item.label}</span>
+                      </span>
                       <ChevronDown
-                        className={"size-5 transition-transform duration-200 " + (mobileSolutionsOpen ? "rotate-180" : "")}
+                        className={
+                          "size-4 text-muted-foreground transition-transform duration-200 " +
+                          (mobileSolutionsOpen ? "rotate-180 text-brass" : "")
+                        }
                       />
                     </button>
 
                     {mobileSolutionsOpen && (
-                      <div className="mt-3 space-y-5 rounded-2xl bg-surface/70 p-5 sm:p-6">
-                        {solutionsGroups.map((group) => (
-                          <div key={group.title}>
-                            <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.18em] text-brass">
+                      <div className="mx-2.5 mt-2 space-y-4 rounded-xl border border-line bg-background/80 p-3.5">
+                        {solutionsGroups.map((group, groupIndex) => (
+                          <div
+                            key={group.title}
+                            className={groupIndex > 0 ? "border-t border-line pt-3.5" : ""}
+                          >
+                            <p className="mb-1.5 px-2.5 text-[10.5px] font-semibold uppercase tracking-[0.15em] text-brass">
                               {group.title}
                             </p>
-                            <ul className="space-y-1.5">
-                              {group.links.map((link) => (
-                                <li key={link.to}>
-                                  <Link
-                                    href={link.to}
-                                    onClick={() => setOpen(false)}
-                                    className="block rounded-lg px-3 py-2 text-base text-muted-foreground transition-colors hover:bg-background hover:text-foreground"
-                                  >
-                                    {link.label}
-                                  </Link>
-                                </li>
-                              ))}
+                            <ul className="space-y-0.5">
+                              {group.links.map((link) => {
+                                const linkActive = isActive(pathname, link.to);
+                                return (
+                                  <li key={link.to}>
+                                    <Link
+                                      href={link.to}
+                                      onClick={() => setOpen(false)}
+                                      className={
+                                        "block rounded-lg px-2.5 py-2 text-[13.5px] transition-colors " +
+                                        (linkActive
+                                          ? "bg-brass/10 font-medium text-brass"
+                                          : "text-foreground/75 hover:bg-surface hover:text-foreground")
+                                      }
+                                    >
+                                      {link.label}
+                                    </Link>
+                                  </li>
+                                );
+                              })}
                             </ul>
                           </div>
                         ))}
-                        <Link
-                          href="/solutions"
-                          onClick={() => setOpen(false)}
-                          className="group inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-brass-soft transition-colors hover:text-brass"
-                        >
-                          View all solutions
-                          <span className="transition-transform duration-300 group-hover:translate-x-1">
-                            &rarr;
-                          </span>
-                        </Link>
+                        <div className="border-t border-line pt-3">
+                          <Link
+                            href="/solutions"
+                            onClick={() => setOpen(false)}
+                            className="group flex items-center justify-between rounded-lg bg-surface px-3 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-brass-soft ring-1 ring-line transition-colors hover:border-brass/40 hover:text-brass"
+                          >
+                            <span>View all solutions</span>
+                            <ChevronRight
+                              className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
+                              aria-hidden="true"
+                            />
+                          </Link>
+                        </div>
                       </div>
                     )}
                   </li>
@@ -285,22 +356,32 @@ export function SiteHeader() {
                 <li
                   key={item.to}
                   className={
-                    "transition-all duration-600 ease-out " +
-                    (open ? "translate-x-0 opacity-100" : "-translate-x-4 opacity-0")
+                    "transition-all duration-300 ease-out " +
+                    (open ? "translate-x-0 opacity-100" : "-translate-x-3 opacity-0")
                   }
-                  style={{ transitionDelay: open ? `${index * 60 + 80}ms` : "0ms" }}
+                  style={{ transitionDelay: open ? `${index * 30 + 40}ms` : "0ms" }}
                 >
                   <Link
                     href={item.to}
                     onClick={() => setOpen(false)}
                     className={
-                      "block rounded-2xl py-2 font-display text-2xl font-medium tracking-tight transition-colors sm:py-2.5 sm:text-3xl " +
-                      (isActive(pathname, item.to)
-                        ? "text-brass"
-                        : "text-foreground hover:text-brass")
+                      "group flex items-center gap-3 rounded-xl px-2.5 py-2.5 text-[15px] font-medium transition-colors " +
+                      (active
+                        ? "bg-brass/10 text-brass"
+                        : "text-foreground/85 hover:bg-background hover:text-foreground")
                     }
                   >
-                    {item.label}
+                    <span
+                      className={
+                        "flex size-8 shrink-0 items-center justify-center rounded-lg border transition-colors " +
+                        (active
+                          ? "border-brass/30 bg-surface text-brass"
+                          : "border-line bg-surface text-muted-foreground group-hover:text-foreground")
+                      }
+                    >
+                      <Icon className="size-4" strokeWidth={1.75} aria-hidden="true" />
+                    </span>
+                    <span>{item.label}</span>
                   </Link>
                 </li>
               );
@@ -308,18 +389,21 @@ export function SiteHeader() {
           </ul>
         </nav>
 
-        <div className="flex shrink-0 flex-col gap-3 border-t border-line px-6 pt-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] min-[1200px]:hidden">
+        <div
+          className="flex shrink-0 flex-col gap-3 border-t border-line bg-background/60 pt-4 pb-[calc(1rem+env(safe-area-inset-bottom))] min-[1200px]:hidden"
+          style={mobileNavInset === undefined ? { paddingInline: "1.25rem" } : { paddingInline: mobileNavInset }}
+        >
           {/* Below 640px the header CTA is hidden, so it lives here instead. */}
-          <div className="flex flex-col gap-3 sm:hidden">
+          <div className="flex flex-col gap-2 sm:hidden">
             <Link
               href="/register"
               onClick={() => setOpen(false)}
-              className="block rounded-full bg-primary px-5 py-2.5 text-center text-sm font-semibold text-primary-foreground transition-all duration-300 hover:bg-brass-soft"
+              className="block rounded-full bg-primary px-5 py-2.5 text-center text-sm font-semibold text-primary-foreground transition-colors hover:bg-brass-soft"
             >
               Get Your Business Software
             </Link>
           </div>
-          <p className="mt-1 text-center font-mono text-[9px] uppercase tracking-[0.2em] text-muted-foreground/60">
+          <p className="text-center text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">
             Fyncho &middot; beauty &amp; wellness
           </p>
         </div>

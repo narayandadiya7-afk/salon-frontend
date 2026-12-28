@@ -92,7 +92,7 @@ function SectionIntro({
       <span className="rule-brass mb-5" />
       <p className="eyebrow">{eyebrow}</p>
 
-      <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">{title}</h2>
+      <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">{title}</h2>
 
       {description && (
         <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">
@@ -136,10 +136,10 @@ function ImagePromptPlaceholder({ image }: { image: AboutImage }) {
   return (
     <div className="flex min-h-72 w-full flex-col justify-between gap-5 bg-primary p-6 text-primary-foreground sm:min-h-80 sm:p-8">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
           Image prompt
         </p>
-        <span className="rounded-full border border-brass/30 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
+        <span className="rounded-full border border-brass/30 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-brass">
           Awaiting generation
         </span>
       </div>
@@ -148,7 +148,7 @@ function ImagePromptPlaceholder({ image }: { image: AboutImage }) {
         {image.prompt}
       </p>
 
-      <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-primary-foreground/45">
+      <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-primary-foreground/55">
         {image.src}
       </p>
     </div>
@@ -185,7 +185,7 @@ function SectionImageCard({
       <figcaption className="flex min-h-24 items-end gap-4 border-t border-primary-foreground/15 bg-primary px-5 py-4 text-primary-foreground sm:px-7">
         <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
         <div className="min-w-0 flex-1">
-          <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
             {image.label}
           </p>
           <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">

@@ -77,7 +77,7 @@ export default function ResourcesPage() {
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
           {groups.map((g) => (
             <div key={g.title} className="card-lux p-8">
-              <h2 className="font-mono text-[11px] uppercase tracking-[0.2em] text-brass">
+              <h2 className="font-sans text-[11px] font-semibold uppercase tracking-[0.16em] text-brass">
                 {g.title}
               </h2>
               <ul className="mt-6 space-y-4">
@@ -89,7 +89,7 @@ export default function ResourcesPage() {
                     <span className="font-display text-xl leading-snug transition-colors duration-300 group-hover:text-brass-soft">
                       {item}
                     </span>
-                    <span className="mt-2 font-mono text-xs text-brass opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                    <span className="mt-2 text-xs font-semibold text-brass opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                       →
                     </span>
                   </li>

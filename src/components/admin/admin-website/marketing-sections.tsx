@@ -48,7 +48,7 @@ export function SectionHeading({
     <div className={width}>
       <span className={align === "center" ? "rule-brass mx-auto mb-5" : "rule-brass mb-5"} />
       <p className="eyebrow">{eyebrow}</p>
-      <h2 className={`mt-4 text-4xl leading-[1.02] sm:text-5xl ${headingWrap}`}>
+      <h2 className={`mt-4 text-3xl leading-[1.14] sm:text-[2.5rem] ${headingWrap}`}>
         {title}
       </h2>
       {description && (
@@ -77,7 +77,7 @@ export function MetricBand({
             (index % 4 !== 0 ? "lg:border-l " : "")
           }
         >
-          <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
+          <dt className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
             {item.label}
           </dt>
           <dd className="mt-4 font-display text-5xl leading-none transition-colors duration-300 group-hover:text-brass-soft sm:text-6xl">
@@ -108,7 +108,7 @@ export function ClosingCta({
       <div className="relative mx-auto max-w-4xl px-6 text-center">
         <span className="rule-brass mx-auto mb-6" />
         <p className="eyebrow">Your business, ready for what is next</p>
-        <h2 className="mt-5 font-display text-5xl leading-[0.98] text-balance text-primary-foreground sm:text-6xl">
+        <h2 className="mt-5 font-display text-3xl leading-[1.12] text-balance text-primary-foreground sm:text-[2.75rem]">
           {title}
         </h2>
         <p className="mx-auto mt-6 max-w-[58ch] text-lg leading-relaxed text-pretty text-primary-foreground/70">

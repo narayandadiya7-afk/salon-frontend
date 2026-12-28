@@ -103,10 +103,10 @@ export function HeroShell({
       <div className="relative mx-auto flex w-full max-w-7xl flex-1 flex-col px-6 py-6">
         <div className="flex flex-1 flex-col border border-primary-foreground/15 px-4 pb-4 pt-6 sm:px-4 sm:pb-8 lg:px-6">
           <div className="anim-rise flex items-center justify-between border-b border-primary-foreground/20 pb-5">
-            <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-primary-foreground/70">
+            <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-primary-foreground/75">
               Fyncho <span className="mx-2 text-brass">/</span> {eyebrow}
             </p>
-            <p className="hidden font-mono text-[10px] uppercase tracking-[0.22em] text-primary-foreground/50 sm:block">
+            <p className="hidden text-[11px] font-medium uppercase tracking-[0.18em] text-primary-foreground/60 sm:block">
               {topRight}
             </p>
           </div>
@@ -134,13 +134,13 @@ export function HeroPanel({ title, badge, items, link }: HeroPanelData) {
       aria-label={title ?? "What is included"}
       className="anim-rise-4 hidden lg:col-span-4 lg:block"
     >
-      <div className="float-soft rounded-2xl border border-primary-foreground/15 bg-primary/35 p-5 shadow-lift backdrop-blur-md">
+      <div className="rounded-2xl border border-white/15 bg-[#141312]/80 p-5 shadow-lift">
         <div className="flex items-center justify-between gap-3">
-          <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-primary-foreground/55">
+          <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-primary-foreground/65">
             {title ?? "Inside the platform"}
           </p>
           {badge && (
-            <span className="rounded-full bg-brass/15 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
+            <span className="rounded-full bg-brass/15 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-brass">
               {badge}
             </span>
           )}
@@ -165,7 +165,7 @@ export function HeroPanel({ title, badge, items, link }: HeroPanelData) {
         {link && (
           <Link
             href={link.to}
-            className="group mt-5 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.18em] text-brass transition-colors hover:text-primary-foreground"
+            className="group mt-5 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.15em] text-brass transition-colors hover:text-primary-foreground"
           >
             {link.label}
             <ArrowRight
@@ -246,16 +246,16 @@ export function PageHero({
             <dl className={`gap-3 sm:gap-6 ${metaClassName}`}>
               {meta.map((item) => (
                 <div key={item.label}>
-                  <dt className="font-mono text-[9px] uppercase tracking-[0.2em] text-primary-foreground/45">
+                  <dt className="text-[11px] font-medium uppercase tracking-[0.16em] text-primary-foreground/55">
                     {item.label}
                   </dt>
-                  <dd className="mt-2 text-xs text-primary-foreground/80">
+                  <dd className="mt-2 text-xs text-primary-foreground/85">
                     {item.value}
                   </dd>
                 </div>
               ))}
             </dl>
-            <div className="inline-flex items-center gap-3 justify-self-start font-mono text-[10px] uppercase tracking-[0.2em] text-primary-foreground/60 sm:justify-self-end">
+            <div className="inline-flex items-center gap-3 justify-self-start text-[11px] font-medium uppercase tracking-[0.16em] text-primary-foreground/65 sm:justify-self-end">
               Explore
               <span
                 aria-hidden="true"
@@ -272,7 +272,7 @@ export function PageHero({
         <div className={panel ? "min-w-0 lg:col-span-8" : "min-w-0 lg:col-span-12"}>
           <p className="anim-rise eyebrow text-brass">{kicker}</p>
 
-          <h1 className="anim-rise-2 mt-5 max-w-5xl font-display text-5xl leading-[0.92] text-pretty text-primary-foreground sm:text-7xl lg:text-8xl">
+          <h1 className="anim-rise-2 mt-5 max-w-4xl font-display text-4xl leading-[1.08] text-pretty text-primary-foreground sm:text-6xl lg:text-[4.25rem]">
             {title}
           </h1>
 
@@ -303,10 +303,10 @@ export function PageHero({
               className="anim-rise-3 mt-8 max-w-3xl rounded-xl border border-brass/30 bg-primary/70 p-5 shadow-lift backdrop-blur-sm sm:p-6"
             >
               <div className="flex flex-wrap items-center justify-between gap-3">
-                <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
                   Banner image prompt
                 </p>
-                <span className="rounded-full border border-brass/30 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
+                <span className="rounded-full border border-brass/30 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-brass">
                   Awaiting generation
                 </span>
               </div>
@@ -315,7 +315,7 @@ export function PageHero({
                 {imagePrompt}
               </p>
 
-              <p className="mt-4 font-mono text-[9px] uppercase tracking-[0.14em] text-primary-foreground/45">
+              <p className="mt-4 text-[11px] font-medium uppercase tracking-[0.12em] text-primary-foreground/55">
                 {image}
               </p>
             </div>

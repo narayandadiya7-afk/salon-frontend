@@ -65,7 +65,7 @@ export function SiteFooter() {
         <div className="grid grid-cols-2 gap-10 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-8">
           <div className="col-span-2 sm:col-span-3 lg:col-span-4 xl:col-span-2">
             <span className="font-display text-2xl font-semibold tracking-tight">Fyncho</span>
-            <p className="mt-2 max-w-[34ch] font-mono text-xs leading-relaxed text-muted-foreground">
+            <p className="mt-2 max-w-[34ch] text-sm leading-relaxed text-muted-foreground">
               Business management and booking software for beauty, wellness, grooming, and personal-care businesses.
             </p>
 
@@ -78,7 +78,7 @@ export function SiteFooter() {
                     <Phone aria-hidden="true" className="size-3.5 text-brass" />
                   </span>
                   <span className="min-w-0">
-                    <span className="block font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
+                    <span className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
                       Call us
                     </span>
                     <span className="mt-1 block break-words font-display text-lg leading-tight text-foreground transition-colors group-hover:text-brass-soft">
@@ -94,7 +94,7 @@ export function SiteFooter() {
                     <Mail aria-hidden="true" className="size-3.5 text-brass" />
                   </span>
                   <span className="min-w-0">
-                    <span className="block font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
+                    <span className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
                       Email us
                     </span>
                     <span className="mt-1 block break-words text-sm font-medium leading-snug text-foreground transition-colors group-hover:text-brass-soft">
@@ -107,7 +107,7 @@ export function SiteFooter() {
           </div>
           {columns.map((col) => (
             <div key={col.title}>
-              <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-brass">
+              <h3 className="font-sans text-[11px] font-semibold uppercase tracking-[0.16em] text-brass">
                 {col.title}
               </h3>
               <ul className="mt-4 space-y-2.5 text-sm text-muted-foreground">
@@ -124,10 +124,10 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-12 flex flex-col gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-mono text-xs text-muted-foreground">
+          <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} Fyncho · Privacy · Terms · Cookie Policy
           </p>
-          <div className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-xs text-muted-foreground">
+          <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted-foreground">
             <span>Instagram</span>
             <span>Facebook</span>
             <span>LinkedIn</span>

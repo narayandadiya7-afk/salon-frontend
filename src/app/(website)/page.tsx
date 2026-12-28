@@ -292,7 +292,7 @@ function SolutionCard({ item }: { item: (typeof solutions)[number] }) {
 
       <div className="flex items-center justify-between gap-3 border-t border-primary-foreground/10 px-5 py-4">
         <div>
-          <p className="font-mono text-[9px] uppercase tracking-[0.16em] text-brass">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-brass">
             {item.group}
           </p>
           <h3 className="mt-1 font-display text-xl leading-tight text-primary-foreground">
@@ -335,7 +335,7 @@ function GalleryFigure({
       <div className="absolute inset-0 bg-linear-to-t from-primary/85 via-transparent to-transparent" />
 
       <figcaption className="absolute inset-x-0 bottom-0 p-4 sm:p-5">
-        <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
           {String(index + 1).padStart(2, "0")}
         </p>
         <p className="mt-1 text-sm font-semibold leading-snug text-primary-foreground">
@@ -369,7 +369,7 @@ export default function HomePage() {
           link: { label: "See everything included", to: "/features" },
         }}
         bottom={
-          <div className="flex flex-wrap gap-x-8 gap-y-2 font-mono text-[10px] uppercase tracking-[0.18em] text-primary-foreground/60">
+          <div className="flex flex-wrap gap-x-8 gap-y-2 text-[11px] font-medium uppercase tracking-[0.14em] text-primary-foreground/70">
             <span>No card required</span>
             <span>Live in minutes</span>
             <span>Your address · Your customers · Your business</span>
@@ -392,7 +392,7 @@ export default function HomePage() {
               >
                 {businessTypes.map((type) => (
                   <li key={type} className="flex items-center">
-                    <span className="whitespace-nowrap px-6 font-mono text-[10px] uppercase tracking-[0.24em] text-muted-foreground">
+                    <span className="whitespace-nowrap px-6 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                       {type}
                     </span>
                     <span
@@ -420,7 +420,7 @@ export default function HomePage() {
           <div className="min-[1201px]:max-w-2xl">
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Built for your business</p>
-            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+            <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
               One platform for beauty, wellness, grooming, and beyond.
             </h2>
             <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
@@ -433,7 +433,7 @@ export default function HomePage() {
 
           <Link
             href="/solutions"
-            className="group inline-flex items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
+            className="group inline-flex items-center gap-2 whitespace-nowrap text-xs font-semibold uppercase tracking-[0.14em] text-brass-soft transition-colors hover:text-brass"
           >
             View all solutions
             <ArrowRight
@@ -469,7 +469,7 @@ export default function HomePage() {
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Your business address</p>
 
-            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+            <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
               Every business gets its own address.
             </h2>
 
@@ -503,7 +503,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <p className="mt-4 font-mono text-xs text-muted-foreground">
+            <p className="mt-4 text-xs font-medium text-muted-foreground">
               Your business. Its own address. Bookings from day one.
             </p>
           </div>
@@ -522,7 +522,7 @@ export default function HomePage() {
                 <span className="ml-3 flex-1 truncate rounded-full border border-line bg-muted px-3 py-1 font-mono text-[10px] text-muted-foreground">
                   glam-studio.fyncho.com
                 </span>
-                <span className="ml-2 hidden rounded-full border border-line bg-surface px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass sm:block">
+                <span className="ml-2 hidden rounded-full border border-line bg-surface px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-brass sm:block">
                   Live
                 </span>
               </div>
@@ -541,10 +541,10 @@ export default function HomePage() {
                 <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-brass">
                   glam-studio.fyncho.com
                 </span>
-                <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-primary-foreground/55">
+                <span className="text-[11px] font-medium uppercase tracking-[0.12em] text-primary-foreground/65">
                   Your business · Your address
                 </span>
-                <span className="ml-auto inline-flex items-center gap-1.5 rounded-full bg-brass/15 px-3 py-1.5 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
+                <span className="ml-auto inline-flex items-center gap-1.5 rounded-full bg-brass/15 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-brass">
                   <span className="size-1.5 rounded-full bg-brass" />
                   Live
                 </span>
@@ -553,7 +553,7 @@ export default function HomePage() {
 
             <div className="float-soft absolute -bottom-12 right-3 hidden items-center gap-2 rounded-full border border-line bg-surface px-4 py-2 shadow-card xl:flex">
               <span className="pulse-dot size-2 rounded-full bg-brass" />
-              <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
+              <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
                 Online booking enabled
               </span>
             </div>
@@ -580,7 +580,7 @@ export default function HomePage() {
               <figcaption className="flex min-h-24 items-end gap-4 border-t border-line bg-primary px-5 py-4 text-primary-foreground sm:px-7">
                 <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
                 <div className="min-w-0 flex-1">
-                  <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
                     Your business, online
                   </p>
                   <p className="mt-1 w-full font-display text-xl leading-tight sm:text-2xl">
@@ -595,7 +595,7 @@ export default function HomePage() {
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Your own business software</p>
 
-            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+            <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
               Get your own business software in minutes.
             </h2>
 
@@ -630,7 +630,7 @@ export default function HomePage() {
             <span className="rule-brass mb-5" />
             <p className="eyebrow">How it works</p>
 
-            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+            <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
               Live in four considered steps.
             </h2>
 
@@ -682,7 +682,7 @@ export default function HomePage() {
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Your launch plan</p>
 
-              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+              <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
                 One guided setup. No technical work.
               </h2>
 
@@ -692,10 +692,10 @@ export default function HomePage() {
 
               <div className="mt-8">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-muted-foreground">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
                     What you&apos;ll have at the end
                   </p>
-                  <span className="rounded-full bg-brass/15 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
+                  <span className="rounded-full bg-brass/15 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-brass">
                     ~10 min
                   </span>
                 </div>
@@ -736,7 +736,7 @@ export default function HomePage() {
                 <figcaption className="flex min-h-24 items-end gap-4 border-t border-line bg-primary px-5 py-4 text-primary-foreground sm:px-7">
                   <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
                   <div className="min-w-0 flex-1">
-                    <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+                    <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
                       Guided setup
                     </p>
                     <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">
@@ -757,7 +757,7 @@ export default function HomePage() {
             <div className="min-[1201px]:max-w-2xl">
               <span className="rule-brass mb-5" />
               <p className="eyebrow">One platform</p>
-              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+              <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
                 Everything your business needs, in one place.
               </h2>
               <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
@@ -770,7 +770,7 @@ export default function HomePage() {
   
             <Link
               href="/features"
-              className="group inline-flex items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
+              className="group inline-flex items-center gap-2 whitespace-nowrap text-xs font-semibold uppercase tracking-[0.14em] text-brass-soft transition-colors hover:text-brass"
             >
               Explore all features
               <ArrowRight
@@ -827,7 +827,7 @@ export default function HomePage() {
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Your gallery</p>
 
-              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+              <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
                 Let the work speak before the first appointment.
               </h2>
 
@@ -841,7 +841,7 @@ export default function HomePage() {
 
             <Link
               href="/features"
-              className="group inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-brass transition-colors hover:text-primary-foreground"
+              className="group inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-brass transition-colors hover:text-primary-foreground"
             >
               Explore the platform
               <ArrowRight
@@ -872,7 +872,7 @@ export default function HomePage() {
           <span className="rule-brass mb-5" />
           <p className="eyebrow">The customer journey</p>
 
-          <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+          <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
             Five steps from discovery to repeat booking.
           </h2>
           <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
@@ -926,7 +926,7 @@ export default function HomePage() {
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Online booking</p>
   
-              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+              <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
                 Turn your business software into your 24/7 booking channel.
               </h2>
   
@@ -953,7 +953,7 @@ export default function HomePage() {
                 </Link>
               </div>
   
-              <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-line pt-5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
+              <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-line pt-5 text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
                 <span>Deposits</span>
                 <span>Reminders</span>
                 <span>Customer accounts</span>
@@ -974,7 +974,7 @@ export default function HomePage() {
                 <div className="flex min-h-24 items-end gap-4 border-t border-line bg-primary px-5 py-4 text-primary-foreground sm:px-7">
                   <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
                   <div className="min-w-0 flex-1">
-                    <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+                    <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
                       Online booking
                     </p>
                     <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">
@@ -996,7 +996,7 @@ export default function HomePage() {
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Business management</p>
 
-              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+              <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
                 Run your business from one dashboard.
               </h2>
 
@@ -1010,7 +1010,7 @@ export default function HomePage() {
             <div className="flex justify-start min-[1201px]:col-span-5 min-[1201px]:justify-end min-[1201px]:self-end">
               <Link
                 href="/features"
-                className="group inline-flex items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
+                className="group inline-flex items-center gap-2 whitespace-nowrap text-xs font-semibold uppercase tracking-[0.14em] text-brass-soft transition-colors hover:text-brass"
               >
                 See the full feature set
                 <ArrowRight
@@ -1028,7 +1028,7 @@ export default function HomePage() {
                 <span className="size-2 rounded-full bg-muted-foreground/25" />
                 <span className="size-2 rounded-full bg-muted-foreground/25" />
                 <span className="size-2 rounded-full bg-muted-foreground/25" />
-                <span className="ml-3 min-w-0 flex-1 truncate rounded-full border border-line bg-muted px-3 py-1 font-mono text-[9px] text-muted-foreground sm:text-[10px]">
+                <span className="ml-3 min-w-0 flex-1 truncate rounded-full border border-line bg-muted px-3 py-1 text-[11px] font-medium text-muted-foreground">
                   Fyncho business dashboard
                 </span>
               </div>
@@ -1044,7 +1044,7 @@ export default function HomePage() {
             </div>
 
             <div className="order-1 min-h-full rounded-xl border border-line bg-surface p-6 shadow-card sm:p-8 min-[1201px]:order-1 min-[1201px]:col-span-5">
-              <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
                 One clear overview
               </p>
               <p className="mt-4 font-display text-2xl leading-tight sm:text-3xl">
@@ -1092,7 +1092,7 @@ export default function HomePage() {
           <span className="rule-brass mx-auto mb-6" />
           <p className="eyebrow">Built for service businesses</p>
 
-          <h2 className="mt-5 font-display text-4xl leading-tight text-balance text-primary-foreground sm:text-5xl lg:text-6xl">
+          <h2 className="mt-5 font-display text-3xl leading-[1.14] text-balance text-primary-foreground sm:text-4xl lg:text-[2.75rem]">
             Everything you need to present your business, manage your
             operations, and serve your customers.
           </h2>
@@ -1111,7 +1111,7 @@ export default function HomePage() {
             ].map((item) => (
               <span
                 key={item}
-                className="rounded-full border border-primary-foreground/20 px-4 py-2 font-mono text-[10px] uppercase tracking-[0.14em] text-primary-foreground/75"
+                className="rounded-full border border-primary-foreground/20 px-4 py-2 text-[11px] font-medium uppercase tracking-[0.12em] text-primary-foreground/80"
               >
                 {item}
               </span>
@@ -1127,7 +1127,7 @@ export default function HomePage() {
             <span className="rule-brass mb-5" />
             <p className="eyebrow">Frequently asked</p>
 
-            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+            <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
               Frequently asked questions.
             </h2>
 
@@ -1138,7 +1138,7 @@ export default function HomePage() {
 
             <Link
               href="/contact"
-              className="group mt-6 inline-flex items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
+              className="group mt-6 inline-flex items-center gap-2 whitespace-nowrap text-xs font-semibold uppercase tracking-[0.14em] text-brass-soft transition-colors hover:text-brass"
             >
               Talk to us
               <ArrowRight

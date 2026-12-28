@@ -75,7 +75,7 @@ function GatewayCharge({ tone }: { tone: keyof typeof chargeTone }) {
 
   return (
     <div className={`mt-8 border-t ${t.rule} pt-6`}>
-      <p className={`font-mono text-[10px] uppercase tracking-[0.2em] ${t.label}`}>
+      <p className={`text-[11px] font-semibold uppercase tracking-[0.15em] ${t.label}`}>
         <span className="text-brass">+</span> {GATEWAY_LABEL}
       </p>
 
@@ -351,10 +351,10 @@ function ImagePromptPlaceholder({ image }: { image: PricingImage }) {
   return (
     <div className="flex min-h-72 w-full flex-col justify-between gap-5 bg-primary p-6 text-primary-foreground sm:min-h-80 sm:p-8">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
           Image prompt
         </p>
-        <span className="rounded-full border border-brass/30 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass">
+        <span className="rounded-full border border-brass/30 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-brass">
           Awaiting generation
         </span>
       </div>
@@ -363,7 +363,7 @@ function ImagePromptPlaceholder({ image }: { image: PricingImage }) {
         {image.prompt}
       </p>
 
-      <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-primary-foreground/45">
+      <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-primary-foreground/55">
         {image.src}
       </p>
     </div>
@@ -391,7 +391,7 @@ function SectionIntro({
       <span className="rule-brass mb-5" />
       <p className="eyebrow">{eyebrow}</p>
 
-      <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">{title}</h2>
+      <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">{title}</h2>
 
       {description && (
         <p className="mt-4 text-wrap leading-relaxed text-muted-foreground min-[1201px]:text-pretty">{description}</p>
@@ -461,7 +461,7 @@ function PricingImageCard({
       <figcaption className="flex min-h-24 items-end gap-4 border-t border-line bg-primary px-5 py-4 text-primary-foreground sm:px-7">
         <span aria-hidden="true" className="mb-1 h-10 w-px shrink-0 bg-brass" />
         <div className="min-w-0 flex-1">
-          <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
             {image.label}
           </p>
           <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">
@@ -570,7 +570,7 @@ export default function PricingPage() {
                   {modelComparison.traditional.detail}
                 </p>
 
-                <p className="mt-4 border-t border-line pt-4 font-mono text-xs leading-relaxed text-muted-foreground">
+                <p className="mt-4 border-t border-line pt-4 text-xs leading-relaxed text-muted-foreground">
                   {modelComparison.traditional.formula}
                 </p>
 
@@ -591,7 +591,7 @@ export default function PricingPage() {
                   {modelComparison.fyncho.detail}
                 </p>
 
-                <p className="mt-4 border-t border-primary-foreground/20 pt-4 font-mono text-xs leading-relaxed text-primary-foreground/60">
+                <p className="mt-4 border-t border-primary-foreground/20 pt-4 text-xs leading-relaxed text-primary-foreground/65">
                   {modelComparison.fyncho.formula}
                 </p>
 
@@ -666,7 +666,7 @@ export default function PricingPage() {
                   <span className="size-2 rounded-full bg-muted-foreground/25" />
                   <span className="size-2 rounded-full bg-muted-foreground/25" />
                   <span className="size-2 rounded-full bg-muted-foreground/25" />
-                  <span className="ml-3 min-w-0 flex-1 truncate rounded-full border border-line bg-muted px-3 py-1 font-mono text-[9px] text-muted-foreground sm:text-[10px]">
+                  <span className="ml-3 min-w-0 flex-1 truncate rounded-full border border-line bg-muted px-3 py-1 text-[11px] font-medium text-muted-foreground">
                     Fyncho business dashboard
                   </span>
                 </div>
@@ -795,7 +795,7 @@ export default function PricingPage() {
                         </span>
                       ) : (
                         <span
-                          className={`font-mono text-[10px] uppercase tracking-[0.18em] ${
+                          className={`text-[11px] font-semibold uppercase tracking-[0.15em] ${
                             dark ? "text-primary-foreground/60" : "text-muted-foreground"
                           }`}
                         >
@@ -836,7 +836,7 @@ export default function PricingPage() {
 
               <Link
                 href="/contact"
-                className="group mt-6 inline-flex items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-brass-soft transition-colors hover:text-brass"
+                className="group mt-6 inline-flex items-center gap-2 whitespace-nowrap text-xs font-semibold uppercase tracking-[0.14em] text-brass-soft transition-colors hover:text-brass"
               >
                 Talk to us
                 <ArrowRight

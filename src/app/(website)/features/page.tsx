@@ -168,10 +168,10 @@ function FeatureImageCard({
           <span className="size-2 rounded-full bg-muted-foreground/25" />
           <span className="size-2 rounded-full bg-muted-foreground/25" />
           <span className="size-2 rounded-full bg-muted-foreground/25" />
-          <span className="ml-3 min-w-0 flex-1 truncate rounded-full border border-line bg-muted px-3 py-1 font-mono text-[10px] text-muted-foreground">
+          <span className="ml-3 min-w-0 flex-1 truncate rounded-full border border-line bg-muted px-3 py-1 text-[11px] font-medium text-muted-foreground">
             {url}
           </span>
-          <span className="ml-2 hidden rounded-full border border-line bg-surface px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass sm:block">
+          <span className="ml-2 hidden rounded-full border border-line bg-surface px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-brass sm:block">
             Live
           </span>
         </div>
@@ -192,7 +192,7 @@ function FeatureImageCard({
             className="mb-1 h-10 w-px shrink-0 bg-brass"
           />
           <div className="min-w-0 flex-1">
-            <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
               {label ?? "Fyncho business software"}
             </p>
             <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">
@@ -309,7 +309,7 @@ export default function FeaturesPage() {
                 <span className="rule-brass mb-5" />
                 <p className="eyebrow">{chapter.eyebrow}</p>
 
-                <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+                <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
                   {chapter.title}
                 </h2>
 
@@ -368,7 +368,7 @@ export default function FeaturesPage() {
                 <span className="rule-brass mb-5" />
                 <p className="eyebrow">{dive.eyebrow}</p>
 
-                <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+                <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
                   {dive.title}
                 </h2>
 
@@ -414,7 +414,7 @@ export default function FeaturesPage() {
             <span className="rule-brass mb-5" />
             <p className="eyebrow">One connected platform</p>
 
-            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+            <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
               Every feature works with the next.
             </h2>
             <p className="mt-4 text-wrap text-muted-foreground min-[1201px]:text-pretty">
@@ -486,7 +486,7 @@ export default function FeaturesPage() {
               <span className="rule-brass mb-5" />
               <p className="eyebrow">Business command center</p>
 
-              <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+              <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
                 Run the whole business from one screen.
               </h2>
 
@@ -526,10 +526,10 @@ export default function FeaturesPage() {
                   <span className="size-2 rounded-full bg-muted-foreground/25" />
                   <span className="size-2 rounded-full bg-muted-foreground/25" />
                   <span className="size-2 rounded-full bg-muted-foreground/25" />
-                  <span className="ml-3 min-w-0 flex-1 truncate rounded-full border border-line bg-muted px-3 py-1 font-mono text-[9px] text-muted-foreground sm:text-[10px]">
+                  <span className="ml-3 min-w-0 flex-1 truncate rounded-full border border-line bg-muted px-3 py-1 text-[11px] font-medium text-muted-foreground">
                     Fyncho business dashboard
                   </span>
-                  <span className="ml-2 hidden rounded-full border border-line bg-surface px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-brass sm:block">
+                  <span className="ml-2 hidden rounded-full border border-line bg-surface px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-brass sm:block">
                     Live
                   </span>
                 </div>
@@ -556,7 +556,7 @@ export default function FeaturesPage() {
             <span className="rule-brass mb-5" />
             <p className="eyebrow">The customer side</p>
 
-            <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">
+            <h2 className="mt-4 text-3xl leading-[1.14] sm:text-[2.5rem]">
               Make it simple for customers to discover, book and return.
             </h2>
 
@@ -603,7 +603,7 @@ export default function FeaturesPage() {
                   className="mb-1 h-10 w-px shrink-0 bg-brass"
                 />
                 <div className="min-w-0 flex-1">
-                  <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-brass sm:text-[10px]">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-brass">
                     Ready whenever they are
                   </p>
                   <p className="mt-1 font-display text-xl leading-tight sm:text-2xl">

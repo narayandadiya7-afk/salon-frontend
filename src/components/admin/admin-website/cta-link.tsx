@@ -25,7 +25,7 @@ export function CtaLink({
       "btn-shine rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:-translate-y-0.5 hover:bg-brass-soft hover:shadow-card",
     ghost:
       "rounded-full px-7 py-3.5 text-sm font-semibold text-primary-foreground ring-1 ring-primary-foreground/35 hover:bg-primary-foreground/10",
-    text: "font-mono text-xs uppercase tracking-[0.2em] text-brass-soft hover:text-brass",
+    text: "text-xs font-semibold uppercase tracking-[0.14em] text-brass-soft hover:text-brass",
   };
 
   return (
