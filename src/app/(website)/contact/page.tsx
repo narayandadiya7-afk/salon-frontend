@@ -160,7 +160,7 @@ export default function ContactPage() {
         image={contactBanner.src}
         imageAlt={contactBanner.alt}
         imagePrompt={contactBanner.generated ? undefined : contactBanner.prompt}
-        secondaryCta={{ label: "Explore all features", to: "/features" }}
+        secondaryCta={{ label: "Features", to: "/features" }}
         panel={{
           title: "Ways to reach us",
           badge: "We reply",
@@ -354,7 +354,7 @@ export default function ContactPage() {
         title="Ready to get started?"
         description="Create your Fyncho business software, choose your unique business address, and start building a professional online presence where customers can discover your services and book with confidence."
         primary={{ label: "Get Your Business Software", to: "/register" }}
-        secondary={{ label: "Explore all features", to: "/features" }}
+        secondary={{ label: "Features", to: "/features" }}
       />
     </SiteShell>
   );

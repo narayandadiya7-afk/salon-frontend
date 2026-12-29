@@ -489,7 +489,7 @@ export default function PricingPage() {
         image={pricingBanner.src}
         imageAlt={pricingBanner.alt}
         imagePrompt={pricingBanner.generated ? undefined : pricingBanner.prompt}
-        secondaryCta={{ label: "See how it works", to: "/how-it-works" }}
+        secondaryCta={{ label: "Contact", to: "/contact" }}
         panel={{
           title: "Included from day one",
           badge: "No tiers",
@@ -891,7 +891,7 @@ export default function PricingPage() {
         title="Your business, online — at one clear platform rate."
         description={`Create your Fyncho business software, start taking bookings and pay ${PLATFORM_FEE_LABEL} on eligible booking and payment value processed through the platform. Any payment gateway processing fee is separate.`}
         primary={{ label: "Get Your Business Software", to: "/register" }}
-        secondary={{ label: "See how it works", to: "/how-it-works" }}
+        secondary={{ label: "Contact", to: "/contact" }}
       />
     </SiteShell>
   );

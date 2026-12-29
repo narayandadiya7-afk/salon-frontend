@@ -450,6 +450,10 @@ html .avivane-site {
   -moz-osx-font-smoothing: auto;
 }
 
+.avivane-site > header {
+  background-color: var(--surface);
+}
+
 .avivane-site button,
 .avivane-site input,
 .avivane-site select,
@@ -521,7 +525,18 @@ html .avivane-site {
 .avivane-site a.bg-primary\/90 { background-color: var(--primary); }
 
 .avivane-site a.bg-brass { background-color: var(--brass); }
+.avivane-site a.bg-brass\/10 {
+  background-color: color-mix(in oklab, var(--brass) 10%, transparent);
+}
+.avivane-site a.bg-brass\/15 {
+  background-color: color-mix(in oklab, var(--brass) 15%, transparent);
+}
+.avivane-site a.bg-surface { background-color: var(--surface); }
+.avivane-site a.bg-background { background-color: var(--background); }
 .avivane-site a.hover\:bg-brass-soft:hover { background-color: var(--brass-soft); }
+.avivane-site a.hover\:bg-brass\/10:hover {
+  background-color: color-mix(in oklab, var(--brass) 10%, transparent);
+}
 .avivane-site a.hover\:bg-primary-foreground:hover { background-color: var(--primary-foreground); }
 .avivane-site a.hover\:bg-primary-foreground\/10:hover {
   background-color: color-mix(in oklab, var(--primary-foreground) 10%, transparent);

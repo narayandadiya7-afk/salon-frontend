@@ -7,7 +7,6 @@ import {
   Menu,
   X,
   ChevronDown,
-  ChevronRight,
   Sparkles,
   LayoutGrid,
   CreditCard,
@@ -30,10 +29,10 @@ const navIcons: Record<string, typeof Sparkles> = {
 const nav = [
   { to: "/features", label: "Features" },
   { to: "/solutions", label: "Solutions" },
-  { to: "/pricing", label: "Pricing" },
   { to: "/how-it-works", label: "How it works" },
   { to: "/customers", label: "Stories" },
   { to: "/about", label: "About" },
+  { to: "/pricing", label: "Pricing" },
   { to: "/contact", label: "Contact" },
 ] as const;
 
@@ -111,7 +110,7 @@ export function SiteHeader() {
 
   return (
     <>
-      <header className="sticky top-0 left-0 right-0 z-50 h-16 border-b border-line bg-surface shadow-[0_4px_20px_-14px_rgb(17_19_24/0.12)]">
+      <header className="sticky top-0 left-0 right-0 z-50 h-16 border-b border-foreground/15 bg-surface">
         <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-6">
           <div className="flex items-center gap-3">
             <button
@@ -133,7 +132,7 @@ export function SiteHeader() {
             </Link>
           </div>
 
-          <nav className="hidden items-center gap-7 text-sm font-medium text-foreground/75 min-[1200px]:flex">
+          <nav className="hidden items-center gap-7 text-sm font-medium text-foreground min-[1200px]:flex">
             {nav.map((item) =>
               item.to === "/solutions" ? (
                 <div
@@ -144,7 +143,8 @@ export function SiteHeader() {
                 >
                   <Link
                     href={item.to}
-                    className={"transition-colors hover:text-foreground" + (isActive(pathname, item.to) ? " text-foreground" : "")}
+                    aria-current={isActive(pathname, item.to) ? "page" : undefined}
+                    className={"transition-colors hover:text-brass" + (isActive(pathname, item.to) ? " font-semibold text-brass" : " text-foreground")}
                   >
                     {item.label}
                   </Link>
@@ -161,18 +161,27 @@ export function SiteHeader() {
                               <p className="mb-3 whitespace-nowrap text-[11px] font-semibold uppercase tracking-[0.16em] text-brass">
                                 {group.title}
                               </p>
-                              <ul className="space-y-2">
-                                {group.links.map((link) => (
-                                  <li key={link.to}>
-                                    <Link
-                                      href={link.to}
-                                      className="block text-sm font-normal text-foreground/80 transition-colors hover:text-foreground"
-                                      onClick={() => setSolutionsOpen(false)}
-                                    >
-                                      {link.label}
-                                    </Link>
-                                  </li>
-                                ))}
+                              <ul className="-mx-2.5 space-y-0.5">
+                                {group.links.map((link) => {
+                                  const linkActive = isActive(pathname, link.to);
+                                  return (
+                                    <li key={link.to}>
+                                      <Link
+                                        href={link.to}
+                                        aria-current={linkActive ? "page" : undefined}
+                                        className={
+                                          "block rounded-lg px-2.5 py-1.5 text-sm transition-colors " +
+                                          (linkActive
+                                            ? "bg-brass/10 font-medium text-brass"
+                                            : "font-normal text-foreground/80 hover:bg-background hover:text-foreground")
+                                        }
+                                        onClick={() => setSolutionsOpen(false)}
+                                      >
+                                        {link.label}
+                                      </Link>
+                                    </li>
+                                  );
+                                })}
                               </ul>
                             </div>
                           ))}
@@ -197,7 +206,8 @@ export function SiteHeader() {
                 <Link
                   key={item.to}
                   href={item.to}
-                  className={"transition-colors hover:text-foreground" + (isActive(pathname, item.to) ? " text-foreground" : "")}
+                  aria-current={isActive(pathname, item.to) ? "page" : undefined}
+                  className={"transition-colors hover:text-brass" + (isActive(pathname, item.to) ? " font-semibold text-brass" : " text-foreground")}
                 >
                   {item.label}
                 </Link>
@@ -229,7 +239,7 @@ export function SiteHeader() {
       <div
         id="mobile-nav-overlay"
         className={
-          "fixed top-16 left-0 bottom-0 z-50 flex w-[300px] flex-col overflow-hidden overscroll-contain border-r border-line bg-surface shadow-[12px_0_40px_-16px_rgb(17_19_24/0.22)] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform sm:w-[340px] min-[1200px]:hidden " +
+          "fixed top-16 left-0 bottom-0 z-50 flex w-full flex-col overflow-hidden overscroll-contain bg-surface shadow-[12px_0_40px_-16px_rgb(17_19_24/0.22)] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform min-[425px]:w-[300px] min-[425px]:border-r min-[425px]:border-line sm:w-[340px] min-[1200px]:hidden " +
           (open ? "translate-x-0" : "-translate-x-full")
         }
         role="dialog"
@@ -237,18 +247,6 @@ export function SiteHeader() {
         aria-label="Navigation menu"
         aria-hidden={!open}
       >
-        <div
-          className="flex shrink-0 items-center justify-between border-b border-line py-3.5"
-          style={mobileNavInset === undefined ? { paddingInline: "1.25rem" } : { paddingInline: mobileNavInset }}
-        >
-          <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
-            Menu
-          </p>
-          <span className="rounded-full bg-brass/10 px-2.5 py-0.5 text-[11px] font-semibold text-brass">
-            Fyncho
-          </span>
-        </div>
-
         <nav
           className="flex min-h-0 flex-1 flex-col justify-start overflow-y-auto overscroll-contain py-4"
           style={mobileNavInset === undefined ? { paddingInline: "1.25rem" } : { paddingInline: mobileNavInset }}
@@ -274,18 +272,22 @@ export function SiteHeader() {
                       aria-expanded={mobileSolutionsOpen}
                       className={
                         "group flex w-full items-center justify-between rounded-xl px-2.5 py-2.5 text-left text-[15px] font-medium transition-colors " +
-                        (active || mobileSolutionsOpen
-                          ? "bg-background text-foreground"
-                          : "text-foreground/85 hover:bg-background hover:text-foreground")
+                        (active
+                          ? "bg-brass/10 text-brass"
+                          : mobileSolutionsOpen
+                            ? "bg-background text-foreground"
+                            : "text-foreground/85 hover:bg-background hover:text-foreground")
                       }
                     >
                       <span className="flex items-center gap-3">
                         <span
                           className={
                             "flex size-8 shrink-0 items-center justify-center rounded-lg border transition-colors " +
-                            (active || mobileSolutionsOpen
-                              ? "border-brass/30 bg-brass/10 text-brass"
-                              : "border-line bg-surface text-muted-foreground group-hover:text-foreground")
+                            (active
+                              ? "border-brass/30 bg-surface text-brass"
+                              : mobileSolutionsOpen
+                                ? "border-brass/30 bg-brass/10 text-brass"
+                                : "border-line bg-surface text-muted-foreground group-hover:text-foreground")
                           }
                         >
                           <Icon className="size-4" strokeWidth={1.75} aria-hidden="true" />
@@ -294,8 +296,9 @@ export function SiteHeader() {
                       </span>
                       <ChevronDown
                         className={
-                          "size-4 text-muted-foreground transition-transform duration-200 " +
-                          (mobileSolutionsOpen ? "rotate-180 text-brass" : "")
+                          "size-4 transition-transform duration-200 " +
+                          (mobileSolutionsOpen ? "rotate-180 " : "") +
+                          (active || mobileSolutionsOpen ? "text-brass" : "text-muted-foreground")
                         }
                       />
                     </button>
@@ -337,13 +340,15 @@ export function SiteHeader() {
                           <Link
                             href="/solutions"
                             onClick={() => setOpen(false)}
-                            className="group flex items-center justify-between rounded-lg bg-surface px-3 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-brass-soft ring-1 ring-line transition-colors hover:border-brass/40 hover:text-brass"
+                            className="group inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-surface px-3 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-brass-soft ring-1 ring-line transition-colors hover:ring-brass/40 hover:text-brass"
                           >
                             <span>View all solutions</span>
-                            <ChevronRight
-                              className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
+                            <span
+                              className="transition-transform duration-300 group-hover:translate-x-1"
                               aria-hidden="true"
-                            />
+                            >
+                              &rarr;
+                            </span>
                           </Link>
                         </div>
                       </div>

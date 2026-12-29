@@ -221,7 +221,7 @@ export default function FeaturesPage() {
         intro="Fyncho brings your business presence, services, team, customers, bookings, payments, memberships and loyalty together in one connected platform. Manage your calendar, customer history and revenue from one place."
         image="/assets/admin-website/feature-banner.jpg"
         imageAlt="Professional service business workspace"
-        secondaryCta={{ label: "Explore solutions", to: "/solutions" }}
+        secondaryCta={{ label: "Solutions", to: "/solutions" }}
         panel={{
           title: "Inside the platform",
           badge: "12 tools",
@@ -620,7 +620,7 @@ export default function FeaturesPage() {
       <ClosingCta
         title="Bring your business together in one platform."
         description="Manage your services, team, customers, bookings and payments from professional business software built for service businesses — with everything connected, easy to run and ready to grow with you."
-        secondary={{ label: "Explore solutions", to: "/solutions" }}
+        secondary={{ label: "Solutions", to: "/solutions" }}
       />
     </SiteShell>
   );

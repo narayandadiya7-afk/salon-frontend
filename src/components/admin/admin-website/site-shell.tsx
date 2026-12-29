@@ -321,8 +321,6 @@ export function PageHero({
             </div>
           )}
         </div>
-
-        {panel && <HeroPanel {...panel} />}
       </div>
     </HeroShell>
   );

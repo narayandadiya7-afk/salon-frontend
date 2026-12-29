@@ -295,7 +295,7 @@ export default function CustomersPage() {
         image={storiesBanner.src}
         imageAlt={storiesBanner.alt}
         imagePrompt={storiesBanner.generated ? undefined : storiesBanner.prompt}
-        secondaryCta={{ label: "About Fyncho", to: "/about" }}
+        secondaryCta={{ label: "About", to: "/about" }}
         panel={{
           title: "Featured businesses",
           badge: "Customer stories",
@@ -534,7 +534,7 @@ export default function CustomersPage() {
         title="Your business could be the next story."
         description="Give customers one clear place to find you, explore your services, book with you and come back — while the services, team, schedules and payments behind every visit stay connected."
         primary={{ label: "Get Your Business Software", to: "/register" }}
-        secondary={{ label: "About Fyncho", to: "/about" }}
+        secondary={{ label: "About", to: "/about" }}
       />
     </SiteShell>
   );
