@@ -4,14 +4,6 @@ import { CONTACT, toTelHref } from "@/utils/constants";
 
 const columns = [
   {
-    title: "Product",
-    links: [
-      { label: "Features", to: "/features" },
-      { label: "Pricing", to: "/pricing" },
-      { label: "How it works", to: "/how-it-works" },
-    ],
-  },
-  {
     title: "Salons & Studios",
     links: [
       { label: "Hair Salons", to: "/solutions/hair-salon" },
@@ -30,7 +22,6 @@ const columns = [
       { label: "Wellness Centers", to: "/solutions/wellness" },
       { label: "Skin Care", to: "/solutions/skincare" },
       { label: "Waxing & Hair Removal", to: "/solutions/waxing" },
-      { label: "All Solutions", to: "/solutions" },
     ],
   },
   {
@@ -38,14 +29,15 @@ const columns = [
     links: [
       { label: "Barbershops", to: "/solutions/barbershop" },
       { label: "Freelancers", to: "/solutions/freelancers" },
+      { label: "All Solutions", to: "/solutions" },
     ],
   },
   {
-    title: "Resources",
+    title: "Product",
     links: [
-      { label: "Blog", to: "/resources" },
-      { label: "Help center", to: "/resources" },
-      { label: "Guides", to: "/resources" },
+      { label: "Features", to: "/features" },
+      { label: "Pricing", to: "/pricing" },
+      { label: "How it works", to: "/how-it-works" },
     ],
   },
   {
@@ -62,8 +54,8 @@ export function SiteFooter() {
   return (
     <footer className="border-t border-line">
       <div className="mx-auto max-w-7xl px-6 py-14">
-        <div className="grid grid-cols-2 gap-10 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-8">
-          <div className="col-span-2 sm:col-span-3 lg:col-span-4 xl:col-span-2">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 md:gap-x-10 xl:grid-cols-7">
+          <div className="col-span-2 min-[480px]:col-span-1 lg:pr-8 xl:col-span-2 xl:pr-10">
             <span className="font-display text-2xl font-semibold tracking-tight">Fyncho</span>
             <p className="mt-2 max-w-[34ch] text-sm leading-relaxed text-muted-foreground">
               Business management and booking software for beauty, wellness, grooming, and personal-care businesses.
@@ -73,15 +65,15 @@ export function SiteFooter() {
                 scroll away on every page, not only on /contact. */}
             <div className="mt-6 flex flex-col gap-5">
               {CONTACT.phone && (
-                <a href={toTelHref(CONTACT.phone)} className="group inline-flex items-start gap-3">
-                  <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-surface ring-1 ring-line transition-colors group-hover:ring-brass">
+                <a href={toTelHref(CONTACT.phone)} className="group inline-flex items-start gap-2.5 md:gap-3">
+                  <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-surface ring-1 ring-line transition-colors group-hover:ring-brass md:size-9">
                     <Phone aria-hidden="true" className="size-3.5 text-brass" />
                   </span>
                   <span className="min-w-0">
                     <span className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
                       Call us
                     </span>
-                    <span className="mt-1 block break-words font-display text-lg leading-tight text-foreground transition-colors group-hover:text-brass-soft">
+                    <span className="mt-1 block whitespace-nowrap text-sm font-medium leading-snug text-foreground transition-colors group-hover:text-brass-soft">
                       {CONTACT.phone}
                     </span>
                   </span>
@@ -89,15 +81,15 @@ export function SiteFooter() {
               )}
 
               {CONTACT.email && (
-                <a href={`mailto:${CONTACT.email}`} className="group inline-flex items-start gap-3">
-                  <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-surface ring-1 ring-line transition-colors group-hover:ring-brass">
+                <a href={`mailto:${CONTACT.email}`} className="group inline-flex items-start gap-2.5 md:gap-3">
+                  <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-surface ring-1 ring-line transition-colors group-hover:ring-brass md:size-9">
                     <Mail aria-hidden="true" className="size-3.5 text-brass" />
                   </span>
                   <span className="min-w-0">
                     <span className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
                       Email us
                     </span>
-                    <span className="mt-1 block break-words text-sm font-medium leading-snug text-foreground transition-colors group-hover:text-brass-soft">
+                    <span className="mt-1 block whitespace-nowrap text-sm font-medium leading-snug text-foreground transition-colors group-hover:text-brass-soft">
                       {CONTACT.email}
                     </span>
                   </span>

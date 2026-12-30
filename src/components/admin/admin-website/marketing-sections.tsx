@@ -11,7 +11,6 @@ type MarketingRoute =
   | "/contact"
   | "/about"
   | "/solutions"
-  | "/resources"
   | "/register";
 
 export function SectionHeading({

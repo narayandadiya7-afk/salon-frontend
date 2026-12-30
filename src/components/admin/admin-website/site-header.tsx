@@ -239,7 +239,7 @@ export function SiteHeader() {
       <div
         id="mobile-nav-overlay"
         className={
-          "fixed top-16 left-0 bottom-0 z-50 flex w-full flex-col overflow-hidden overscroll-contain bg-surface shadow-[12px_0_40px_-16px_rgb(17_19_24/0.22)] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform min-[425px]:w-[300px] min-[425px]:border-r min-[425px]:border-line sm:w-[340px] min-[1200px]:hidden " +
+          "fixed top-16 left-0 bottom-0 z-50 flex w-full flex-col overflow-hidden overscroll-contain bg-surface shadow-[12px_0_40px_-16px_rgb(17_19_24/0.22)] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform min-[441px]:w-[300px] min-[441px]:border-r min-[441px]:border-line sm:w-[340px] min-[1200px]:hidden " +
           (open ? "translate-x-0" : "-translate-x-full")
         }
         role="dialog"

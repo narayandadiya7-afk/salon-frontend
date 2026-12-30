@@ -354,7 +354,8 @@ export default function HomePage() {
         eyebrow="Home"
         title={
           <>
-            Your business. <em className="italic text-brass">Your platform.</em>
+            Run your service business{" "}
+            <em className="italic text-brass">from one connected platform.</em>
           </>
         }
         intro="Fyncho gives beauty, wellness, grooming, and other service-based businesses professional business software, online booking, and the tools to manage services, teams, customers, and daily operations — all from one connected platform."
@@ -1098,9 +1099,10 @@ export default function HomePage() {
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-pretty text-primary-foreground/70">
-            Fyncho brings your business presence, services, team, customers,
-            bookings, payments, memberships, loyalty, and reports together in
-            one platform.
+            Fyncho brings your business presence, service menus, team schedules,
+            customer profiles, online bookings, deposits, payments, memberships,
+            loyalty, and reports together in one platform — keeping your whole
+            team and customers in sync.
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-2.5">
